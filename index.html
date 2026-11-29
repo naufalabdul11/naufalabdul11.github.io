@@ -1040,6 +1040,7 @@ body.has-chat #toTop{ bottom:84px; }
 .chat-form button[disabled]{ opacity:.5; cursor:default; }
 .chat-form button svg{ width:18px; height:18px; }
 .chat-note{ margin:0; padding:0 14px 10px; color:var(--ink-2); font-size:.72rem; line-height:1.35; }
+@media (max-width:700px){ #chatBtn{ transition:transform .3s ease, opacity .3s ease; } #chatBtn.fab-away{ transform:translateY(96px); opacity:0; pointer-events:none; } }
 @media (max-width:560px){ #chatBtn .chat-lbl{ display:none; } #chatBtn{ padding:0; width:52px; justify-content:center; } #chatBox{ right:8px; left:8px; bottom:8px; width:auto; height:calc(100vh - 80px); } }
 @media print{ #chatBtn, #chatBox{ display:none !important; } }
 /* ---- effects: a dot field behind the hero, a status line, rotating focus words, sliding filter pills, menu underlines, a tools strip ---- */
@@ -1055,13 +1056,35 @@ body.has-chat #toTop{ bottom:84px; }
 .name{ margin-bottom:12px; }
 .hero-role{ margin:0 0 20px; font-size:var(--fs-h3); font-weight:520; color:var(--ink-2); }
 .role-swap{ display:inline-grid; vertical-align:top; overflow:hidden; color:var(--accent); font-weight:700; }
-.role-swap > span{ grid-area:1 / 1; white-space:nowrap; opacity:0; transform:translateY(100%); transition:transform .55s var(--ease), opacity .4s ease; }
-.role-swap > span.on{ opacity:1; transform:none; }
-.role-swap > span.out{ opacity:0; transform:translateY(-100%); }
+/* the words roll like an odometer: the old one leaves as the new one arrives, so a word is always on screen */
+.role-swap > span{ grid-area:1 / 1; white-space:nowrap; transform:translateY(110%); transition:transform .5s var(--ease); }
+.role-swap > span.on{ transform:none; }
+.role-swap > span.out{ transform:translateY(-110%); }
+.city-list{ color:var(--ink); font-weight:650; }
+/* phones: the calculator's scheme explainer folds away behind its heading; the project filter chips sit on one row you can swipe */
+.scheme-tog{ display:flex; width:100%; align-items:center; justify-content:space-between; gap:12px; padding:0; border:0; background:none; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+.scheme-tog::after{ content:"+"; flex:none; width:28px; height:28px; border-radius:50%; border:1px solid var(--rule); display:grid; place-items:center; font-size:18px; line-height:1; font-weight:500; color:var(--accent); }
+.scheme.open .scheme-tog::after{ content:"\2212"; }
+@media (min-width:701px){ .scheme-tog{ cursor:default; pointer-events:none; } .scheme-tog::after{ display:none; } }
+@media (max-width:700px){
+  .scheme:not(.open) > :not(h3){ display:none; }
+  .scheme:not(.open) > h3{ margin-bottom:0; }
+  .filters .chips{ flex-wrap:nowrap; overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none; margin:0 -16px; padding:2px 16px 4px; width:calc(100% + 32px); }
+  .filters .chips::-webkit-scrollbar{ display:none; }
+  .filters .chips .chip{ flex:none; white-space:nowrap; }
+  .filters{ gap:10px 14px; }
+}
 @media (max-width:700px){
   .hero-text > .status{ grid-column:1 / -1; grid-row:1; justify-self:start; margin:0; }
   .name, .portrait{ grid-row:2; }
   .hero-role{ margin:0; }
+  /* phones: the buttons come right after the one-line summary, so they show on the first screen */
+  .hero-text > .hero-role{ order:1; }
+  .hero-text > .now-line{ order:2; }
+  .hero-text > .lead{ order:3; }
+  .hero-text > .actions{ order:4; }
+  .hero-text > p:not([class]){ order:5; }
+  .hero-text > .seeking{ order:6; }
 }
 /* filter chips: one background that slides to the chosen chip */
 .chips.has-pill{ position:relative; }
@@ -1106,7 +1129,8 @@ html[lang="de"] main p, html[lang="de"] main li, html[lang="de"] main td, html[l
 .entry.open .lead-tog .ic{ transform:rotate(180deg); }
 .city-swap{ color:var(--ink); font-weight:650; }
 .city-swap > span{ text-align:left; justify-self:start; }
-.status{ border-radius:18px; white-space:nowrap; }
+.hero-text > p.status{ display:block; width:fit-content; max-width:100%; border-radius:16px; white-space:normal; line-height:1.4; }
+.hero-text > p.status::before{ display:inline-block; vertical-align:1px; margin-right:8px; }
 /* home: the eight models as a strip */
 .model-strip{ margin-top:16px; overflow:hidden; padding:6px 0 10px; -webkit-mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
 .model-strip-track{ display:flex; width:max-content; animation:toolStrip 80s linear infinite; }
@@ -1202,7 +1226,7 @@ html[lang="de"] main p, html[lang="de"] main li, html[lang="de"] main td, html[l
 <section class="view" id="view-home" aria-labelledby="h-name">
   <div class="wrap hero hero-intro">
     <div class="hero-text">
-      <p class="status">Open to work · <span class="role-swap city-swap" data-swap data-every="3000" data-delay="1200"><span class="on" data-w="0">Greater Surabaya</span><span data-w="1">Greater Jakarta</span><span data-w="2">Greater Malang</span><span data-w="3">Makassar area</span><span data-w="4">Balikpapan area</span></span></p>
+      <p class="status">Open to work · <span class="city-list">Greater Surabaya, Greater Jakarta, Greater Malang, Makassar and Balikpapan</span></p>
       <h1 class="name notranslate" id="h-name" translate="no">Naufal Abdul Farid</h1>
       <p class="hero-role">Focused on <span class="role-swap" data-swap><span class="on" data-w="0">loss modelling</span><span data-w="1">insurance pricing</span><span data-w="2">risk management</span><span data-w="3">data analytics</span><span data-w="4">data science</span><span data-w="5">AI-assisted analytics</span></span></p>
       <p class="now-line"><b>Now</b>Technical support intern, Operations Division, PT Surveyor Indonesia</p>
@@ -5677,6 +5701,13 @@ root.removeAttribute('data-early'); root.removeAttribute('data-early-sub');
       cur.classList.remove('on'); cur.classList.add('out'); nx.classList.remove('out'); nx.classList.add('on');
       setTimeout(function(){ cur.classList.remove('out'); }, 650); }, every); }, delay); });
 
+  /* boat calculator: on phones the scheme explainer opens from its heading (on wider screens it stays open) */
+  (function(){ var sc = qs('#premium .scheme'), h = sc && qs('h3', sc); if (!h) return;
+    var b = d.createElement('button'); b.type = 'button'; b.className = 'scheme-tog'; b.setAttribute('aria-expanded', 'false');
+    while (h.firstChild) b.appendChild(h.firstChild);   /* the +/− icon is drawn in CSS, so the button holds only its text and stays translatable */
+    h.appendChild(b);
+    b.addEventListener('click', function(){ var o = sc.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }); })();
+
   /* home: the eight model cards, repeated so the strip can loop; the copy is hidden from keyboards and screen readers */
   var ms = d.getElementById('modelStrip'), mtpl = d.getElementById('modelStripTpl');
   if (ms && mtpl){ var mtrack = qs('.model-strip-track', ms), mcards = qsa('.tool-card', mtpl.content);
@@ -5712,7 +5743,7 @@ root.removeAttribute('data-early'); root.removeAttribute('data-early-sub');
       var on = qs('.chip[aria-pressed="true"]', box);
       if (!on){ pill.style.opacity = '0'; return; }
       if (!on.offsetWidth) return;
-      var bb = box.getBoundingClientRect(), cb = on.getBoundingClientRect(), r = {x:cb.left - bb.left - box.clientLeft, y:cb.top - bb.top - box.clientTop, w:cb.width, h:cb.height};
+      var bb = box.getBoundingClientRect(), cb = on.getBoundingClientRect(), r = {x:cb.left - bb.left - box.clientLeft + box.scrollLeft, y:cb.top - bb.top - box.clientTop + box.scrollTop, w:cb.width, h:cb.height};   /* scroll offset: on phones the chip row scrolls sideways */
       if (!anim || reduce){ pill.style.transition = 'none'; put(pill, r); void pill.offsetWidth; pill.style.transition = ''; } else put(pill, r);
       pill.style.opacity = ''; last = r; }
     box.classList.add('has-pill');
@@ -5757,6 +5788,11 @@ window.addEventListener('hashchange', function(){ if (location.hash === '#toggle
       form = document.getElementById('chatForm'), input = document.getElementById('chatInput'), send = document.getElementById('chatSend'), sugg = document.getElementById('chatSugg');
   var history = [], busy = false;
   btn.hidden = false; document.body.classList.add('has-chat');
+  /* phones: the round button steps aside while you scroll down, so it never sits on top of what you are reading */
+  (function(){ var lastY = window.scrollY;
+    window.addEventListener('scroll', function(){ var y = window.scrollY; if (Math.abs(y - lastY) < 8) return;
+      var atEnd = y + window.innerHeight > document.documentElement.scrollHeight - 80;   /* back at the end of the page */
+      btn.classList.toggle('fab-away', y > lastY && y > 160 && !atEnd); lastY = y; }, { passive:true }); })();
   var ERR = { busy:'The assistant is busy right now. Please try again in a minute.', limit:'The assistant has reached today’s limit. Please email Naufal at naufalabdul11@gmail.com.',
               net:'Could not reach the assistant. Please check your connection, or email Naufal at naufalabdul11@gmail.com.' };
   function msg(text, cls){ var p = document.createElement('p'); p.className = 'chat-msg ' + cls; if (cls !== 'err') p.setAttribute('translate', 'no');
