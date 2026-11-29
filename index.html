@@ -1061,6 +1061,13 @@ body.has-chat #toTop{ bottom:84px; }
 .role-swap > span.on{ transform:none; }
 .role-swap > span.out{ transform:translateY(-110%); }
 .city-list{ color:var(--ink); font-weight:650; }
+/* aggregate loss model: the four headline numbers, copied from the results further down, right under the title */
+.glance{ margin:18px 0 22px; padding:16px; border:1px solid var(--rule); border-radius:16px; background:var(--band); }
+.glance-h{ margin:0 0 10px; font-size:var(--fs-sm); font-weight:700; color:var(--ink); }
+.glance .kpis{ grid-template-columns:repeat(4, minmax(0,1fr)); }
+.glance-note{ margin:10px 0 0; }
+.glance-more{ margin-top:12px; }
+@media (max-width:760px){ .glance .kpis{ grid-template-columns:1fr 1fr; } .glance{ padding:12px; } }
 /* phones: the calculator's scheme explainer folds away behind its heading; the project filter chips sit on one row you can swipe */
 .scheme-tog{ display:flex; width:100%; align-items:center; justify-content:space-between; gap:12px; padding:0; border:0; background:none; color:inherit; font:inherit; text-align:left; cursor:pointer; }
 .scheme-tog::after{ content:"+"; flex:none; width:28px; height:28px; border-radius:50%; border:1px solid var(--rule); display:grid; place-items:center; font-size:18px; line-height:1; font-weight:500; color:var(--accent); }
@@ -1415,6 +1422,17 @@ html[lang="de"] main p, html[lang="de"] main li, html[lang="de"] main td, html[l
   <section class="model" id="risk" hidden aria-labelledby="h-model">
     <div class="model-head"><h2 id="h-model">Aggregate loss, computed in your browser</h2>
       <p>Fit distributions to claims data, or pick them yourself. The page then builds the total loss twice, with Panjer recursion and with FFT, reads off VaR and TVaR, and prices it. The tail beyond VaR is marked in red.</p></div>
+    <div class="glance" id="riskGlance" aria-live="polite">
+      <p class="glance-h">Results at a glance</p>
+      <dl class="kpis">
+        <div class="kpi"><dt>Expected total loss</dt><dd data-from="roMean">–</dd></div>
+        <div class="kpi alert"><dt data-from="roVarL">VaR at 99%</dt><dd data-from="roVar">–</dd></div>
+        <div class="kpi alert"><dt data-from="roTvarL">TVaR at 99%</dt><dd data-from="roTvar">–</dd></div>
+        <div class="kpi main"><dt>Gross premium per participant</dt><dd data-from="qGross">–</dd></div>
+      </dl>
+      <p class="hint glance-note">Losses are in loss units, where 1 unit is the average claim. The premium is per participant.</p>
+      <button type="button" class="btn btn-soft glance-more" data-ic="model" data-goto="chartBox">See the chart and the full results</button>
+    </div>
     <div class="mode-tabs" role="tablist" aria-label="How to choose the distributions"><button type="button" role="tab" class="mode-tab on" data-mode="data" aria-selected="true">Fit them to data</button><button type="button" role="tab" class="mode-tab" data-mode="manual" aria-selected="false">Pick them yourself</button></div>
     <div class="fit-pane" id="fit">
     <p class="assume" style="margin-top:12px">Upload or paste claim sizes and claim counts; a sample is loaded to start with. The page fits twelve size and four count distributions by maximum likelihood, tests and ranks them, and the selected fits, the best by AIC unless you pick another, drive the model below. Your data never leaves your browser.</p>
@@ -5700,6 +5718,14 @@ root.removeAttribute('data-early'); root.removeAttribute('data-early-sub');
       var cur = words[wk]; wk = (wk + 1) % words.length; var nx = words[wk];
       cur.classList.remove('on'); cur.classList.add('out'); nx.classList.remove('out'); nx.classList.add('on');
       setTimeout(function(){ cur.classList.remove('out'); }, 650); }, every); }, delay); });
+
+  /* aggregate loss model: the glance box mirrors the readouts and the gross premium, whenever they change (new data, new settings, another language) */
+  (function(){ var g = d.getElementById('riskGlance'); if (!g) return;
+    qsa('[data-from]', g).forEach(function(dst){ var src = d.getElementById(dst.getAttribute('data-from')); if (!src) return;
+      var copy = function(){ if (dst.innerHTML !== src.innerHTML) dst.innerHTML = src.innerHTML; };
+      copy(); new MutationObserver(copy).observe(src, {childList:true, subtree:true, characterData:true}); });
+    var more = qs('.glance-more', g); if (more) more.addEventListener('click', function(){ var t = d.getElementById(more.getAttribute('data-goto'));
+      if (t) t.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'center'}); }); })();
 
   /* boat calculator: on phones the scheme explainer opens from its heading (on wider screens it stays open) */
   (function(){ var sc = qs('#premium .scheme'), h = sc && qs('h3', sc); if (!h) return;
