@@ -3305,7 +3305,7 @@ function dsSample(key){
 (function(){
 'use strict';
 var IMG = {}; try { IMG = JSON.parse(document.getElementById('imgdata').textContent); } catch (e) {}
-function img(id){ return IMG[id] || ''; }
+function img(id){ return IMG[id] || (/[\/.]/.test(id || '') ? id : ''); }   /* admin uploads are stored as paths */
 var DIMS = {"ojk5":[1080,608],"ojk4":[1080,608],"ojk2":[1080,608],"ojk3":[1080,810],"ojk1":[810,1080],"pkm252":[608,1080],"pkm256":[1080,810],"pkm253":[1080,608],"pkm251":[1080,810],"pkm2511":[1080,608],"pkm257":[1080,810],"pkm245":[1080,608],"pkm246":[1080,608],"pkm241":[810,1080],"pkm243":[1080,810],"abmas9":[1080,614],"abmas7":[1080,1020],"abmas6":[1080,846],"abmas10":[797,1080],"ksnh9":[1080,810],"ksnh1":[1080,608],"ksnh6":[1080,810],"ksnh5":[1080,608],"ksns9":[1080,810],"ksns2":[1080,810],"ksns4":[1080,810],"ksns10":[1080,608],"bemdg5":[1080,608],"bemdg7":[1080,608],"bemdg1":[1080,608],"bems1":[1080,608],"bems5":[1080,810],"bems6":[1080,608],"hima6":[1080,810],"hima8":[1080,810],"hima9":[1080,810],"hima10":[810,1080],"hima4":[810,1080],"lkki2":[1080,608],"lkki3":[1080,810],"bim3":[1080,720],"bim4":[1080,720],"bim1":[1080,608],"mcf2":[1080,810],"mcf3":[1080,608],"mcf1":[810,1080],"doc_ojk_report":[760,1079],"doc_ojk_poster":[820,1160],"doc_pkm24_article":[760,1075],"doc_pkm25_article":[760,1075],"doc_diamond":[760,984],"doc_power":[760,984],"doc_cox":[760,1075],"doc_jatim":[760,1076],"doc_mayora":[760,1075],"doc_zencare":[760,1075],"doc_quake":[760,1074],"doc_var":[760,1075],"doc_pkm24_brief":[760,1075],"doc_pkm25_brief":[760,1075],"cert_lkmm":[960,679],"cert_lkmw":[960,679],"cert_pkti":[960,679],"cert_gnik1":[960,680],"cert_gnik2":[960,680],"cert_gnik3":[960,680],"cert_gnik4":[960,680],"cert_gnik5":[960,680],"cert_gnik6":[960,680],"cert_gnik7":[960,680],"cert_gnik8":[960,680],"cert_abmas":[960,1487],"cert_mcf":[960,548],"cert_naspo":[960,679],"cert_pkm24":[960,679],"cert_pkm25":[960,679],"me_hero":[720,902],"me_about":[640,800],"me_avatar":[320,320],"lg_its":[210,120],"lg_its_w":[210,120],"lg_its_mark":[112,112],"lg_bem":[98,112],"lg_hima":[105,112],"lg_ksn":[103,112],"lg_lkki":[63,112],"cab_ksn24":[81,112],"cab_ksn25":[82,112],"cab_lkki23":[111,112],"cab_lkki24":[27,112],"cab_hima24":[112,112],"cab_bem24":[69,112],"cab_bem25":[134,112],"doc_thesis_book":[760,1075],"doc_thesis_paper":[760,984],"doc_fraud":[760,1075],"doc_mcf":[760,1075],"doc_kasir_app":[1280,720],"doc_kasir_nota":[580,850],"cv_p1":[1100,1556],"cv_p2":[1100,1556],"deck_1":[1280,720],"deck_2":[1280,720],"deck_3":[1280,720],"deck_4":[1280,720],"cert_a40":[960,1359],"cert_lsp":[960,1242],"cert_claude101":[960,703],"cert_claudecode101":[960,703],"cert_eng":[960,1358],"cert_hki":[960,1358],"cert_pmo":[960,680],"cert_org_bim":[960,680],"cert_org_hima":[960,680],"cert_org_lkki":[960,679],"sk_ksn24":[900,674],"sk_bemdg25":[900,687],"sk_bem24":[900,503],"lg_sma":[99,120]};
 function $(s, r){ return (r || document).querySelector(s); }
 function $all(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -3340,106 +3340,33 @@ var GDOCS = {
  bim:[['cert_org_bim','Certificate','BIMITS staff certificate, 2023']],
  mcf:[['doc_mcf','Paper','Competition paper, cover']]
 };
-var PROJECTS = [
- {id:'kartal', model:'#models/forecast', end:'2025-05', when:'May 2025', context:'Financial Forecasting Methods course', domain:'stat', role:'lead', cover:'doc_kartal', docs:[['doc_kartal','Report','Report, cover']],
-  title:'Forecasting Bank Indonesia\u2019s currency outflow in Surabaya', method:'Seasonal ARIMA, Box-Cox, ACF and PACF', result:'SARIMA(2,1,2)(1,1,1)[12] with an RMSE of 0.734', key:'RMSE 0.734', tools:'Minitab',
-  question:'How much currency does Bank Indonesia\u2019s Surabaya office send out each month, and can a seasonal model forecast it two years ahead?',
-  did:['Modeled the monthly currency outflow of Bank Indonesia\u2019s Surabaya office (KPW), 2003 to 2014, in trillions of rupiah.', 'Checked stationarity with Box-Cox and differencing, read candidate orders from the ACF and PACF, and compared eight seasonal ARIMA models in Minitab.', 'Chose ARIMA(2,1,2)(1,1,1)[12] by the lowest RMSE and forecast every month of 2015 and 2016.'],
-  outcome:['An RMSE of 0.734, against 1.249 for the model read straight off the ACF and PACF.'], part:'Led a two-person team.'},
- {id:'arma', model:'#models/forecast', end:'2025-04', when:'Apr 2025', context:'Financial Forecasting Methods course', domain:'stat', role:'member', cover:'doc_arma', docs:[['doc_arma','Report','Report, cover']],
-  title:'ARMA(1,1) forecasting, by software and by hand', method:'ARMA(1,1), Box-Cox, ACF and PACF, MSE', result:'Hand forecasts reached an MSE of 3.309, against 5.068 by software', key:'MSE 3.309', tools:'Minitab, Python',
-  question:'Can a simple ARMA(1,1) model forecast the series well, and do hand calculations agree with the software?',
-  did:['Split the series into training and testing data, checked stationarity with a Box-Cox test and identified the order from the ACF and PACF.', 'Estimated ARMA(1,1) with \u03c6 = 0.7788 and \u03b8 = \u22120.4863, and confirmed white-noise, normally distributed residuals.', 'Produced point and interval forecasts both in software and by hand.'],
-  outcome:['An MSE of 3.309 for the hand forecasts, against 5.068 for the software.'], part:'Member of a six-person team.'},
- {id:'btc', noReq:true, end:'2025-05', when:'May 2025', context:'Business Intelligence course', domain:'fin', role:'solo', link:'https://rpubs.com/naufalabdul11/1315294', linkText:'Open on RPubs', cover:'doc_btc', docs:[['doc_btc','R Markdown','R Markdown report on RPubs, first screen']],
-  title:'Monte Carlo Value at Risk for Bitcoin', method:'Monte Carlo simulation, parametric and empirical VaR', result:'Daily VaR of \u22125.02% at 90% and \u22126.55% at 95%', key:'VaR 90%: \u22125.02%', tools:'R (RStudio), R Markdown',
-  question:'How much could Bitcoin lose in a day, and how stable is that estimate when the simulation is repeated?',
-  did:['Turned daily Bitcoin closing prices into daily returns in R.', 'Simulated 365 daily returns from a normal distribution fitted to the history, and repeated the simulation 1,000 times.', 'Estimated daily VaR at 90% and 95%, and compared the parametric and empirical-quantile approaches.'],
-  outcome:['An average daily VaR of \u22125.02% at 90% (\u22124.98% from empirical quantiles) and \u22126.55% at 95%.'], part:'Solo analysis, published on RPubs.'},
- {id:'kasir', noReq:true, end:'2026-11', when:'Nov 2026', context:'Independent project for a family business', domain:'ml', role:'solo', cover:'doc_kasir_app', link:'demo-kasir.html', linkText:'Try the demo',
-  docs:[['doc_kasir_app','App','Cashier screen from the public demo (sample data)'],['doc_kasir_nota','Receipt','A receipt from the public demo (sample data)']],
-  title:'Cashier and bookkeeping app for a motorcycle wash', method:'Google Apps Script web app on Google Sheets', result:'One app for the counter, the wash queue, stock, wages and the daily cash closing', key:'Apps Script web app', tools:'Google Sheets, Google Apps Script',
-  question:'A motorcycle wash run by my family kept its books by hand: the cash in the drawer did not always match the takings, and washing supplies ran out without warning. Could one simple app keep the books for the owner and the cashier?',
-  did:['Built a web app in Google Apps Script on top of Google Sheets, with separate logins for the owner, the cashier and the washers, each protected by a PIN.', 'At the counter the cashier types a plate number: the customer’s record and motorcycle size come up, the price follows the size and the package, payment is cash or QRIS, and the receipt goes out as a PDF or a WhatsApp message.', 'Each plate keeps a visit history, and a queue shows which motorcycles are waiting, being washed or done.', 'For the owner: stock that falls with the material each service uses, crew wages, expenses, a daily cash closing that shows any variance, and a dashboard of daily targets, peak hours and monthly profit against break-even.'],
-  outcome:['A working app, with an explainer video that walks the owner and the cashier through each screen.'], part:'All of it: the design, the code and the explainer video.'},
- {id:'thesis', end:'2026-06', when:'Jan – Jun 2026', context:'Undergraduate thesis, Institut Teknologi Sepuluh Nopember', domain:'ins', role:'solo', cover:'doc_thesis_book',
-  docs:[['doc_thesis_book','Thesis','Thesis book, cover'],['doc_thesis_paper','Paper','Journal paper draft, first page']],
-  title:'Aggregate claim loss risk, BPJS Ketenagakerjaan Surabaya', method:'Collective risk model, Panjer recursion and FFT, VaR and TVaR',
-  result:'Panjer and FFT agree to 5.37 × 10⁻¹⁷; VaR and TVaR backtested', key:'|Panjer − FFT| ≈ 5.37 × 10⁻¹⁷', tools:'Python in Google Colab', model:'#models/risk',
-  question:'BPJS Ketenagakerjaan pays work-accident (JKK) and death (JKM) benefits. An average tells you little about a bad period. How large can total claims get, and how far can that estimate be trusted?', ordered:true,
-  did:['Assembled 66 months of JKK and JKM claims, July 2020 to December 2025. The Surabaya office\u2019s series was incomplete, so I requested the full data from the East Java provincial office.',
-       'Fitted 4 claim-count and 6 claim-size distributions by maximum likelihood, screened them with chi-square and Anderson–Darling tests, and chose among the survivors by AIC and BIC.',
-       'Kept the geometric with a lognormal mixture for JKK, and the negative binomial with a scaled beta for JKM.',
-       'Built the aggregate loss distribution with Panjer recursion and with FFT under exponential tilting, estimated VaR and TVaR at 90, 95 and 99%, backtested them with the Kupiec test, and stress-tested the results.'],
-  outcome:['The two methods agree to 5.37 × 10⁻¹⁷, so the risk figures do not depend on the algorithm.', 'Manuscript in preparation for Jurnal Sains dan Seni ITS.'],
-  part:'All of it: the data request, the Python pipeline and the write-up.', req:'Request the thesis'},
- {id:'zencare', model:'#models/zencare', end:'2025-12', when:'Nov – Dec 2025', context:'Actuarial Management course', domain:'ins', role:'member', cover:'doc_zencare', docs:[['doc_zencare','Report','Final report, cover']],
-  title:'ZenCare: micro-insurance and ERM for gig workers', method:'Premium setting, Bornhuetter–Ferguson reserves, profit testing', result:'Premiums, reserves and profit test built around a 150% RBC target', key:'Rp6,190 a month', tools:'',
-  question:'Gig-economy workers earn irregularly and are rarely covered. Could an insurer offer them simple micro-insurance and stay solvent?',
-  did:['Co-designed two products, ZenCare and ZenCarePlus, inside an enterprise risk management framework.', 'Set the premiums, estimated technical reserves with the Bornhuetter–Ferguson method, and profit-tested the products.'],
-  outcome:['Premiums were set so the plan meets a 150% RBC target, a design assumption rather than a result; the stochastic check in my ZenCare model shows the capital a 1-in-200 year actually needs.'], part:'The premiums, the Bornhuetter–Ferguson reserves and the profit testing.'},
- {id:'pkm', end:'2025-10', when:'Jul – Oct 2025', context:'PKM-RSH 2025, research grant from Belmawa, Kemdiktisaintek', domain:'ins', role:'lead', cover:'doc_pkm25_brief', gal:'pkm25', model:'#models/premium',
-  docs:[['doc_pkm25_brief','Policy brief','Policy brief, cover'],['doc_pkm25_article','Article','Research article, first page']],
-  title:'Sharia micro-insurance for fishermen\u2019s boats in Bulak', method:'Collective risk model on primary survey data', result:'Gross premium of Rp13,735.21 per fisherman per month', key:'Rp13,735.21 per month',
-  tools:'', question:'A damaged boat can stop a fishing family\u2019s income overnight. We wanted cover that the fishermen of Bulak, Surabaya could afford and actually use, but no agency kept records of their boat losses.', ordered:true,
-  did:['Asked the marine and fisheries office, the disaster management agency and BPJS Ketenagakerjaan for loss data. None recorded boat losses, so we switched to the survey plan in our proposal.',
-       'Worked through official permits down to the heads of the fishermen\u2019s joint business groups (KUB), whom the fishermen trust.',
-       'Surveyed 93 of 569 fishermen at random, and asked boat repair shops and boat builders for repair costs and boat prices.',
-       'Compared Poisson, binomial and negative binomial fits for damage counts, and exponential, gamma, lognormal and normal fits for repair costs. The binomial (0.73 events per boat a year) and the lognormal (Rp169,064 on average) fitted best under the Kolmogorov–Smirnov test. Priced the cover and had it reviewed by an insurer\u2019s head actuary and an ITS actuarial academic.'],
-  outcome:['A gross premium of Rp13,735.21 per fisherman per month, split 75% claims, 10% ujrah and 15% investment, which the fishermen rated affordable.', 'A policy brief for the East Java Marine and Fisheries Office and Surabaya\u2019s Food Security and Agriculture Office.'],
-  part:'Team lead of five and the modeler. When a member left mid-project, I covered their field work and onboarded the replacement.'},
- {id:'var', model:'#models/equity', end:'2025-07', when:'Jun – Jul 2025', context:'Actuarial Simulation course', domain:'fin', role:'lead', cover:'doc_var', docs:[['doc_var','Paper','Paper, first page']],
-  title:'Value at Risk for an agribusiness stock portfolio', method:'Student-t fitting, MCMC simulation, minimum-variance portfolio', result:'SMAR takes 53.5% of the minimum-variance portfolio', key:'53.5% weight on SMAR', tools:'R (RStudio)',
-  question:'How much could a portfolio of TBLA, LSIP and SMAR lose in a day, and how should it be weighted to keep its variance as low as possible?',
-  did:['Analyzed two years of daily returns for the three stocks.', 'Fitted Student-t distributions and ran 10,000 Markov chain Monte Carlo simulations to estimate daily VaR.', 'Built the minimum variance efficient portfolio and wrote the study up as a journal-style paper.'],
-  outcome:['The minimum-variance mix puts a dominant 53.5% weight on SMAR.'], part:'Team lead and first author. I did the Student-t fitting and the portfolio optimization.'},
- {id:'fraud', model:'#models/fraud', end:'2025-07', when:'Jun – Jul 2025', context:'Data Mining course', domain:'ml', role:'solo', cover:'doc_fraud', docs:[['doc_fraud','Report','Final report, cover']],
-  title:'Insurance fraud detection and claim prediction', method:'CRISP-DM with decision tree, naive Bayes, KNN and SVM', result:'Showed that 76.45% accuracy hid a chance-level model (ROC-AUC 0.50)', key:'ROC-AUC 0.50', tools:'Python',
-  question:'Fraudulent claims are rare, so a model trained on the raw data learns to ignore them. Which classifier finds them best, and what will future claims look like?',
-  did:['Ran an end-to-end CRISP-DM project on 53,503 insurance records.', 'Balanced the classes with SMOTE, then trained and compared decision tree, naive Bayes, KNN and SVM classifiers for fraud detection and future-claim prediction.', 'Compared them on accuracy, precision, recall and ROC-AUC.'],
-  outcome:['The decision tree\u2019s 76.45% accuracy looked strong, but with about 10% fraud a model that flags nothing scores 90%, and every model\u2019s ROC-AUC sat between 0.50 and 0.52, no better than chance.', 'The fraud label in the synthetic data carried no usable signal. That lesson shaped my fraud detection lab, which judges models on real fraud labels by ROC-AUC and money saved.'], part:'Did the whole project on my own: data preparation, SMOTE, the four classifiers and the evaluation, including the SVM in Python, from hyperplane theory and the kernel trick to the multiclass extension.'},
- {id:'jatim', end:'2025-06', when:'May – Jun 2025', context:'Business Intelligence course', domain:'ml', role:'member', link:'https://its.id/m/ExploreJatim2025', linkText:'Open the live dashboard', cover:'doc_jatim', docs:[['doc_jatim','Report','Final report, cover']],
-  title:'Explore Jatim: a tourism dashboard for East Java', method:'R Shiny dashboard, K-Means clustering', result:'Interactive map and destination clusters by price and rating', key:'R Shiny dashboard', tools:'R Shiny',
-  question:'East Java\u2019s tourism data from BPS sits in tables that are hard to explore. Could one dashboard make destinations easy to compare?',
-  did:['Built an interactive R Shiny dashboard with BPS tourism data, trend charts and an interactive map.', 'Grouped destinations by price and rating with K-Means clustering.'],
-  outcome:['One dashboard for comparing destinations, following trends and finding similar places.'], part:'Team member in the dashboard team.'},
- {id:'mcf', end:'2024-05', when:'May 2024', context:'Actuarial Case Competition, Mathematical Challenge Festival, ITB', domain:'ins', role:'member', cover:'doc_mcf', gal:'mcf', docs:[['doc_mcf','Paper','Competition paper, cover']],
-  title:'Pandemic cover for national health insurance (JKN case)', method:'Multiple-state model, life expectancy, equivalence-principle premiums', result:'5th-place finalist, Actuarial Case Competition MCF ITB 2024', key:'National finalist, 5th place', tools:'',
-  question:'COVID-19 showed how costly and hard to model pandemics are. How could a national health insurance program price cover for them?',
-  did:['Modeled the health states of the insured with a multiple-state (Markov) model and estimated life expectancy from population data.', 'Set premiums with the equivalence principle, balancing the expected present value of benefits and premiums, and simulated the proposed scheme.'],
-  outcome:['Reached the finals of the Actuarial Case Competition at the Mathematical Challenge Festival, ITB, as team NND Forecasters.'], part:'Team member in a team of three.'},
- {id:'quake', model:'#models/quake', end:'2024-12', when:'Nov – Dec 2024', context:'Introduction to Disaster Insurance course', domain:'ins', role:'member', cover:'doc_quake', docs:[['doc_quake','Report','Report, cover']],
-  title:'Megathrust earthquake risk and loss in Banten', method:'Gaussian-kernel hazard, declustering, GPD fitting', result:'303 mainshocks extracted to simulate financial losses', key:'303 mainshocks', tools:'QGIS, Python',
-  question:'How exposed are Tangerang City and Pandeglang Regency to a Megathrust-7 earthquake, and what could it cost?',
-  did:['Modeled the hazard with a Gaussian-kernel approach in QGIS and Python.', 'Declustered the earthquake catalog and fitted a generalized Pareto distribution.'],
-  outcome:['Extracted 303 mainshock events to simulate potential financial losses.'], part:'The QGIS spatial module and the hazard module: declustering and GPD fitting.'},
- {id:'mayora', model:'#models/equity', end:'2024-12', when:'Nov – Dec 2024', context:'Corporate Finance course', domain:'fin', role:'member', cover:'doc_mayora', docs:[['doc_mayora','Report','Report, cover']],
-  title:'Corporate finance and a pension fund plan for Mayora', method:'Financial ratios, Prophet forecasting, CAPM', result:'A 10-year pension fund investment portfolio', key:'10-year portfolio', tools:'Python (Prophet)',
-  question:'What do PT Mayora Indah Tbk\u2019s financials and price trend say about holding it in a 10-year pension fund portfolio?',
-  did:['Analyzed the company\u2019s financial ratios.', 'Forecast the stock price trend with Prophet in Python and valued the stock with CAPM.'],
-  outcome:['A 10-year pension fund investment portfolio design.'], part:'The Prophet forecast and the CAPM valuation.'},
- {id:'power', end:'2024-12', when:'Nov – Dec 2024', context:'Financial Data Analysis course', domain:'ml', role:'lead', cover:'doc_power', docs:[['doc_power','Paper','Paper, first page']],
-  title:'Clustering electricity distribution across 34 provinces', method:'Agglomerative hierarchical clustering compared with K-Means', result:'3 clusters, silhouette 0.844, pseudo-F 202.77', key:'Silhouette 0.844', tools:'',
-  question:'Which Indonesian provinces look alike in how electricity is distributed?',
-  did:['Clustered BPS data for 34 provinces with agglomerative hierarchical clustering and with K-Means, and compared the two.'],
-  outcome:['Three clusters, with a silhouette score of 0.844 and a pseudo-F of 202.77.'], part:'Team lead.'},
- {id:'cox', end:'2024-12', when:'Oct – Dec 2024', context:'Survival Analysis course', domain:'stat', role:'member', cover:'doc_cox', docs:[['doc_cox','Report','Report, cover']],
-  title:'Survival analysis of divorce cases in Sidoarjo', method:'Time-dependent and stratified Cox models', result:'Divorce type and number of children significant (AIC 629.5)', key:'AIC 629.5', tools:'',
-  question:'Which factors affect the hazard of divorce in Sidoarjo?',
-  did:['Fitted a Cox proportional hazards model and found the proportional-hazards assumption violated.', 'Handled it with time-dependent and stratified Cox models.'],
-  outcome:['Divorce type and number of children significantly affect the hazard ratio (AIC 629.5).'], part:'I formulated the stratified Cox model that fixed the non-proportional hazard.'},
- {id:'pkm24', end:'2024-10', when:'Apr – Oct 2024', context:'PKM-RSH 2024, research grant from Belmawa, Kemdiktisaintek', domain:'stat', role:'lead', cover:'doc_pkm24_brief', gal:'pkm24',
-  docs:[['doc_pkm24_brief','Policy brief','Policy brief, cover'],['doc_pkm24_article','Article','Research article, first page'],['cert_hki','Copyright','Copyright registration certificate (home address blurred)']],
-  title:'MSME resilience in the bag and suitcase industry, Tanggulangin', method:'Phenomenological study: in-depth interviews and participant observation', result:'Survival strategies, a policy brief and a registered copyright', key:'Registered copyright, DJKI', tools:'',
-  question:'The bag and suitcase makers of Tanggulangin (INTAKO) went through the Lapindo mudflow and COVID-19, then had to move online. What problems do they face, how have they survived, and what makes some of them resilient?',
-  did:['Used a phenomenological approach over about 120 days, from preparation in April to dissemination in October 2024.', 'Interviewed MSME owners and shop heads in depth, chosen with a key informant by affiliation, turnover and years in business, and observed their work directly.'],
-  outcome:['A research article and a policy brief with recommendations for local economic recovery.', 'Registered as a copyright (written work) with DJKI, registration number 000668745, held by ITS.'],
-  part:'Team lead and first author of the article.'},
- {id:'diamond', end:'2024-09', when:'Aug – Sep 2024', context:'Financial Data Analysis course', domain:'stat', role:'lead', cover:'doc_diamond', docs:[['doc_diamond','Paper','Paper, first page']],
-  title:'Predicting diamond prices with linear regression', method:'Multiple linear regression on the 4Cs', result:'R² of 92.72% on about 54,000 diamonds', key:'R² = 92.72%', tools:'Minitab',
-  question:'How much of a diamond\u2019s price do cut, color, clarity and carat explain?',
-  did:['Modeled about 54,000 diamond prices from the 4Cs with linear regression in Minitab.'], outcome:['The model explains 92.72% of the variation in price.'], part:'Team lead.'}
-];
+/* =============================== data: projects ===============================
+   The projects live in content/projects.json, which the admin page (/admin) edits. They are read here, before anything below uses them.
+   Each record also carries its cover figures (NUMS), which pictogram to borrow (GLYPH), its methods, and the translations typed in the admin page. */
+var PCONTENT = (function(){ try { var x = new XMLHttpRequest(); x.open('GET', 'content/projects.json?t=' + Math.floor(Date.now() / 60000), false); x.send(null);
+  if (x.status === 200 || (x.status === 0 && x.responseText)) return JSON.parse(x.responseText); } catch (e) { if (window.console) console.error('content/projects.json', e); } return {projects: []}; })();
+var NUMS = {}, PGLYPH = {}, PTR = window.__PTR = {id:{}, zh:{}, ru:{}, de:{}}, PTR2 = window.__PTR2 = {id:{}, zh:{}, ru:{}, de:{}};   /* PTR wins over the i18n files, PTR2 only fills gaps */
+var PROJECTS = (PCONTENT.projects || []).filter(function(q){ return q && q.id && q.title; }).map(function(q){
+  var arr = function(a){ return Array.isArray(a) ? a.filter(function(v){ return v != null && v !== ''; }) : []; };
+  var p = {id:q.id, title:q.title, when:q.when || '', end:q.end || '', context:q.context || '', domain:q.domain || 'stat', role:q.role || 'solo', tools:q.tools || '', method:q.method || '',
+    result:q.result || '', key:q.key || '', question:q.question || '', did:arr(q.did), ordered:!!q.ordered, outcome:arr(q.outcome), part:q.part || '', cover:q.cover || '',
+    docs:(q.docs || []).filter(function(d){ return d && d.image; }).map(function(d){ return [d.image, d.label || '', d.caption || d.label || '']; }),
+    short:q.short || '', methods:Array.isArray(q.methods) ? q.methods : []};
+  if (q.link){ p.link = q.link; if (q.linkText) p.linkText = q.linkText; }
+  if (q.model) p.model = q.model; if (q.noReq) p.noReq = true; if (q.req) p.req = q.req; if (q.gal) p.gal = q.gal;
+  var nums = (q.nums || []).filter(function(n){ return n && n.value; }).map(function(n){ return n.translate ? [n.value, n.label || '', 1] : [n.value, n.label || '']; }); if (nums.length) NUMS[p.id] = nums;   /* translate: the figure is a word, e.g. 5th */
+  if (q.glyph && q.glyph !== p.id) PGLYPH[p.id] = q.glyph;
+  /* translations typed in the admin page: English text -> that language; the translator looks here before the i18n files */
+  var tr = q.tr || {};
+  ['id', 'zh', 'ru', 'de'].forEach(function(l){ var t = tr[l] || {}, m = PTR[l];
+    var put = function(en, x){ if (typeof en === 'string' && en.trim() && typeof x === 'string' && x.trim()) m[en.trim()] = x.trim(); };
+    ['title', 'when', 'context', 'tools', 'method', 'result', 'question', 'part', 'linkText', 'req', 'short'].forEach(function(f){ put(p[f], t[f]); });
+    ['did', 'outcome'].forEach(function(f){ (t[f] || []).forEach(function(x, i){ put((q[f] || [])[i], x); }); });
+    (t.nums || []).forEach(function(x, i){ if (nums[i]) put(nums[i][1], x); });
+    (t.docs || []).forEach(function(x, i){ var d = p.docs[i]; if (d && x){ put(d[1], x.label); put(d[2], x.caption); } });
+    if (t.context && t.when) PTR2[l][p.context + ', ' + p.when] = t.context + ', ' + t.when;   /* the project page shows "context, when" as one line; the i18n files may punctuate it better */
+  });
+  return p; });
 PROJECTS.sort(function(a, b){ return a.end < b.end ? 1 : a.end > b.end ? -1 : 0; });
 var BY_ID = {}; PROJECTS.forEach(function(p){ BY_ID[p.id] = p; });
 var METHODS = [
@@ -3450,6 +3377,9 @@ var METHODS = [
  {key:'survey', label:'Field research and primary data', ids:['pkm','pkm24']}, {key:'geo', label:'Spatial analysis and dashboards', ids:['quake','jatim','kasir']},
  {key:'ts', label:'Time-series forecasting', ids:['kartal','arma','mayora']}, {key:'life', label:'Multiple-state and life-contingency models', ids:['mcf']}
 ];
+METHODS.forEach(function(m){ var keep = m.ids.filter(function(id){ return BY_ID[id] && BY_ID[id].methods.indexOf(m.key) >= 0; });   /* projects list their methods in content/projects.json */
+  PROJECTS.forEach(function(p){ if (p.methods.indexOf(m.key) >= 0 && keep.indexOf(p.id) < 0) keep.push(p.id); }); m.ids = keep; });
+METHODS = METHODS.filter(function(m){ return m.ids.length; });
 METHODS.sort(function(a, b){ return b.ids.length - a.ids.length; });
 var METHOD_BY_KEY = {}; METHODS.forEach(function(m){ METHOD_BY_KEY[m.key] = m; });
 var FIELD = [['pkm252','With fishermen in Bulak, PKM 2025'],['ksns9','Liga PKM ITS 2024, KSN ITS'],['ojk5','Internship at OJK East Java, 2025'],['mcf2','Mathematical Challenge Festival, ITB, 2024'],['pkm245','Fieldwork in Tanggulangin, PKM 2024'],['bemdg5','BEM ITS, 2025']];
@@ -4015,7 +3945,7 @@ var I18N = window.__I18N_DATA || (window.__I18N_DATA = {});   /* one file per la
     var R = I18N_RULES[cur] || [], P = I18N_POST[cur] || [];
     function look(x){ if (d[x] != null) return d[x]; var i = x.indexOf(' ('); if (i > 0 && d[x.slice(0, i)] != null) return d[x.slice(0, i)] + x.slice(i); var mm = / (with drift|with mean)$/.exec(x); if (mm && d[mm[1]] != null) return x.slice(0, mm.index) + ' ' + d[mm[1]]; return x; }
     function post(x){ for (var i = 0; i < P.length; i++) x = x.replace(P[i][0], P[i][1]); return x; }
-    function resolve(k){ var t = d[k]; if (t != null && t !== '') return t;
+    function resolve(k){ var pt = window.__PTR && window.__PTR[cur], p2 = window.__PTR2 && window.__PTR2[cur], t = pt && pt[k] ? pt[k] : (d[k] != null && d[k] !== '' ? d[k] : p2 && p2[k]); if (t != null && t !== '') return t;
       for (var i = 0; i < R.length; i++) { var m = k.match(R[i][0]); if (m) return post(R[i][1].replace(/\$(\d)|\{(d?)(\d)\}/g, function(z, a, dt, b){ if (a) return m[+a] || ''; var v = m[+b] || ''; return dt ? (I18N_DATE[cur] ? I18N_DATE[cur](v) : v) : look(v); })); }
       if (P.length) { var q = post(k); if (q !== k) return q; } return null; }
     C.walk(root, function(u){ var t = resolve(u.key); if (t == null || t === '') return;
@@ -4190,25 +4120,7 @@ window.addEventListener('hashchange', route);
 /* =============================== projects =============================== */
 var state = {domain:'all', led:false, method:null, layout:'grid'};
 /* Each cover shows one figure the project page already states, what it measures, and a pictogram of its method (see GLYPH). The result charts live on the project page (see PFIG). */
-var NUMS = {
- kartal:[['0.734','RMSE of the chosen SARIMA model'],['8','seasonal ARIMA models compared'],['24','months forecast, 2015 and 2016']],
- arma:[['3.309','MSE of the hand forecasts'],['5.068','MSE of the software forecasts'],['0.7788','estimated AR coefficient φ']],
- btc:[['−5.02%','average daily VaR at 90%'],['−6.55%','average daily VaR at 95%'],['1,000','repeated simulations']],
- kasir:[['5','screens: cashier, queue, dashboard, today and stock'],['3','roles with their own PIN: owner, cashier and washer'],['2','payment methods: cash and QRIS']],
- thesis:[['5.37 × 10<sup>−17</sup>','largest gap between Panjer and FFT'],['66','months of JKK and JKM claims'],['10','distributions fitted: 4 count, 6 size']],
- zencare:[['Rp6,190','ZenCare premium a month'],['150%','RBC target'],['2','products: ZenCare and ZenCarePlus']],
- pkm:[['Rp13,735.21','gross premium per fisherman a month'],['93','of 569 fishermen surveyed'],['75%','of the premium set aside for claims']],
- 'var':[['53.5%','weight on SMAR in the minimum-variance portfolio'],['10,000','MCMC simulations'],['3','stocks: TBLA, LSIP and SMAR']],
- fraud:[['0.50','ROC-AUC, no better than chance'],['76.45%','accuracy that hid it'],['53,503','insurance records']],
- jatim:[['R Shiny','interactive dashboard'],['K-Means','destinations grouped by price and rating'],['BPS','source of the tourism data']],
- mcf:[['5th','place in the finals, Actuarial Case Competition, MCF ITB 2024', 1],['3','people in the team'],['Markov','multiple-state model of health states']],
- quake:[['303','mainshocks extracted from the catalog'],['2','areas studied: Tangerang City and Pandeglang Regency'],['GPD','tail distribution fitted to magnitudes']],
- mayora:[['10','years in the pension fund portfolio plan'],['CAPM','stock valuation'],['Prophet','price trend forecast']],
- power:[['0.844','silhouette score'],['202.77','pseudo-F'],['34','provinces in 3 clusters']],
- cox:[['629.5','AIC of the Cox model'],['2','significant factors: divorce type and number of children']],
- pkm24:[['DJKI','registered copyright, no. 000668745'],['≈120','days, from preparation to dissemination'],['2','outputs: a research article and a policy brief']],
- diamond:[['92.72%','R² of the regression'],['≈54,000','diamonds in the data'],['4','predictors: cut, color, clarity and carat']]
-};
+/* NUMS (the cover figures) are filled from content/projects.json, see "data: projects" above */
 var GLYPH = {
  kartal:'<path class="g-m" d="M4 58H96"/><path class="g-l" d="M4 46 12 32 20 48 28 28 36 46 44 24 52 42 60 20"/><path class="g-l g-dash" d="M60 20 68 38 76 16 84 34 92 12"/>',
  arma:'<path class="g-a" d="M54 30 96 12V52Z"/><path class="g-l" d="M4 38 13 28 21 42 30 30 38 40 46 26 54 30"/><path class="g-l g-dash" d="M54 30 96 32"/>',
@@ -4228,6 +4140,7 @@ var GLYPH = {
  pkm24:'<path class="g-l" d="M70 24H90a6 6 0 0 1 6 6V44a6 6 0 0 1-6 6H86v8l-9-8H58a6 6 0 0 1-6-6V42"/><path class="g-al" d="M10 8H56a6 6 0 0 1 6 6V30a6 6 0 0 1-6 6H30l-10 9v-9H10a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6Z"/><path class="g-m" d="M14 18H50M14 26H40"/>',
  diamond:'<path class="g-m" d="M10 6V56H96"/><g class="g-f"><circle cx="18" cy="48" r="2.4"/><circle cx="26" cy="43" r="2.4"/><circle cx="31" cy="50" r="2.4"/><circle cx="38" cy="39" r="2.4"/><circle cx="46" cy="42" r="2.4"/><circle cx="52" cy="31" r="2.4"/><circle cx="60" cy="35" r="2.4"/><circle cx="66" cy="23" r="2.4"/><circle cx="74" cy="27" r="2.4"/><circle cx="82" cy="15" r="2.4"/><circle cx="88" cy="19" r="2.4"/></g><path class="g-l" d="M14 52 92 12"/>'
 };
+Object.keys(PGLYPH).forEach(function(id){ if (GLYPH[PGLYPH[id]]) GLYPH[id] = GLYPH[PGLYPH[id]]; });   /* a project can borrow another project's pictogram */
 /* Result charts on the project pages. Every figure is taken from the project's own report or paper; projects without numeric results (a dashboard, a qualitative study, a competition paper) have none.
    A chart is either bars (groups of rows, one or two series, an optional reference line) or stacked shares (rows).
    Options: dp decimals, unit suffix, neg (values are losses, shown with a minus), lw label column in px, keep (row labels are not translated), fixed (series names are not translated), hi (the one row to stress). */
@@ -4366,7 +4279,7 @@ $all('#view-experience .strip[data-gal]').forEach(fillStrip);
 (function(){
   var max = Math.max.apply(null, METHODS.map(function(m){ return m.ids.length; }));
   var SHORT = {kartal:'BI currency outflow', arma:'ARMA(1,1)', btc:'Bitcoin VaR', thesis:'Thesis', pkm:'PKM 2025', pkm24:'PKM 2024', 'var':'VaR portfolio', quake:'Earthquake risk', fraud:'Fraud detection', jatim:'Explore Jatim', power:'Electricity clustering', zencare:'ZenCare', mcf:'MCF case', mayora:'Mayora', cox:'Survival analysis', diamond:'Diamond regression'};
-  $('#methods').innerHTML = '<li class="m-head" aria-hidden="true"><span>Method, and the projects that used it</span><span>Projects</span></li>' + METHODS.map(function(m, mi){ var names = m.ids.map(function(id){ return SHORT[id] || BY_ID[id].title; }); return '<li><button type="button" class="m-btn" data-method="' + m.key + '" title="Show these projects"><span class="m-lab"><b>' + esc(m.label) + '</b><small>' + esc(names.join(' · ')) + '</small></span><span class="m-bar" aria-hidden="true"><i style="--i:' + mi + ';width:' + (m.ids.length / max * 100).toFixed(1) + '%"></i></span><span class="m-n">' + m.ids.length + ' project' + (m.ids.length > 1 ? 's' : '') + '</span></button></li>'; }).join('');
+  $('#methods').innerHTML = '<li class="m-head" aria-hidden="true"><span>Method, and the projects that used it</span><span>Projects</span></li>' + METHODS.map(function(m, mi){ var names = m.ids.map(function(id){ return BY_ID[id].short || SHORT[id] || BY_ID[id].title; }); return '<li><button type="button" class="m-btn" data-method="' + m.key + '" title="Show these projects"><span class="m-lab"><b>' + esc(m.label) + '</b><small>' + esc(names.join(' · ')) + '</small></span><span class="m-bar" aria-hidden="true"><i style="--i:' + mi + ';width:' + (m.ids.length / max * 100).toFixed(1) + '%"></i></span><span class="m-n">' + m.ids.length + ' project' + (m.ids.length > 1 ? 's' : '') + '</span></button></li>'; }).join('');
   $('#methods').addEventListener('click', function(e){ var b = e.target.closest('[data-method]'); if (!b) return; state.method = b.getAttribute('data-method'); state.domain = 'all'; state.led = false; location.hash = '#projects'; });
   var counts = {}; CERTS.forEach(function(c){ counts[c.g] = (counts[c.g] || 0) + 1; });
   var CGI = {all:'grid', cert:'badge', award:'trophy', training:'cap', org:'fileSign', ip:'copyright'};

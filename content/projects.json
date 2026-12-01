@@ -1,0 +1,3024 @@
+{
+  "projects": [
+    {
+      "id": "kartal",
+      "title": "Forecasting Bank Indonesia’s currency outflow in Surabaya",
+      "when": "May 2025",
+      "end": "2025-05",
+      "context": "Financial Forecasting Methods course",
+      "domain": "stat",
+      "role": "lead",
+      "tools": "Minitab",
+      "method": "Seasonal ARIMA, Box-Cox, ACF and PACF",
+      "result": "SARIMA(2,1,2)(1,1,1)[12] with an RMSE of 0.734",
+      "key": "RMSE 0.734",
+      "question": "How much currency does Bank Indonesia’s Surabaya office send out each month, and can a seasonal model forecast it two years ahead?",
+      "did": [
+        "Modeled the monthly currency outflow of Bank Indonesia’s Surabaya office (KPW), 2003 to 2014, in trillions of rupiah.",
+        "Checked stationarity with Box-Cox and differencing, read candidate orders from the ACF and PACF, and compared eight seasonal ARIMA models in Minitab.",
+        "Chose ARIMA(2,1,2)(1,1,1)[12] by the lowest RMSE and forecast every month of 2015 and 2016."
+      ],
+      "ordered": false,
+      "outcome": [
+        "An RMSE of 0.734, against 1.249 for the model read straight off the ACF and PACF."
+      ],
+      "part": "Led a two-person team.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/forecast",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_kartal",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_kartal",
+          "label": "Report",
+          "caption": "Report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "0.734",
+          "label": "RMSE of the chosen SARIMA model",
+          "translate": false
+        },
+        {
+          "value": "8",
+          "label": "seasonal ARIMA models compared",
+          "translate": false
+        },
+        {
+          "value": "24",
+          "label": "months forecast, 2015 and 2016",
+          "translate": false
+        }
+      ],
+      "glyph": "kartal",
+      "short": "BI currency outflow",
+      "methods": [
+        "ts"
+      ],
+      "tr": {
+        "id": {
+          "title": "Peramalan outflow uang kartal Bank Indonesia di Surabaya",
+          "when": "Mei 2025",
+          "method": "ARIMA musiman, Box-Cox, ACF dan PACF",
+          "result": "SARIMA(2,1,2)(1,1,1)[12] dengan RMSE 0.734",
+          "question": "Berapa banyak uang kartal yang dikeluarkan kantor Bank Indonesia di Surabaya setiap bulan, dan bisakah model musiman meramalkannya dua tahun ke depan?",
+          "part": "Memimpin tim beranggotakan dua orang.",
+          "did": [
+            "Memodelkan outflow uang kartal bulanan Kantor Perwakilan Bank Indonesia Surabaya (KPW), 2003 sampai 2014, dalam triliun rupiah.",
+            "Memeriksa stasioneritas dengan Box-Cox dan differencing, membaca kandidat orde dari ACF dan PACF, dan membandingkan delapan model ARIMA musiman di Minitab.",
+            "Memilih ARIMA(2,1,2)(1,1,1)[12] berdasarkan RMSE terendah dan meramalkan setiap bulan pada 2015 dan 2016."
+          ],
+          "outcome": [
+            "RMSE 0.734, dibandingkan 1.249 untuk model yang langsung dibaca dari ACF dan PACF."
+          ],
+          "nums": [
+            "RMSE model SARIMA terpilih",
+            "model ARIMA musiman yang dibandingkan",
+            "bulan yang diramal, 2015 dan 2016"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": "Laporan, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "预测印尼央行泗水代表处的现金投放",
+          "when": "2025年5月",
+          "method": "季节性 ARIMA、Box-Cox、ACF 与 PACF",
+          "result": "SARIMA(2,1,2)(1,1,1)[12]，RMSE 为 0.734",
+          "question": "印尼央行泗水代表处每月投放多少现金？季节性模型能否预测未来两年？",
+          "part": "担任两人团队的负责人。",
+          "did": [
+            "对印尼央行泗水代表处（KPW）2003 至 2014 年的月度现金投放（万亿印尼盾）进行建模。",
+            "用 Box-Cox 变换和差分检验平稳性，从 ACF 和 PACF 读取候选阶数，并在 Minitab 中比较了八个季节性 ARIMA 模型。",
+            "按 RMSE 最低选定 ARIMA(2,1,2)(1,1,1)[12]，并预测了 2015 年和 2016 年的每个月。"
+          ],
+          "outcome": [
+            "RMSE 为 0.734，而直接根据 ACF 和 PACF 选定的模型为 1.249。"
+          ],
+          "nums": [
+            "所选 SARIMA 模型的 RMSE",
+            "个季节性 ARIMA 模型参与比较",
+            "个月的预测，2015 和 2016 年"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": "报告封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Прогноз выпуска наличных Банком Индонезии в Сурабае",
+          "when": "май 2025",
+          "method": "Сезонная ARIMA, Box-Cox, ACF и PACF",
+          "result": "SARIMA(2,1,2)(1,1,1)[12] с RMSE 0.734",
+          "question": "Сколько наличных ежемесячно выпускает отделение Банка Индонезии в Сурабае, и может ли сезонная модель спрогнозировать это на два года вперёд?",
+          "part": "Руководил командой из двух человек.",
+          "did": [
+            "Смоделировал ежемесячный выпуск наличных отделением Банка Индонезии в Сурабае (KPW) за 2003–2014 годы, в триллионах рупий.",
+            "Проверил стационарность преобразованием Бокса–Кокса и дифференцированием, определил кандидатные порядки по ACF и PACF и сравнил восемь сезонных моделей ARIMA в Minitab.",
+            "Выбрал ARIMA(2,1,2)(1,1,1)[12] по наименьшему RMSE и спрогнозировал каждый месяц 2015 и 2016 годов."
+          ],
+          "outcome": [
+            "RMSE 0.734 против 1.249 у модели, выбранной непосредственно по ACF и PACF."
+          ],
+          "nums": [
+            "RMSE выбранной модели SARIMA",
+            "сезонных моделей ARIMA в сравнении",
+            "месяца прогноза, 2015 и 2016 годы"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": "Отчёт, обложка"
+            }
+          ]
+        },
+        "de": {
+          "title": "Prognose des Bargeldabflusses der Bank Indonesia in Surabaya",
+          "when": "Mai 2025",
+          "method": "Saisonales ARIMA, Box-Cox, ACF und PACF",
+          "result": "SARIMA(2,1,2)(1,1,1)[12] mit einem RMSE von 0.734",
+          "question": "Wie viel Bargeld gibt das Büro der Bank Indonesia in Surabaya jeden Monat aus, und kann ein saisonales Modell das zwei Jahre im Voraus prognostizieren?",
+          "part": "Leitung eines Zweierteams.",
+          "did": [
+            "Den monatlichen Bargeldabfluss des Büros der Bank Indonesia in Surabaya (KPW) von 2003 bis 2014 in Billionen Rupiah modelliert.",
+            "Die Stationarität mit Box-Cox und Differenzenbildung geprüft, Kandidatenordnungen aus ACF und PACF abgelesen und acht saisonale ARIMA-Modelle in Minitab verglichen.",
+            "ARIMA(2,1,2)(1,1,1)[12] nach dem niedrigsten RMSE ausgewählt und jeden Monat von 2015 und 2016 prognostiziert."
+          ],
+          "outcome": [
+            "Ein RMSE von 0.734, gegenüber 1.249 für das direkt aus ACF und PACF abgelesene Modell."
+          ],
+          "nums": [
+            "RMSE des gewählten SARIMA-Modells",
+            "saisonale ARIMA-Modelle verglichen",
+            "Monate prognostiziert, 2015 und 2016"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": "Bericht, Titelseite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "arma",
+      "title": "ARMA(1,1) forecasting, by software and by hand",
+      "when": "Apr 2025",
+      "end": "2025-04",
+      "context": "Financial Forecasting Methods course",
+      "domain": "stat",
+      "role": "member",
+      "tools": "Minitab, Python",
+      "method": "ARMA(1,1), Box-Cox, ACF and PACF, MSE",
+      "result": "Hand forecasts reached an MSE of 3.309, against 5.068 by software",
+      "key": "MSE 3.309",
+      "question": "Can a simple ARMA(1,1) model forecast the series well, and do hand calculations agree with the software?",
+      "did": [
+        "Split the series into training and testing data, checked stationarity with a Box-Cox test and identified the order from the ACF and PACF.",
+        "Estimated ARMA(1,1) with φ = 0.7788 and θ = −0.4863, and confirmed white-noise, normally distributed residuals.",
+        "Produced point and interval forecasts both in software and by hand."
+      ],
+      "ordered": false,
+      "outcome": [
+        "An MSE of 3.309 for the hand forecasts, against 5.068 for the software."
+      ],
+      "part": "Member of a six-person team.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/forecast",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_arma",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_arma",
+          "label": "Report",
+          "caption": "Report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "3.309",
+          "label": "MSE of the hand forecasts",
+          "translate": false
+        },
+        {
+          "value": "5.068",
+          "label": "MSE of the software forecasts",
+          "translate": false
+        },
+        {
+          "value": "0.7788",
+          "label": "estimated AR coefficient φ",
+          "translate": false
+        }
+      ],
+      "glyph": "arma",
+      "short": "ARMA(1,1)",
+      "methods": [
+        "ts"
+      ],
+      "tr": {
+        "id": {
+          "title": "Peramalan ARMA(1,1) dengan software dan perhitungan manual",
+          "method": "ARMA(1,1), Box-Cox, ACF dan PACF, MSE",
+          "result": "Peramalan manual mencapai MSE 3.309, dibandingkan 5.068 dengan software",
+          "question": "Bisakah model ARMA(1,1) sederhana meramalkan deret ini dengan baik, dan apakah hasil perhitungan manual sesuai dengan software?",
+          "part": "Anggota tim beranggotakan enam orang.",
+          "did": [
+            "Membagi deret menjadi data training dan testing, memeriksa stasioneritas dengan uji Box-Cox, dan mengidentifikasi orde dari ACF dan PACF.",
+            "Mengestimasi ARMA(1,1) dengan φ = 0.7788 dan θ = −0.4863, serta memastikan residual white noise dan berdistribusi normal.",
+            "Membuat peramalan titik dan rentang, baik dengan software maupun secara manual."
+          ],
+          "outcome": [
+            "MSE 3.309 untuk peramalan manual, dibandingkan 5.068 untuk software."
+          ],
+          "nums": [
+            "MSE peramalan manual",
+            "MSE peramalan perangkat lunak",
+            "estimasi koefisien AR φ"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": "Laporan, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "ARMA(1,1) 预测：软件计算与手工计算",
+          "when": "2025年4月",
+          "method": "ARMA(1,1)、Box-Cox、ACF 与 PACF、MSE",
+          "result": "手工预测的 MSE 为 3.309，软件为 5.068",
+          "question": "简单的 ARMA(1,1) 模型能否很好地预测这一序列？手工计算与软件结果是否一致？",
+          "part": "六人团队成员。",
+          "did": [
+            "将序列划分为训练集和测试集，用 Box-Cox 检验平稳性，并根据 ACF 和 PACF 识别阶数。",
+            "估计 ARMA(1,1)，φ = 0.7788、θ = −0.4863，并确认残差为白噪声且服从正态分布。",
+            "分别用软件和手工计算做出点预测和区间预测。"
+          ],
+          "outcome": [
+            "手工预测的 MSE 为 3.309，软件为 5.068。"
+          ],
+          "nums": [
+            "手算预测的 MSE",
+            "软件预测的 MSE",
+            "AR 系数 φ 的估计值"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": "报告封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Прогноз ARMA(1,1): программой и вручную",
+          "when": "апр. 2025",
+          "method": "ARMA(1,1), Box-Cox, ACF и PACF, MSE",
+          "result": "Ручной прогноз дал MSE 3.309 против 5.068 у программы",
+          "question": "Может ли простая модель ARMA(1,1) хорошо спрогнозировать ряд, и совпадают ли ручные расчёты с результатами программы?",
+          "part": "Участник команды из шести человек.",
+          "did": [
+            "Разделил ряд на обучающую и тестовую выборки, проверил стационарность тестом Бокса–Кокса и определил порядок по ACF и PACF.",
+            "Оценил ARMA(1,1) с φ = 0.7788 и θ = −0.4863 и подтвердил, что остатки — белый шум с нормальным распределением.",
+            "Построил точечные и интервальные прогнозы — и в программе, и вручную."
+          ],
+          "outcome": [
+            "MSE 3.309 у ручного прогноза против 5.068 у программы."
+          ],
+          "nums": [
+            "MSE прогнозов, рассчитанных вручную",
+            "MSE прогнозов программы",
+            "оценка коэффициента AR φ"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": "Отчёт, обложка"
+            }
+          ]
+        },
+        "de": {
+          "title": "ARMA(1,1)-Prognose, per Software und von Hand",
+          "when": "Apr. 2025",
+          "method": "ARMA(1,1), Box-Cox, ACF und PACF, MSE",
+          "result": "Die Handrechnung erreichte einen MSE von 3.309, die Software 5.068",
+          "question": "Kann ein einfaches ARMA(1,1)-Modell die Reihe gut prognostizieren, und stimmen Handrechnung und Software überein?",
+          "part": "Mitglied eines sechsköpfigen Teams.",
+          "did": [
+            "Die Reihe in Trainings- und Testdaten aufgeteilt, die Stationarität mit einem Box-Cox-Test geprüft und die Ordnung aus ACF und PACF bestimmt.",
+            "ARMA(1,1) mit φ = 0.7788 und θ = −0.4863 geschätzt und bestätigt, dass die Residuen weißes Rauschen und normalverteilt sind.",
+            "Punkt- und Intervallprognosen sowohl per Software als auch von Hand erstellt."
+          ],
+          "outcome": [
+            "Ein MSE von 3.309 für die Handrechnung, gegenüber 5.068 für die Software."
+          ],
+          "nums": [
+            "MSE der von Hand gerechneten Prognosen",
+            "MSE der Software-Prognosen",
+            "geschätzter AR-Koeffizient φ"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": "Bericht, Titelseite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "btc",
+      "title": "Monte Carlo Value at Risk for Bitcoin",
+      "when": "May 2025",
+      "end": "2025-05",
+      "context": "Business Intelligence course",
+      "domain": "fin",
+      "role": "solo",
+      "tools": "R (RStudio), R Markdown",
+      "method": "Monte Carlo simulation, parametric and empirical VaR",
+      "result": "Daily VaR of −5.02% at 90% and −6.55% at 95%",
+      "key": "VaR 90%: −5.02%",
+      "question": "How much could Bitcoin lose in a day, and how stable is that estimate when the simulation is repeated?",
+      "did": [
+        "Turned daily Bitcoin closing prices into daily returns in R.",
+        "Simulated 365 daily returns from a normal distribution fitted to the history, and repeated the simulation 1,000 times.",
+        "Estimated daily VaR at 90% and 95%, and compared the parametric and empirical-quantile approaches."
+      ],
+      "ordered": false,
+      "outcome": [
+        "An average daily VaR of −5.02% at 90% (−4.98% from empirical quantiles) and −6.55% at 95%."
+      ],
+      "part": "Solo analysis, published on RPubs.",
+      "link": "https://rpubs.com/naufalabdul11/1315294",
+      "linkText": "Open on RPubs",
+      "model": "",
+      "noReq": true,
+      "req": "",
+      "cover": "doc_btc",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_btc",
+          "label": "R Markdown",
+          "caption": "R Markdown report on RPubs, first screen"
+        }
+      ],
+      "nums": [
+        {
+          "value": "−5.02%",
+          "label": "average daily VaR at 90%",
+          "translate": false
+        },
+        {
+          "value": "−6.55%",
+          "label": "average daily VaR at 95%",
+          "translate": false
+        },
+        {
+          "value": "1,000",
+          "label": "repeated simulations",
+          "translate": false
+        }
+      ],
+      "glyph": "btc",
+      "short": "Bitcoin VaR",
+      "methods": [
+        "risk",
+        "sim"
+      ],
+      "tr": {
+        "id": {
+          "title": "Value at Risk Bitcoin dengan simulasi Monte Carlo",
+          "when": "Mei 2025",
+          "method": "Simulasi Monte Carlo, VaR parametrik dan empiris",
+          "result": "VaR harian −5.02% pada 90% dan −6.55% pada 95%",
+          "question": "Berapa kerugian harian Bitcoin yang mungkin terjadi, dan seberapa stabil perkiraan itu jika simulasinya diulang?",
+          "part": "Analisis mandiri, dipublikasikan di RPubs.",
+          "linkText": "Buka di RPubs",
+          "did": [
+            "Mengubah harga penutupan harian Bitcoin menjadi return harian di R.",
+            "Menyimulasikan 365 return harian dari distribusi normal yang di-fitting pada data historis, dan mengulang simulasinya 1,000 kali.",
+            "Mengestimasi VaR harian pada 90% dan 95%, serta membandingkan pendekatan parametrik dan kuantil empiris."
+          ],
+          "outcome": [
+            "Rata-rata VaR harian −5.02% pada 90% (−4.98% dari kuantil empiris) dan −6.55% pada 95%."
+          ],
+          "nums": [
+            "rata-rata VaR harian pada 90%",
+            "rata-rata VaR harian pada 95%",
+            "kali simulasi diulang"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": "Laporan R Markdown di RPubs, tampilan pertama"
+            }
+          ]
+        },
+        "zh": {
+          "title": "比特币的蒙特卡洛风险价值",
+          "when": "2025年5月",
+          "method": "蒙特卡洛模拟、参数法与经验 VaR",
+          "result": "每日 VaR：90% 水平为 −5.02%，95% 水平为 −6.55%",
+          "question": "比特币一天可能损失多少？重复模拟时这一估计有多稳定？",
+          "part": "独立完成的分析，发布于 RPubs。",
+          "linkText": "在 RPubs 上打开",
+          "did": [
+            "在 R 中将比特币每日收盘价转换为日收益率。",
+            "从拟合历史数据的正态分布中模拟 365 个日收益率，并重复模拟 1,000 次。",
+            "估计 90% 和 95% 水平的每日 VaR，并比较参数法与经验分位数法。"
+          ],
+          "outcome": [
+            "90% 水平的平均每日 VaR 为 −5.02%（经验分位数法为 −4.98%），95% 水平为 −6.55%。"
+          ],
+          "nums": [
+            "90% 置信水平下的平均日 VaR",
+            "95% 置信水平下的平均日 VaR",
+            "次重复模拟"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": "RPubs 上的 R Markdown 报告首屏"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Value at Risk для биткоина методом Монте-Карло",
+          "when": "май 2025",
+          "method": "Моделирование Монте-Карло, параметрический и эмпирический VaR",
+          "result": "Дневной VaR −5.02% на уровне 90% и −6.55% на уровне 95%",
+          "question": "Сколько может потерять биткоин за день и насколько устойчива эта оценка при повторении моделирования?",
+          "part": "Самостоятельный анализ, опубликован на RPubs.",
+          "linkText": "Открыть на RPubs",
+          "did": [
+            "Преобразовал ежедневные цены закрытия биткоина в дневные доходности в R.",
+            "Смоделировал 365 дневных доходностей из нормального распределения, подобранного по истории, и повторил моделирование 1,000 раз.",
+            "Оценил дневной VaR на уровнях 90% и 95% и сравнил параметрический подход и подход эмпирических квантилей."
+          ],
+          "outcome": [
+            "Средний дневной VaR −5.02% на уровне 90% (−4.98% по эмпирическим квантилям) и −6.55% на уровне 95%."
+          ],
+          "nums": [
+            "средний дневной VaR при 90%",
+            "средний дневной VaR при 95%",
+            "повторов моделирования"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": "Отчёт R Markdown на RPubs, первый экран"
+            }
+          ]
+        },
+        "de": {
+          "title": "Monte-Carlo-Value-at-Risk für Bitcoin",
+          "when": "Mai 2025",
+          "method": "Monte-Carlo-Simulation, parametrischer und empirischer VaR",
+          "result": "Täglicher VaR von −5.02% bei 90% und −6.55% bei 95%",
+          "question": "Wie viel könnte Bitcoin an einem Tag verlieren, und wie stabil ist diese Schätzung, wenn die Simulation wiederholt wird?",
+          "part": "Eigene Analyse, auf RPubs veröffentlicht.",
+          "linkText": "Auf RPubs öffnen",
+          "did": [
+            "Tägliche Bitcoin-Schlusskurse in R in Tagesrenditen umgerechnet.",
+            "365 Tagesrenditen aus einer an die Historie angepassten Normalverteilung simuliert und die Simulation 1,000-mal wiederholt.",
+            "Den täglichen VaR bei 90% und 95% geschätzt und den parametrischen Ansatz mit empirischen Quantilen verglichen."
+          ],
+          "outcome": [
+            "Ein durchschnittlicher täglicher VaR von −5.02% bei 90% (−4.98% aus empirischen Quantilen) und −6.55% bei 95%."
+          ],
+          "nums": [
+            "durchschnittlicher Tages-VaR bei 90%",
+            "durchschnittlicher Tages-VaR bei 95%",
+            "wiederholte Simulationen"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": "R-Markdown-Bericht auf RPubs, erste Ansicht"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kasir",
+      "title": "Cashier and bookkeeping app for a motorcycle wash",
+      "when": "Nov 2026",
+      "end": "2026-11",
+      "context": "Independent project for a family business",
+      "domain": "ml",
+      "role": "solo",
+      "tools": "Google Sheets, Google Apps Script",
+      "method": "Google Apps Script web app on Google Sheets",
+      "result": "One app for the counter, the wash queue, stock, wages and the daily cash closing",
+      "key": "Apps Script web app",
+      "question": "A motorcycle wash run by my family kept its books by hand: the cash in the drawer did not always match the takings, and washing supplies ran out without warning. Could one simple app keep the books for the owner and the cashier?",
+      "did": [
+        "Built a web app in Google Apps Script on top of Google Sheets, with separate logins for the owner, the cashier and the washers, each protected by a PIN.",
+        "At the counter the cashier types a plate number: the customer’s record and motorcycle size come up, the price follows the size and the package, payment is cash or QRIS, and the receipt goes out as a PDF or a WhatsApp message.",
+        "Each plate keeps a visit history, and a queue shows which motorcycles are waiting, being washed or done.",
+        "For the owner: stock that falls with the material each service uses, crew wages, expenses, a daily cash closing that shows any variance, and a dashboard of daily targets, peak hours and monthly profit against break-even."
+      ],
+      "ordered": false,
+      "outcome": [
+        "A working app, with an explainer video that walks the owner and the cashier through each screen."
+      ],
+      "part": "All of it: the design, the code and the explainer video.",
+      "link": "demo-kasir.html",
+      "linkText": "Try the demo",
+      "model": "",
+      "noReq": true,
+      "req": "",
+      "cover": "doc_kasir_app",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_kasir_app",
+          "label": "App",
+          "caption": "Cashier screen from the public demo (sample data)"
+        },
+        {
+          "image": "doc_kasir_nota",
+          "label": "Receipt",
+          "caption": "A receipt from the public demo (sample data)"
+        }
+      ],
+      "nums": [
+        {
+          "value": "5",
+          "label": "screens: cashier, queue, dashboard, today and stock",
+          "translate": false
+        },
+        {
+          "value": "3",
+          "label": "roles with their own PIN: owner, cashier and washer",
+          "translate": false
+        },
+        {
+          "value": "2",
+          "label": "payment methods: cash and QRIS",
+          "translate": false
+        }
+      ],
+      "glyph": "kasir",
+      "short": "",
+      "methods": [
+        "geo"
+      ],
+      "tr": {
+        "id": {
+          "title": "Aplikasi kasir dan pembukuan untuk usaha cuci motor",
+          "when": "Nov 2026",
+          "context": "Proyek mandiri untuk usaha keluarga",
+          "tools": "Google Sheets, Google Apps Script",
+          "method": "Aplikasi web Google Apps Script di atas Google Sheets",
+          "result": "Satu aplikasi untuk kasir, antrean cuci, stok, upah, dan tutup kas harian",
+          "question": "Usaha cuci motor keluarga saya masih mencatat pembukuan secara manual: uang di laci tidak selalu cocok dengan pemasukan, dan bahan cuci bisa habis tanpa peringatan. Bisakah satu aplikasi sederhana mengurus pembukuan untuk pemilik dan kasir?",
+          "part": "Seluruhnya: desain, kode, dan video penjelasannya.",
+          "linkText": "Coba demonya",
+          "did": [
+            "Membangun aplikasi web dengan Google Apps Script di atas Google Sheets, dengan login terpisah untuk pemilik, kasir, dan pencuci yang masing-masing dilindungi PIN.",
+            "Di meja kasir, kasir mengetik plat nomor: data pelanggan dan ukuran motor langsung muncul, harga mengikuti ukuran dan paket, pembayaran bisa tunai atau QRIS, dan nota dikirim sebagai PDF atau pesan WhatsApp.",
+            "Setiap plat nomor menyimpan riwayat kunjungan, dan antrean menunjukkan motor mana yang menunggu, sedang dicuci, atau sudah selesai.",
+            "Untuk pemilik: stok yang berkurang sesuai bahan yang dipakai tiap layanan, upah pencuci, pengeluaran, tutup kas harian yang menampilkan selisih, dan dashboard target harian, jam ramai, serta laba bulanan terhadap titik impas."
+          ],
+          "outcome": [
+            "Aplikasi yang berfungsi, dilengkapi video penjelasan yang memandu pemilik dan kasir melalui setiap layar."
+          ],
+          "nums": [
+            "layar: kasir, antrean, dashboard, hari ini, dan stok",
+            "peran dengan PIN masing-masing: pemilik, kasir, dan pencuci",
+            "metode bayar: tunai dan QRIS"
+          ],
+          "docs": [
+            {
+              "label": "Aplikasi",
+              "caption": "Layar kasir dari demo publik (data contoh)"
+            },
+            {
+              "label": "Nota",
+              "caption": "Nota dari demo publik (data contoh)"
+            }
+          ]
+        },
+        "zh": {
+          "title": "摩托车洗车店的收银与记账应用",
+          "when": "2026年11月",
+          "context": "为家族生意开发的独立项目",
+          "tools": "Google Sheets、Google Apps Script",
+          "method": "基于 Google Sheets 的 Google Apps Script 网页应用",
+          "result": "一款应用涵盖收银台、洗车排队、库存、工资和每日现金结算",
+          "question": "我家经营的摩托车洗车店一直手工记账：抽屉里的现金常常与营业额对不上，洗车耗材也会在毫无预警的情况下用完。一款简单的应用能否替店主和收银员把账管好？",
+          "part": "全部由我完成：设计、代码和讲解视频。",
+          "linkText": "试用演示",
+          "did": [
+            "在 Google Sheets 上用 Google Apps Script 构建网页应用，店主、收银员和洗车工分别登录，各自设有 PIN 码保护。",
+            "收银员在柜台输入车牌号：顾客记录和摩托车尺寸随即显示，价格按尺寸和套餐计算，可用现金或 QRIS 付款，收据以 PDF 或 WhatsApp 消息发出。",
+            "每个车牌都保存到店记录，排队界面显示哪些摩托车在等待、正在清洗或已完成。",
+            "面向店主：库存随每项服务消耗的材料自动扣减，另有员工工资、支出、显示差额的每日现金结算，以及展示每日目标、高峰时段和月利润对比盈亏平衡点的仪表盘。"
+          ],
+          "outcome": [
+            "一款可用的应用，并附有讲解视频，带店主和收银员逐一了解每个界面。"
+          ],
+          "nums": [
+            "个界面：收银、排队、仪表盘、今日和库存",
+            "种角色各有 PIN：店主、收银员和洗车工",
+            "种付款方式：现金和 QRIS"
+          ],
+          "docs": [
+            {
+              "label": "应用",
+              "caption": "收银界面，截自公开演示（示例数据）"
+            },
+            {
+              "label": "收据",
+              "caption": "公开演示中的收据（示例数据）"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Кассовое и бухгалтерское приложение для мойки мотоциклов",
+          "when": "нояб. 2026",
+          "context": "Самостоятельный проект для семейного бизнеса",
+          "tools": "Google Sheets, Google Apps Script",
+          "method": "Веб-приложение на Google Apps Script поверх Google Sheets",
+          "result": "Одно приложение для кассы, очереди на мойку, запасов, оплаты труда и ежедневного закрытия кассы",
+          "question": "Мойка мотоциклов, которой управляет моя семья, вела учёт вручную: наличные в кассе не всегда сходились с выручкой, а моющие средства заканчивались без предупреждения. Может ли одно простое приложение вести учёт для владельца и кассира?",
+          "part": "Всё: дизайн, код и обучающее видео.",
+          "linkText": "Открыть демо",
+          "did": [
+            "Создал веб-приложение на Google Apps Script поверх Google Sheets с отдельными входами для владельца, кассира и мойщиков, каждый защищён PIN-кодом.",
+            "На кассе кассир вводит номер: появляются карточка клиента и размер мотоцикла, цена зависит от размера и пакета, оплата наличными или через QRIS, а чек уходит в виде PDF или сообщения в WhatsApp.",
+            "По каждому номеру хранится история посещений, а очередь показывает, какие мотоциклы ждут, моются или уже готовы.",
+            "Для владельца: запасы, которые уменьшаются на расход материала каждой услуги, зарплата мойщиков, расходы, ежедневное закрытие кассы с показом расхождений и панель с дневными целями, часами пик и месячной прибылью относительно точки безубыточности."
+          ],
+          "outcome": [
+            "Работающее приложение и обучающее видео, которое проводит владельца и кассира по каждому экрану."
+          ],
+          "nums": [
+            "экранов: касса, очередь, панель, сегодня и запасы",
+            "роли со своим PIN-кодом: владелец, кассир и мойщик",
+            "способа оплаты: наличные и QRIS"
+          ],
+          "docs": [
+            {
+              "label": "Приложение",
+              "caption": "Экран кассы из публичной демоверсии (примерные данные)"
+            },
+            {
+              "label": "Чек",
+              "caption": "Чек из публичной демоверсии (примерные данные)"
+            }
+          ]
+        },
+        "de": {
+          "title": "Kassen- und Buchhaltungs-App für eine Motorradwäsche",
+          "when": "Nov. 2026",
+          "context": "Eigenständiges Projekt für ein Familienunternehmen",
+          "tools": "Google Sheets, Google Apps Script",
+          "method": "Web-App mit Google Apps Script auf Basis von Google Sheets",
+          "result": "Eine App für Kasse, Warteschlange, Lager, Löhne und den täglichen Kassenabschluss",
+          "question": "Eine Motorradwäsche meiner Familie führte ihre Bücher von Hand: Das Bargeld in der Kasse stimmte nicht immer mit den Einnahmen überein, und Reinigungsmittel gingen ohne Vorwarnung aus. Kann eine einfache App die Buchhaltung für Inhaber und Kassierer übernehmen?",
+          "part": "Alles: das Design, der Code und das Erklärvideo.",
+          "linkText": "Demo ausprobieren",
+          "did": [
+            "Eine Web-App mit Google Apps Script auf Basis von Google Sheets gebaut, mit getrennten Anmeldungen für Inhaber, Kassierer und Wäscher, jeweils durch eine PIN geschützt.",
+            "An der Kasse tippt der Kassierer das Kennzeichen ein: Kundendaten und Motorradgröße erscheinen, der Preis richtet sich nach Größe und Paket, bezahlt wird bar oder per QRIS, und der Beleg geht als PDF oder WhatsApp-Nachricht hinaus.",
+            "Jedes Kennzeichen hat einen Besuchsverlauf, und eine Warteschlange zeigt, welche Motorräder warten, gerade gewaschen werden oder fertig sind.",
+            "Für den Inhaber: ein Lagerbestand, der um das je Leistung verbrauchte Material sinkt, Löhne, Ausgaben, ein täglicher Kassenabschluss, der jede Differenz zeigt, und ein Dashboard mit Tageszielen, Stoßzeiten und dem Monatsgewinn gegenüber der Gewinnschwelle."
+          ],
+          "outcome": [
+            "Eine funktionierende App mit einem Erklärvideo, das Inhaber und Kassierer durch jede Ansicht führt."
+          ],
+          "nums": [
+            "Ansichten: Kasse, Warteschlange, Dashboard, Heute und Lager",
+            "Rollen mit eigener PIN: Inhaber, Kassierer und Wäscher",
+            "Zahlungsarten: bar und QRIS"
+          ],
+          "docs": [
+            {
+              "label": "App",
+              "caption": "Kassenansicht aus der öffentlichen Demo (Beispieldaten)"
+            },
+            {
+              "label": "Beleg",
+              "caption": "Ein Beleg aus der öffentlichen Demo (Beispieldaten)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thesis",
+      "title": "Aggregate claim loss risk, BPJS Ketenagakerjaan Surabaya",
+      "when": "Jan – Jun 2026",
+      "end": "2026-06",
+      "context": "Undergraduate thesis, Institut Teknologi Sepuluh Nopember",
+      "domain": "ins",
+      "role": "solo",
+      "tools": "Python in Google Colab",
+      "method": "Collective risk model, Panjer recursion and FFT, VaR and TVaR",
+      "result": "Panjer and FFT agree to 5.37 × 10⁻¹⁷; VaR and TVaR backtested",
+      "key": "|Panjer − FFT| ≈ 5.37 × 10⁻¹⁷",
+      "question": "BPJS Ketenagakerjaan pays work-accident (JKK) and death (JKM) benefits. An average tells you little about a bad period. How large can total claims get, and how far can that estimate be trusted?",
+      "did": [
+        "Assembled 66 months of JKK and JKM claims, July 2020 to December 2025. The Surabaya office’s series was incomplete, so I requested the full data from the East Java provincial office.",
+        "Fitted 4 claim-count and 6 claim-size distributions by maximum likelihood, screened them with chi-square and Anderson–Darling tests, and chose among the survivors by AIC and BIC.",
+        "Kept the geometric with a lognormal mixture for JKK, and the negative binomial with a scaled beta for JKM.",
+        "Built the aggregate loss distribution with Panjer recursion and with FFT under exponential tilting, estimated VaR and TVaR at 90, 95 and 99%, backtested them with the Kupiec test, and stress-tested the results."
+      ],
+      "ordered": true,
+      "outcome": [
+        "The two methods agree to 5.37 × 10⁻¹⁷, so the risk figures do not depend on the algorithm.",
+        "Manuscript in preparation for Jurnal Sains dan Seni ITS."
+      ],
+      "part": "All of it: the data request, the Python pipeline and the write-up.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/risk",
+      "noReq": false,
+      "req": "Request the thesis",
+      "cover": "doc_thesis_book",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_thesis_book",
+          "label": "Thesis",
+          "caption": "Thesis book, cover"
+        },
+        {
+          "image": "doc_thesis_paper",
+          "label": "Paper",
+          "caption": "Journal paper draft, first page"
+        }
+      ],
+      "nums": [
+        {
+          "value": "5.37 × 10<sup>−17</sup>",
+          "label": "largest gap between Panjer and FFT",
+          "translate": false
+        },
+        {
+          "value": "66",
+          "label": "months of JKK and JKM claims",
+          "translate": false
+        },
+        {
+          "value": "10",
+          "label": "distributions fitted: 4 count, 6 size",
+          "translate": false
+        }
+      ],
+      "glyph": "thesis",
+      "short": "Thesis",
+      "methods": [
+        "loss",
+        "fit",
+        "risk",
+        "erm"
+      ],
+      "tr": {
+        "id": {
+          "title": "Risiko kerugian klaim agregat, BPJS Ketenagakerjaan Surabaya",
+          "when": "Jan – Jun 2026",
+          "tools": "Python di Google Colab",
+          "method": "Model risiko kolektif, rekursi Panjer dan FFT, VaR dan TVaR",
+          "result": "Panjer dan FFT sepakat hingga 5.37 × 10⁻¹⁷; VaR dan TVaR di-backtest",
+          "question": "BPJS Ketenagakerjaan membayar manfaat kecelakaan kerja (JKK) dan kematian (JKM). Rata-rata tidak banyak bercerita tentang periode yang buruk. Seberapa besar total klaim bisa terjadi, dan seberapa jauh perkiraan itu bisa dipercaya?",
+          "part": "Semuanya: permintaan data, pipeline Python, dan penulisannya.",
+          "req": "Minta naskah tugas akhir",
+          "short": "Tugas akhir",
+          "did": [
+            "Mengumpulkan 66 bulan data klaim JKK dan JKM, Juli 2020 sampai Desember 2025. Data dari kantor Surabaya tidak lengkap, jadi saya meminta data lengkap ke kantor wilayah Jawa Timur.",
+            "Mencocokkan 4 distribusi jumlah klaim dan 6 distribusi ukuran klaim dengan maximum likelihood, menyaringnya dengan uji chi-square dan Anderson–Darling, lalu memilih di antara yang lolos berdasarkan AIC dan BIC.",
+            "Memilih geometrik dengan campuran lognormal untuk JKK, dan binomial negatif dengan beta berskala untuk JKM.",
+            "Membangun distribusi kerugian agregat dengan rekursi Panjer dan dengan FFT ber-exponential tilting, mengestimasi VaR dan TVaR pada 90, 95, dan 99%, mengujinya dengan uji Kupiec, dan melakukan stress test pada hasilnya."
+          ],
+          "outcome": [
+            "Kedua metode sepakat hingga 5.37 × 10⁻¹⁷, jadi angka risikonya tidak bergantung pada algoritme.",
+            "Naskah sedang disiapkan untuk Jurnal Sains dan Seni ITS."
+          ],
+          "nums": [
+            "selisih terbesar antara Panjer dan FFT",
+            "bulan data klaim JKK dan JKM",
+            "distribusi dicocokkan: 4 jumlah klaim, 6 ukuran klaim"
+          ],
+          "docs": [
+            {
+              "label": "Tugas akhir",
+              "caption": ""
+            },
+            {
+              "label": "Makalah",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "累计理赔损失风险，泗水 BPJS Ketenagakerjaan",
+          "when": "2026年1月 – 6月",
+          "tools": "Google Colab 中的 Python",
+          "method": "集体风险模型、Panjer 递推与 FFT、VaR 与 TVaR",
+          "result": "Panjer 与 FFT 结果一致至 5.37 × 10⁻¹⁷；VaR 与 TVaR 已回测",
+          "question": "BPJS Ketenagakerjaan 支付工伤（JKK）和身故（JKM）给付。平均值很难说明糟糕时期的情况。总理赔最多能有多大？这个估计又有多可信？",
+          "part": "全部：数据申请、Python 流程和论文写作。",
+          "req": "索取毕业论文",
+          "short": "毕业论文",
+          "did": [
+            "整理了 2020 年 7 月至 2025 年 12 月共 66 个月的 JKK 和 JKM 理赔数据。泗水办公室的数据不完整，因此我向东爪哇省级办公室申请了完整数据。",
+            "用最大似然法拟合 4 种理赔次数分布和 6 种理赔金额分布，以卡方检验和 Anderson–Darling 检验筛选，再按 AIC 和 BIC 从通过者中选择。",
+            "最终为 JKK 选定几何分布加对数正态混合，为 JKM 选定负二项分布加缩放贝塔。",
+            "用 Panjer 递推和带指数倾斜的 FFT 构建累计损失分布，估计 90%、95% 和 99% 的 VaR 与 TVaR，用 Kupiec 检验回测，并对结果进行压力测试。"
+          ],
+          "outcome": [
+            "两种方法一致至 5.37 × 10⁻¹⁷，因此风险数字不依赖于所用算法。",
+            "论文稿件正在准备投稿《Jurnal Sains dan Seni ITS》。"
+          ],
+          "nums": [
+            "Panjer 与 FFT 之间的最大差距",
+            "个月的 JKK 和 JKM 理赔数据",
+            "种拟合分布：4 种理赔次数、6 种理赔金额"
+          ],
+          "docs": [
+            {
+              "label": "毕业论文",
+              "caption": ""
+            },
+            {
+              "label": "论文",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Риск совокупных убытков по выплатам, BPJS Ketenagakerjaan, Сурабая",
+          "when": "янв. – июнь 2026",
+          "tools": "Python в Google Colab",
+          "method": "Модель коллективного риска, рекурсия Панджера и FFT, VaR и TVaR",
+          "result": "Панджер и FFT совпадают до 5.37 × 10⁻¹⁷; проведён бэктест VaR и TVaR",
+          "question": "BPJS Ketenagakerjaan выплачивает пособия при несчастных случаях на производстве (JKK) и в случае смерти (JKM). Среднее значение мало говорит о неблагоприятном периоде. Насколько большими могут быть совокупные выплаты и насколько можно доверять этой оценке?",
+          "part": "Всё: запрос данных, конвейер на Python и написание работы.",
+          "req": "Запросить дипломную работу",
+          "short": "Дипломная работа",
+          "did": [
+            "Собрал данные о выплатах JKK и JKM за 66 месяцев, с июля 2020 по декабрь 2025 года. Ряд отделения в Сурабае был неполным, поэтому я запросил полные данные в провинциальном отделении Восточной Явы.",
+            "Подобрал 4 распределения количества и 6 распределений размера выплат методом максимального правдоподобия, отсеял их критериями хи-квадрат и Андерсона–Дарлинга и выбрал среди прошедших по AIC и BIC.",
+            "Оставил геометрическое распределение со смесью логнормальных для JKK и отрицательное биномиальное с масштабированным бета для JKM.",
+            "Построил распределение совокупных убытков рекурсией Панджера и FFT с экспоненциальным наклоном, оценил VaR и TVaR на уровнях 90, 95 и 99%, провёл их бэктест критерием Купика и стресс-тестирование результатов."
+          ],
+          "outcome": [
+            "Оба метода совпадают до 5.37 × 10⁻¹⁷, поэтому оценки риска не зависят от алгоритма.",
+            "Рукопись готовится к публикации в Jurnal Sains dan Seni ITS."
+          ],
+          "nums": [
+            "наибольшее расхождение между Panjer и FFT",
+            "месяцев данных о выплатах JKK и JKM",
+            "подобранных распределений: 4 количества, 6 размера выплат"
+          ],
+          "docs": [
+            {
+              "label": "Дипломная работа",
+              "caption": ""
+            },
+            {
+              "label": "Работа",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Gesamtschadenrisiko, BPJS Ketenagakerjaan Surabaya",
+          "when": "Jan. – Juni 2026",
+          "method": "Kollektives Risikomodell, Panjer-Rekursion und FFT, VaR und TVaR",
+          "result": "Panjer und FFT stimmen bis auf 5.37 × 10⁻¹⁷ überein; VaR und TVaR rückgetestet",
+          "question": "Die BPJS Ketenagakerjaan zahlt Leistungen bei Arbeitsunfällen (JKK) und im Todesfall (JKM). Ein Durchschnitt sagt wenig über eine schlechte Periode aus. Wie hoch können die Gesamtschäden werden, und wie weit ist dieser Schätzung zu trauen?",
+          "part": "Alles: die Datenanfrage, die Python-Pipeline und die Ausarbeitung.",
+          "req": "Abschlussarbeit anfragen",
+          "short": "Abschlussarbeit",
+          "did": [
+            "66 Monate JKK- und JKM-Schäden zusammengetragen, Juli 2020 bis Dezember 2025. Die Reihe des Büros in Surabaya war unvollständig, deshalb habe ich die vollständigen Daten beim Provinzbüro Ostjava angefordert.",
+            "4 Schadenzahl- und 6 Schadenhöhenverteilungen per Maximum-Likelihood angepasst, mit Chi-Quadrat- und Anderson-Darling-Tests gefiltert und unter den verbleibenden nach AIC und BIC ausgewählt.",
+            "Für JKK die geometrische Verteilung mit einer Lognormal-Mischung behalten, für JKM die negative Binomialverteilung mit einer skalierten Betaverteilung.",
+            "Die Gesamtschadenverteilung mit Panjer-Rekursion und mit FFT unter exponentiellem Tilting aufgebaut, VaR und TVaR bei 90, 95 und 99% geschätzt, mit dem Kupiec-Test rückgetestet und die Ergebnisse Stresstests unterzogen."
+          ],
+          "outcome": [
+            "Die beiden Methoden stimmen bis auf 5.37 × 10⁻¹⁷ überein, daher hängen die Risikokennzahlen nicht vom Algorithmus ab.",
+            "Manuskript in Vorbereitung für das Jurnal Sains dan Seni ITS."
+          ],
+          "nums": [
+            "größte Abweichung zwischen Panjer und FFT",
+            "Monate JKK- und JKM-Schadendaten",
+            "angepasste Verteilungen: 4 Schadenzahl, 6 Schadenhöhe"
+          ],
+          "docs": [
+            {
+              "label": "Abschlussarbeit",
+              "caption": ""
+            },
+            {
+              "label": "Arbeit",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "zencare",
+      "title": "ZenCare: micro-insurance and ERM for gig workers",
+      "when": "Nov – Dec 2025",
+      "end": "2025-12",
+      "context": "Actuarial Management course",
+      "domain": "ins",
+      "role": "member",
+      "tools": "",
+      "method": "Premium setting, Bornhuetter–Ferguson reserves, profit testing",
+      "result": "Premiums, reserves and profit test built around a 150% RBC target",
+      "key": "Rp6,190 a month",
+      "question": "Gig-economy workers earn irregularly and are rarely covered. Could an insurer offer them simple micro-insurance and stay solvent?",
+      "did": [
+        "Co-designed two products, ZenCare and ZenCarePlus, inside an enterprise risk management framework.",
+        "Set the premiums, estimated technical reserves with the Bornhuetter–Ferguson method, and profit-tested the products."
+      ],
+      "ordered": false,
+      "outcome": [
+        "Premiums were set so the plan meets a 150% RBC target, a design assumption rather than a result; the stochastic check in my ZenCare model shows the capital a 1-in-200 year actually needs."
+      ],
+      "part": "The premiums, the Bornhuetter–Ferguson reserves and the profit testing.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/zencare",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_zencare",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_zencare",
+          "label": "Report",
+          "caption": "Final report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "Rp6,190",
+          "label": "ZenCare premium a month",
+          "translate": false
+        },
+        {
+          "value": "150%",
+          "label": "RBC target",
+          "translate": false
+        },
+        {
+          "value": "2",
+          "label": "products: ZenCare and ZenCarePlus",
+          "translate": false
+        }
+      ],
+      "glyph": "zencare",
+      "short": "ZenCare",
+      "methods": [
+        "price",
+        "erm"
+      ],
+      "tr": {
+        "id": {
+          "title": "ZenCare: asuransi mikro dan ERM untuk pekerja gig",
+          "when": "Nov – Des 2025",
+          "method": "Penetapan premi, cadangan Bornhuetter–Ferguson, profit testing",
+          "result": "Premi, cadangan, dan profit testing disusun dengan target RBC 150%",
+          "question": "Pekerja ekonomi gig berpenghasilan tidak tetap dan jarang terlindungi. Bisakah perusahaan asuransi menawarkan asuransi mikro yang sederhana bagi mereka dan tetap solven?",
+          "part": "Premi, cadangan Bornhuetter–Ferguson, dan profit testing.",
+          "did": [
+            "Merancang bersama dua produk, ZenCare dan ZenCarePlus, dalam kerangka manajemen risiko perusahaan (ERM).",
+            "Menetapkan premi, mengestimasi cadangan teknis dengan metode Bornhuetter–Ferguson, dan melakukan profit testing pada produk."
+          ],
+          "outcome": [
+            "Premi ditetapkan agar rencana memenuhi target RBC 150%, sebuah asumsi desain, bukan hasil; uji stokastik di model ZenCare saya menunjukkan modal yang sebenarnya dibutuhkan untuk tahun 1-dalam-200."
+          ],
+          "nums": [
+            "premi ZenCare per bulan",
+            "target RBC",
+            "produk: ZenCare dan ZenCarePlus"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "ZenCare：面向零工劳动者的微型保险与 ERM",
+          "when": "2025年11月 – 12月",
+          "method": "保费厘定、Bornhuetter–Ferguson 准备金、利润测试",
+          "result": "围绕 150% RBC 目标设计的保费、准备金和利润测试",
+          "question": "零工经济劳动者收入不稳定，很少得到保障。保险公司能否为他们提供简单的微型保险，同时保持偿付能力？",
+          "part": "保费、Bornhuetter–Ferguson 准备金和利润测试。",
+          "did": [
+            "在企业风险管理框架内共同设计了两款产品：ZenCare 和 ZenCarePlus。",
+            "厘定保费，用 Bornhuetter–Ferguson 方法估计技术准备金，并对产品进行利润测试。"
+          ],
+          "outcome": [
+            "保费的设定是为了让方案满足 150% 的 RBC 目标，这是设计假设而非结果；我的 ZenCare 模型中的随机检验展示了 200 年一遇实际需要的资本。"
+          ],
+          "nums": [
+            "ZenCare 月保费",
+            "RBC 目标",
+            "款产品：ZenCare 和 ZenCarePlus"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "ZenCare: микрострахование и ERM для работников платформенной занятости",
+          "when": "нояб. – дек. 2025",
+          "method": "Расчёт премий, резервы Борнхюттера–Фергюсона, тестирование прибыли",
+          "result": "Премии, резервы и тестирование прибыли, построенные вокруг целевого RBC 150%",
+          "question": "Работники платформенной занятости зарабатывают нерегулярно и редко бывают застрахованы. Может ли страховщик предложить им простое микрострахование и сохранить платёжеспособность?",
+          "part": "Премии, резервы Борнхюттера–Фергюсона и тестирование прибыли.",
+          "did": [
+            "Совместно разработали два продукта, ZenCare и ZenCarePlus, в рамках системы управления рисками предприятия.",
+            "Рассчитали премии, оценили технические резервы методом Борнхюттера–Фергюсона и протестировали продукты на прибыльность."
+          ],
+          "outcome": [
+            "Премии установлены так, чтобы план достигал целевого RBC 150% — это допущение проекта, а не результат; стохастическая проверка в моей модели ZenCare показывает, сколько капитала на самом деле нужно для года «раз в 200 лет»."
+          ],
+          "nums": [
+            "премия ZenCare в месяц",
+            "целевой RBC",
+            "продукта: ZenCare и ZenCarePlus"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "ZenCare: Mikroversicherung und ERM für Gig-Arbeitende",
+          "when": "Nov. – Dez. 2025",
+          "method": "Prämienkalkulation, Bornhuetter-Ferguson-Reserven, Profit-Testing",
+          "result": "Prämien, Rückstellungen und Profit-Test, ausgerichtet auf ein RBC-Ziel von 150%",
+          "question": "Gig-Arbeitende verdienen unregelmäßig und sind selten abgesichert. Könnte ein Versicherer ihnen eine einfache Mikroversicherung anbieten und dabei solvent bleiben?",
+          "part": "Die Prämien, die Bornhuetter-Ferguson-Rückstellungen und das Profit-Testing.",
+          "did": [
+            "Zwei Produkte, ZenCare und ZenCarePlus, gemeinsam innerhalb eines Enterprise-Risk-Management-Rahmens entworfen.",
+            "Die Prämien festgelegt, versicherungstechnische Rückstellungen nach Bornhuetter-Ferguson geschätzt und die Produkte einem Profit-Testing unterzogen."
+          ],
+          "outcome": [
+            "Die Prämien wurden so gesetzt, dass der Plan ein RBC-Ziel von 150% erfüllt, eine Entwurfsannahme und kein Ergebnis; die stochastische Prüfung in meinem ZenCare-Modell zeigt, wie viel Kapital ein 200-Jahres-Ereignis tatsächlich braucht."
+          ],
+          "nums": [
+            "ZenCare-Prämie pro Monat",
+            "RBC-Ziel",
+            "Produkte: ZenCare und ZenCarePlus"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "pkm",
+      "title": "Sharia micro-insurance for fishermen’s boats in Bulak",
+      "when": "Jul – Oct 2025",
+      "end": "2025-10",
+      "context": "PKM-RSH 2025, research grant from Belmawa, Kemdiktisaintek",
+      "domain": "ins",
+      "role": "lead",
+      "tools": "",
+      "method": "Collective risk model on primary survey data",
+      "result": "Gross premium of Rp13,735.21 per fisherman per month",
+      "key": "Rp13,735.21 per month",
+      "question": "A damaged boat can stop a fishing family’s income overnight. We wanted cover that the fishermen of Bulak, Surabaya could afford and actually use, but no agency kept records of their boat losses.",
+      "did": [
+        "Asked the marine and fisheries office, the disaster management agency and BPJS Ketenagakerjaan for loss data. None recorded boat losses, so we switched to the survey plan in our proposal.",
+        "Worked through official permits down to the heads of the fishermen’s joint business groups (KUB), whom the fishermen trust.",
+        "Surveyed 93 of 569 fishermen at random, and asked boat repair shops and boat builders for repair costs and boat prices.",
+        "Compared Poisson, binomial and negative binomial fits for damage counts, and exponential, gamma, lognormal and normal fits for repair costs. The binomial (0.73 events per boat a year) and the lognormal (Rp169,064 on average) fitted best under the Kolmogorov–Smirnov test. Priced the cover and had it reviewed by an insurer’s head actuary and an ITS actuarial academic."
+      ],
+      "ordered": true,
+      "outcome": [
+        "A gross premium of Rp13,735.21 per fisherman per month, split 75% claims, 10% ujrah and 15% investment, which the fishermen rated affordable.",
+        "A policy brief for the East Java Marine and Fisheries Office and Surabaya’s Food Security and Agriculture Office."
+      ],
+      "part": "Team lead of five and the modeler. When a member left mid-project, I covered their field work and onboarded the replacement.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/premium",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_pkm25_brief",
+      "gal": "pkm25",
+      "docs": [
+        {
+          "image": "doc_pkm25_brief",
+          "label": "Policy brief",
+          "caption": "Policy brief, cover"
+        },
+        {
+          "image": "doc_pkm25_article",
+          "label": "Article",
+          "caption": "Research article, first page"
+        }
+      ],
+      "nums": [
+        {
+          "value": "Rp13,735.21",
+          "label": "gross premium per fisherman a month",
+          "translate": false
+        },
+        {
+          "value": "93",
+          "label": "of 569 fishermen surveyed",
+          "translate": false
+        },
+        {
+          "value": "75%",
+          "label": "of the premium set aside for claims",
+          "translate": false
+        }
+      ],
+      "glyph": "pkm",
+      "short": "PKM 2025",
+      "methods": [
+        "loss",
+        "fit",
+        "price",
+        "survey"
+      ],
+      "tr": {
+        "id": {
+          "title": "Asuransi mikro syariah untuk perahu nelayan di Bulak",
+          "when": "Jul – Okt 2025",
+          "method": "Model risiko kolektif pada data survei primer",
+          "result": "Premi bruto Rp13,735.21 per nelayan per bulan",
+          "question": "Perahu yang rusak bisa menghentikan penghasilan keluarga nelayan dalam semalam. Kami menginginkan perlindungan yang terjangkau dan benar-benar dipakai oleh nelayan Bulak, Surabaya, tetapi tidak ada instansi yang mencatat kerugian perahu mereka.",
+          "part": "Ketua tim beranggotakan lima orang sekaligus pemodel. Saat seorang anggota mundur di tengah proyek, saya mengambil alih kerja lapangannya dan membimbing penggantinya.",
+          "did": [
+            "Meminta data kerugian ke dinas kelautan dan perikanan, badan penanggulangan bencana, dan BPJS Ketenagakerjaan. Tidak ada yang mencatat kerugian perahu, jadi kami beralih ke rencana survei dalam proposal.",
+            "Menempuh jalur perizinan resmi hingga ke ketua Kelompok Usaha Bersama (KUB) nelayan, yang dipercaya para nelayan.",
+            "Menyurvei 93 dari 569 nelayan secara acak, dan menanyakan biaya perbaikan serta harga perahu ke bengkel dan pembuat perahu.",
+            "Membandingkan fitting Poisson, binomial, dan binomial negatif untuk jumlah kerusakan, serta eksponensial, gamma, lognormal, dan normal untuk biaya perbaikan. Binomial (0.73 kejadian per perahu per tahun) dan lognormal (rata-rata Rp169,064) paling cocok menurut uji Kolmogorov–Smirnov. Menghitung preminya dan meminta tinjauan dari head actuary sebuah perusahaan asuransi dan akademisi aktuaria ITS."
+          ],
+          "outcome": [
+            "Premi bruto Rp13,735.21 per nelayan per bulan, dibagi 75% untuk klaim, 10% ujrah, dan 15% investasi, yang dinilai terjangkau oleh para nelayan.",
+            "Policy brief untuk Dinas Kelautan dan Perikanan Provinsi Jawa Timur serta Dinas Ketahanan Pangan dan Pertanian Kota Surabaya."
+          ],
+          "nums": [
+            "premi bruto per nelayan per bulan",
+            "dari 569 nelayan disurvei",
+            "dari premi dialokasikan untuk klaim"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": ""
+            },
+            {
+              "label": "Artikel",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "Bulak 渔船伊斯兰微型保险",
+          "when": "2025年7月 – 10月",
+          "method": "基于一手调查数据的集体风险模型",
+          "result": "每位渔民每月毛保费 Rp13,735.21",
+          "question": "一艘渔船损坏就可能让渔民家庭一夜之间失去收入。我们希望为泗水 Bulak 的渔民提供负担得起、真正用得上的保障，但没有任何机构记录他们的渔船损失。",
+          "part": "五人团队的组长兼建模人。一名成员中途退出时，我接手了其实地工作，并带新成员上手。",
+          "did": [
+            "向海洋渔业局、灾害管理局和 BPJS Ketenagakerjaan 申请损失数据。没有一家记录渔船损失，因此我们改用提案中的调查方案。",
+            "通过正式许可程序，一路联系到渔民信任的渔民联合经营小组（KUB）负责人。",
+            "随机调查了 569 名渔民中的 93 人，并向渔船维修厂和造船匠了解维修费用和渔船价格。",
+            "对损坏次数比较了泊松、二项和负二项拟合，对维修费用比较了指数、伽马、对数正态和正态拟合。按 Kolmogorov–Smirnov 检验，二项分布（每艘船每年 0.73 次）和对数正态分布（平均 Rp169,064）拟合最佳。完成定价后，请一家保险公司的首席精算师和一位 ITS 精算学者审阅。"
+          ],
+          "outcome": [
+            "每位渔民每月毛保费 Rp13,735.21，其中 75% 用于理赔、10% 为 ujrah、15% 用于投资，渔民认为负担得起。",
+            "一份提交给东爪哇省海洋渔业局和泗水市粮食安全与农业局的政策简报。"
+          ],
+          "nums": [
+            "每位渔民每月毛保费",
+            "人接受调查，共 569 名渔民",
+            "的保费用于理赔"
+          ],
+          "docs": [
+            {
+              "label": "政策简报",
+              "caption": ""
+            },
+            {
+              "label": "论文",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Шариатское микрострахование рыбацких лодок в Булаке",
+          "when": "июль – окт. 2025",
+          "method": "Модель коллективного риска на первичных данных опроса",
+          "result": "Брутто-премия Rp13,735.21 на рыбака в месяц",
+          "question": "Повреждённая лодка может за одну ночь лишить рыбацкую семью дохода. Мы хотели создать покрытие, доступное рыбакам Булака (Сурабая) и действительно полезное для них, но ни одно ведомство не вело учёт повреждений их лодок.",
+          "part": "Руководитель команды из пяти человек и автор модели. Когда участник ушёл посреди проекта, я взял на себя его полевую работу и ввёл в курс дела замену.",
+          "did": [
+            "Запросили данные об убытках в управлении морского хозяйства и рыболовства, агентстве по чрезвычайным ситуациям и BPJS Ketenagakerjaan. Нигде не учитывали повреждения лодок, поэтому мы перешли к плану опроса из нашей заявки.",
+            "Прошли официальные согласования вплоть до руководителей рыбацких совместных хозяйственных групп (KUB), которым рыбаки доверяют.",
+            "Случайным образом опросили 93 из 569 рыбаков и узнали у мастерских и судостроителей стоимость ремонта и цены лодок.",
+            "Сравнили пуассоновское, биномиальное и отрицательное биномиальное распределения для числа повреждений и экспоненциальное, гамма, логнормальное и нормальное — для стоимости ремонта. Лучше всего по критерию Колмогорова–Смирнова подошли биномиальное (0.73 события на лодку в год) и логнормальное (в среднем Rp169,064). Рассчитали тариф и отдали его на проверку главному актуарию страховой компании и преподавателю актуарной науки ITS."
+          ],
+          "outcome": [
+            "Брутто-премия Rp13,735.21 на рыбака в месяц: 75% на выплаты, 10% уджра и 15% инвестиции; рыбаки сочли её посильной.",
+            "Аналитическая записка для Управления морского хозяйства и рыболовства Восточной Явы и Управления продовольственной безопасности и сельского хозяйства Сурабаи."
+          ],
+          "nums": [
+            "брутто-премия на рыбака в месяц",
+            "из 569 рыбаков опрошены",
+            "премии направляется на выплаты"
+          ],
+          "docs": [
+            {
+              "label": "Аналитическая записка",
+              "caption": ""
+            },
+            {
+              "label": "Статья",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Schariakonforme Mikroversicherung für Fischerboote in Bulak",
+          "when": "Juli – Okt. 2025",
+          "method": "Kollektives Risikomodell auf primären Befragungsdaten",
+          "result": "Bruttoprämie von Rp13,735.21 pro Fischer und Monat",
+          "question": "Ein beschädigtes Boot kann einer Fischerfamilie über Nacht das Einkommen nehmen. Wir wollten eine Deckung, die sich die Fischer von Bulak, Surabaya, leisten können und tatsächlich nutzen, doch keine Behörde führte Aufzeichnungen über ihre Bootsschäden.",
+          "part": "Leiter eines fünfköpfigen Teams und für das Modell zuständig. Als ein Mitglied mitten im Projekt ausstieg, habe ich dessen Feldarbeit übernommen und die Nachfolge eingearbeitet.",
+          "did": [
+            "Beim Amt für Meeres- und Fischereiwesen, der Katastrophenschutzbehörde und der BPJS Ketenagakerjaan nach Schadendaten gefragt. Keine Stelle erfasste Bootsschäden, deshalb sind wir auf den Befragungsplan aus unserem Antrag umgestiegen.",
+            "Offizielle Genehmigungen eingeholt, bis hin zu den Leitern der gemeinsamen Erwerbsgruppen der Fischer (KUB), denen die Fischer vertrauen.",
+            "93 von 569 Fischern zufällig befragt und bei Bootswerkstätten und Bootsbauern Reparaturkosten und Bootspreise erfragt.",
+            "Für die Schadenzahlen Poisson-, Binomial- und negative Binomialanpassungen verglichen, für die Reparaturkosten Exponential-, Gamma-, Lognormal- und Normalanpassungen. Die Binomialverteilung (0.73 Ereignisse pro Boot und Jahr) und die Lognormalverteilung (im Mittel Rp169,064) passten nach dem Kolmogorov-Smirnov-Test am besten. Die Deckung kalkuliert und vom Chefaktuar eines Versicherers sowie einem aktuariellen Wissenschaftler des ITS prüfen lassen."
+          ],
+          "outcome": [
+            "Eine Bruttoprämie von Rp13,735.21 pro Fischer und Monat, aufgeteilt in 75% Schäden, 10% Ujrah und 15% Anlage, die die Fischer als bezahlbar bewerteten.",
+            "Ein Policy Brief für das Amt für Meeres- und Fischereiwesen Ostjava und das Amt für Ernährungssicherheit und Landwirtschaft der Stadt Surabaya."
+          ],
+          "nums": [
+            "Bruttoprämie pro Fischer und Monat",
+            "von 569 Fischern befragt",
+            "der Prämie für Schäden vorgesehen"
+          ],
+          "docs": [
+            {
+              "label": "Policy Brief",
+              "caption": ""
+            },
+            {
+              "label": "Artikel",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "var",
+      "title": "Value at Risk for an agribusiness stock portfolio",
+      "when": "Jun – Jul 2025",
+      "end": "2025-07",
+      "context": "Actuarial Simulation course",
+      "domain": "fin",
+      "role": "lead",
+      "tools": "R (RStudio)",
+      "method": "Student-t fitting, MCMC simulation, minimum-variance portfolio",
+      "result": "SMAR takes 53.5% of the minimum-variance portfolio",
+      "key": "53.5% weight on SMAR",
+      "question": "How much could a portfolio of TBLA, LSIP and SMAR lose in a day, and how should it be weighted to keep its variance as low as possible?",
+      "did": [
+        "Analyzed two years of daily returns for the three stocks.",
+        "Fitted Student-t distributions and ran 10,000 Markov chain Monte Carlo simulations to estimate daily VaR.",
+        "Built the minimum variance efficient portfolio and wrote the study up as a journal-style paper."
+      ],
+      "ordered": false,
+      "outcome": [
+        "The minimum-variance mix puts a dominant 53.5% weight on SMAR."
+      ],
+      "part": "Team lead and first author. I did the Student-t fitting and the portfolio optimization.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/equity",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_var",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_var",
+          "label": "Paper",
+          "caption": "Paper, first page"
+        }
+      ],
+      "nums": [
+        {
+          "value": "53.5%",
+          "label": "weight on SMAR in the minimum-variance portfolio",
+          "translate": false
+        },
+        {
+          "value": "10,000",
+          "label": "MCMC simulations",
+          "translate": false
+        },
+        {
+          "value": "3",
+          "label": "stocks: TBLA, LSIP and SMAR",
+          "translate": false
+        }
+      ],
+      "glyph": "var",
+      "short": "VaR portfolio",
+      "methods": [
+        "fit",
+        "risk",
+        "sim",
+        "port"
+      ],
+      "tr": {
+        "id": {
+          "title": "Value at Risk untuk portofolio saham agribisnis",
+          "method": "Fitting Student-t, simulasi MCMC, portofolio varians minimum",
+          "result": "SMAR mengambil 53.5% dari portofolio varians minimum",
+          "question": "Berapa kerugian harian yang mungkin dialami portofolio TBLA, LSIP, dan SMAR, dan bagaimana bobotnya agar variansnya serendah mungkin?",
+          "part": "Ketua tim dan penulis pertama. Saya mengerjakan fitting Student-t dan optimasi portofolio.",
+          "did": [
+            "Menganalisis return harian dua tahun untuk ketiga saham.",
+            "Mencocokkan distribusi Student-t dan menjalankan 10,000 simulasi Markov chain Monte Carlo untuk mengestimasi VaR harian.",
+            "Membangun portofolio efisien varians minimum dan menuliskan studinya dalam format makalah jurnal."
+          ],
+          "outcome": [
+            "Komposisi varians minimum menempatkan bobot dominan 53.5% pada SMAR."
+          ],
+          "nums": [
+            "bobot SMAR dalam portofolio varians minimum",
+            "simulasi MCMC",
+            "saham: TBLA, LSIP, dan SMAR"
+          ],
+          "docs": [
+            {
+              "label": "Makalah",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "农业企业股票投资组合的风险价值（VaR）",
+          "when": "2025年6月 – 7月",
+          "method": "Student-t 拟合、MCMC 模拟、最小方差组合",
+          "result": "SMAR 在最小方差组合中占 53.5%",
+          "question": "由 TBLA、LSIP 和 SMAR 组成的组合一天可能损失多少？如何配置权重才能使其方差尽可能低？",
+          "part": "组长兼第一作者。我负责 Student-t 拟合和组合优化。",
+          "did": [
+            "分析了三只股票两年的日收益率。",
+            "拟合 Student-t 分布，并运行 10,000 次马尔可夫链蒙特卡洛模拟来估计每日 VaR。",
+            "构建最小方差有效组合，并将研究写成期刊论文格式。"
+          ],
+          "outcome": [
+            "最小方差组合将 53.5% 的主要权重配置于 SMAR。"
+          ],
+          "nums": [
+            "SMAR 在最小方差组合中的权重",
+            "次 MCMC 模拟",
+            "只股票：TBLA、LSIP 和 SMAR"
+          ],
+          "docs": [
+            {
+              "label": "论文",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Value at Risk для портфеля акций агробизнеса",
+          "when": "июнь – июль 2025",
+          "method": "Подбор распределения Стьюдента, моделирование MCMC, портфель минимальной дисперсии",
+          "result": "SMAR занимает 53.5% портфеля минимальной дисперсии",
+          "question": "Сколько может потерять за день портфель из TBLA, LSIP и SMAR и как распределить веса, чтобы его дисперсия была как можно ниже?",
+          "part": "Руководитель команды и первый автор. Я выполнил подбор распределения Стьюдента и оптимизацию портфеля.",
+          "did": [
+            "Проанализировал дневные доходности трёх акций за два года.",
+            "Подобрал распределения Стьюдента и провёл 10,000 симуляций методом Монте-Карло по схеме марковской цепи для оценки дневного VaR.",
+            "Построил эффективный портфель минимальной дисперсии и оформил исследование в виде журнальной статьи."
+          ],
+          "outcome": [
+            "В портфеле минимальной дисперсии доминирует SMAR с весом 53.5%."
+          ],
+          "nums": [
+            "вес SMAR в портфеле минимальной дисперсии",
+            "симуляций MCMC",
+            "акции: TBLA, LSIP и SMAR"
+          ],
+          "docs": [
+            {
+              "label": "Работа",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Value at Risk für ein Agrar-Aktienportfolio",
+          "when": "Juni – Juli 2025",
+          "method": "Anpassung der Student-t-Verteilung, MCMC-Simulation, Minimum-Varianz-Portfolio",
+          "result": "SMAR macht 53.5% des Minimum-Varianz-Portfolios aus",
+          "question": "Wie viel könnte ein Portfolio aus TBLA, LSIP und SMAR an einem Tag verlieren, und wie sollte es gewichtet werden, damit seine Varianz möglichst gering bleibt?",
+          "part": "Teamleitung und Erstautor. Ich habe die Student-t-Anpassung und die Portfoliooptimierung übernommen.",
+          "did": [
+            "Zwei Jahre Tagesrenditen der drei Aktien analysiert.",
+            "Student-t-Verteilungen angepasst und 10,000 Markov-Chain-Monte-Carlo-Simulationen zur Schätzung des täglichen VaR durchgeführt.",
+            "Das effiziente Minimum-Varianz-Portfolio konstruiert und die Studie als Fachartikel aufbereitet."
+          ],
+          "outcome": [
+            "Die Minimum-Varianz-Mischung legt ein dominierendes Gewicht von 53.5% auf SMAR."
+          ],
+          "nums": [
+            "Gewicht von SMAR im Minimum-Varianz-Portfolio",
+            "MCMC-Simulationen",
+            "Aktien: TBLA, LSIP und SMAR"
+          ],
+          "docs": [
+            {
+              "label": "Arbeit",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fraud",
+      "title": "Insurance fraud detection and claim prediction",
+      "when": "Jun – Jul 2025",
+      "end": "2025-07",
+      "context": "Data Mining course",
+      "domain": "ml",
+      "role": "solo",
+      "tools": "Python",
+      "method": "CRISP-DM with decision tree, naive Bayes, KNN and SVM",
+      "result": "Showed that 76.45% accuracy hid a chance-level model (ROC-AUC 0.50)",
+      "key": "ROC-AUC 0.50",
+      "question": "Fraudulent claims are rare, so a model trained on the raw data learns to ignore them. Which classifier finds them best, and what will future claims look like?",
+      "did": [
+        "Ran an end-to-end CRISP-DM project on 53,503 insurance records.",
+        "Balanced the classes with SMOTE, then trained and compared decision tree, naive Bayes, KNN and SVM classifiers for fraud detection and future-claim prediction.",
+        "Compared them on accuracy, precision, recall and ROC-AUC."
+      ],
+      "ordered": false,
+      "outcome": [
+        "The decision tree’s 76.45% accuracy looked strong, but with about 10% fraud a model that flags nothing scores 90%, and every model’s ROC-AUC sat between 0.50 and 0.52, no better than chance.",
+        "The fraud label in the synthetic data carried no usable signal. That lesson shaped my fraud detection lab, which judges models on real fraud labels by ROC-AUC and money saved."
+      ],
+      "part": "Did the whole project on my own: data preparation, SMOTE, the four classifiers and the evaluation, including the SVM in Python, from hyperplane theory and the kernel trick to the multiclass extension.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/fraud",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_fraud",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_fraud",
+          "label": "Report",
+          "caption": "Final report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "0.50",
+          "label": "ROC-AUC, no better than chance",
+          "translate": false
+        },
+        {
+          "value": "76.45%",
+          "label": "accuracy that hid it",
+          "translate": false
+        },
+        {
+          "value": "53,503",
+          "label": "insurance records",
+          "translate": false
+        }
+      ],
+      "glyph": "fraud",
+      "short": "Fraud detection",
+      "methods": [
+        "ml"
+      ],
+      "tr": {
+        "id": {
+          "title": "Deteksi fraud asuransi dan prediksi klaim",
+          "method": "CRISP-DM dengan decision tree, naive Bayes, KNN, dan SVM",
+          "result": "Menunjukkan bahwa akurasi 76.45% menyembunyikan model setara tebakan acak (ROC-AUC 0.50)",
+          "question": "Klaim fraud jarang terjadi, sehingga model yang dilatih pada data mentah belajar mengabaikannya. Klasifier mana yang paling baik menemukannya, dan seperti apa klaim di masa depan?",
+          "part": "Mengerjakan seluruh proyek sendiri: persiapan data, SMOTE, keempat classifier, dan evaluasinya, termasuk SVM di Python, dari teori hyperplane dan kernel trick hingga perluasan multikelas.",
+          "did": [
+            "Menjalankan proyek CRISP-DM menyeluruh pada 53,503 data asuransi.",
+            "Menyeimbangkan kelas dengan SMOTE, lalu melatih dan membandingkan klasifier decision tree, naive Bayes, KNN, dan SVM untuk deteksi fraud dan prediksi klaim masa depan.",
+            "Membandingkannya berdasarkan akurasi, presisi, recall, dan ROC-AUC."
+          ],
+          "outcome": [
+            "Akurasi decision tree sebesar 76.45% tampak kuat, tetapi dengan fraud sekitar 10%, model yang tidak menandai apa pun saja sudah mencapai 90%, dan ROC-AUC setiap model berada di antara 0.50 dan 0.52, tidak lebih baik dari tebakan acak.",
+            "Label fraud pada data sintetis itu tidak mengandung sinyal yang bisa dipakai. Pelajaran ini membentuk lab deteksi fraud saya, yang menilai model pada label fraud asli dengan ROC-AUC dan uang yang dihemat."
+          ],
+          "nums": [
+            "ROC-AUC, tidak lebih baik dari tebakan acak",
+            "akurasi yang menutupinya",
+            "data asuransi"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "保险欺诈识别与理赔预测",
+          "when": "2025年6月 – 7月",
+          "method": "采用决策树、朴素贝叶斯、KNN 和 SVM 的 CRISP-DM 流程",
+          "result": "揭示了 76.45% 的准确率背后是一个与随机猜测无异的模型（ROC-AUC 0.50）",
+          "question": "欺诈理赔很少见，因此在原始数据上训练的模型往往会学会忽略它们。哪种分类器最能识别欺诈？未来的理赔又会是什么样？",
+          "part": "独立完成整个项目：数据准备、SMOTE、四个分类器及其评估，包括用 Python 实现的 SVM，从超平面理论、核技巧到多分类扩展。",
+          "did": [
+            "在 53,503 条保险记录上完成了端到端的 CRISP-DM 项目。",
+            "用 SMOTE 平衡类别，然后训练并比较决策树、朴素贝叶斯、KNN 和 SVM 分类器，用于欺诈识别和未来理赔预测。",
+            "从准确率、精确率、召回率和 ROC-AUC 几方面进行比较。"
+          ],
+          "outcome": [
+            "决策树 76.45% 的准确率看似不错，但在欺诈约占 10% 时，一律不标记的模型就能达到 90%，而且每个模型的 ROC-AUC 都在 0.50 到 0.52 之间，与随机猜测无异。",
+            "该合成数据中的欺诈标签不含可用的信号。这一教训塑造了我的欺诈识别实验室：它在真实欺诈标签上，用 ROC-AUC 和节省的金额来评判模型。"
+          ],
+          "nums": [
+            "ROC-AUC，不比随机猜测好",
+            "掩盖了这一点的准确率",
+            "条保险记录"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Выявление страхового мошенничества и прогноз выплат",
+          "when": "июнь – июль 2025",
+          "method": "CRISP-DM с деревом решений, наивным байесовским классификатором, KNN и SVM",
+          "result": "Показал, что за точностью 76.45% скрывалась модель на уровне случайного угадывания (ROC-AUC 0.50)",
+          "question": "Мошеннические заявления редки, поэтому модель, обученная на исходных данных, учится их игнорировать. Какой классификатор лучше всего их находит и какими будут будущие выплаты?",
+          "part": "Выполнил весь проект самостоятельно: подготовку данных, SMOTE, четыре классификатора и их оценку, включая SVM на Python — от теории гиперплоскости и ядерного трюка до многоклассового расширения.",
+          "did": [
+            "Провёл сквозной проект CRISP-DM на 53,503 страховых записях.",
+            "Сбалансировал классы методом SMOTE, затем обучил и сравнил дерево решений, наивный байесовский классификатор, KNN и SVM для выявления мошенничества и прогноза будущих выплат.",
+            "Сравнили их по точности, прецизионности, полноте и ROC-AUC."
+          ],
+          "outcome": [
+            "Точность дерева решений 76.45% выглядела высокой, но при доле мошенничества около 10% модель, которая ничего не отмечает, даёт 90%, а ROC-AUC каждой модели был между 0.50 и 0.52 — не лучше случайного угадывания.",
+            "Метка мошенничества в синтетических данных не несла полезного сигнала. Этот урок лёг в основу моей лаборатории выявления мошенничества, где модели оцениваются на реальных метках по ROC-AUC и сэкономленным деньгам."
+          ],
+          "nums": [
+            "ROC-AUC, не лучше случайного угадывания",
+            "точность, которая это скрывала",
+            "страховых записи"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Erkennung von Versicherungsbetrug und Schadenprognose",
+          "when": "Juni – Juli 2025",
+          "method": "CRISP-DM mit Entscheidungsbaum, Naive Bayes, KNN und SVM",
+          "result": "Zeigte, dass hinter 76.45% Genauigkeit ein Modell auf Zufallsniveau steckte (ROC-AUC 0.50)",
+          "question": "Betrügerische Schäden sind selten, daher lernt ein auf Rohdaten trainiertes Modell, sie zu ignorieren. Welcher Klassifikator findet sie am besten, und wie werden künftige Schäden aussehen?",
+          "part": "Das gesamte Projekt allein durchgeführt: Datenaufbereitung, SMOTE, die vier Klassifikatoren und ihre Bewertung, einschließlich der SVM in Python, von der Hyperebenen-Theorie und dem Kernel-Trick bis zur Mehrklassen-Erweiterung.",
+          "did": [
+            "Ein durchgängiges CRISP-DM-Projekt auf 53,503 Versicherungsdatensätzen umgesetzt.",
+            "Die Klassen mit SMOTE ausgeglichen, dann Entscheidungsbaum, Naive Bayes, KNN und SVM für Betrugserkennung und Schadenprognose trainiert und verglichen.",
+            "Sie nach Genauigkeit, Präzision, Recall und ROC-AUC verglichen."
+          ],
+          "outcome": [
+            "Die 76.45% Genauigkeit des Entscheidungsbaums wirkten stark, doch bei rund 10% Betrug erreicht ein Modell ohne jede Markierung 90%, und die ROC-AUC jedes Modells lag zwischen 0.50 und 0.52, nicht besser als Zufall.",
+            "Das Betrugslabel in den synthetischen Daten trug kein nutzbares Signal. Diese Lehre prägte mein Labor zur Betrugserkennung, das Modelle an echten Betrugslabels nach ROC-AUC und eingesparten Kosten bewertet."
+          ],
+          "nums": [
+            "ROC-AUC, nicht besser als Zufall",
+            "Genauigkeit, die das verdeckte",
+            "Versicherungsdatensätze"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "jatim",
+      "title": "Explore Jatim: a tourism dashboard for East Java",
+      "when": "May – Jun 2025",
+      "end": "2025-06",
+      "context": "Business Intelligence course",
+      "domain": "ml",
+      "role": "member",
+      "tools": "R Shiny",
+      "method": "R Shiny dashboard, K-Means clustering",
+      "result": "Interactive map and destination clusters by price and rating",
+      "key": "R Shiny dashboard",
+      "question": "East Java’s tourism data from BPS sits in tables that are hard to explore. Could one dashboard make destinations easy to compare?",
+      "did": [
+        "Built an interactive R Shiny dashboard with BPS tourism data, trend charts and an interactive map.",
+        "Grouped destinations by price and rating with K-Means clustering."
+      ],
+      "ordered": false,
+      "outcome": [
+        "One dashboard for comparing destinations, following trends and finding similar places."
+      ],
+      "part": "Team member in the dashboard team.",
+      "link": "https://its.id/m/ExploreJatim2025",
+      "linkText": "Open the live dashboard",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_jatim",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_jatim",
+          "label": "Report",
+          "caption": "Final report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "R Shiny",
+          "label": "interactive dashboard",
+          "translate": false
+        },
+        {
+          "value": "K-Means",
+          "label": "destinations grouped by price and rating",
+          "translate": false
+        },
+        {
+          "value": "BPS",
+          "label": "source of the tourism data",
+          "translate": false
+        }
+      ],
+      "glyph": "jatim",
+      "short": "Explore Jatim",
+      "methods": [
+        "ml",
+        "geo"
+      ],
+      "tr": {
+        "id": {
+          "title": "Explore Jatim: dashboard pariwisata Jawa Timur",
+          "when": "Mei – Jun 2025",
+          "method": "Dashboard R Shiny, klasterisasi K-Means",
+          "result": "Peta interaktif dan klaster destinasi berdasarkan harga dan rating",
+          "question": "Data pariwisata Jawa Timur dari BPS tersimpan dalam tabel yang sulit dijelajahi. Bisakah satu dashboard membuat destinasi mudah dibandingkan?",
+          "part": "Anggota tim dashboard.",
+          "linkText": "Buka dashboard live",
+          "did": [
+            "Membangun dashboard interaktif R Shiny dengan data pariwisata BPS, grafik tren, dan peta interaktif.",
+            "Mengelompokkan destinasi berdasarkan harga dan rating dengan klasterisasi K-Means."
+          ],
+          "outcome": [
+            "Satu dashboard untuk membandingkan destinasi, mengikuti tren, dan menemukan tempat serupa."
+          ],
+          "nums": [
+            "dashboard interaktif",
+            "destinasi dikelompokkan menurut harga dan rating",
+            "sumber data pariwisata"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "Explore Jatim：东爪哇旅游仪表盘",
+          "when": "2025年5月 – 6月",
+          "method": "R Shiny 仪表盘、K-Means 聚类",
+          "result": "交互式地图，以及按价格和评分划分的目的地聚类",
+          "question": "东爪哇来自 BPS（印尼统计局）的旅游数据都在难以浏览的表格里。一个仪表盘能否让目的地之间易于比较？",
+          "part": "仪表盘团队成员。",
+          "linkText": "打开在线仪表盘",
+          "did": [
+            "用 BPS 旅游数据、趋势图和交互式地图构建了交互式 R Shiny 仪表盘。",
+            "用 K-Means 聚类按价格和评分对目的地分组。"
+          ],
+          "outcome": [
+            "一个仪表盘即可比较目的地、追踪趋势并找到相似的地方。"
+          ],
+          "nums": [
+            "交互式仪表盘",
+            "按价格和评分对目的地聚类",
+            "旅游数据来源"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Explore Jatim: туристический дашборд Восточной Явы",
+          "when": "май – июнь 2025",
+          "method": "Дашборд на R Shiny, кластеризация K-Means",
+          "result": "Интерактивная карта и кластеры направлений по цене и рейтингу",
+          "question": "Туристические данные Восточной Явы от BPS (Статистического управления Индонезии) лежат в таблицах, по которым трудно ориентироваться. Может ли один дашборд упростить сравнение направлений?",
+          "part": "Участник команды дашборда.",
+          "linkText": "Открыть дашборд",
+          "did": [
+            "Создал интерактивный дашборд на R Shiny с туристическими данными BPS, графиками трендов и интерактивной картой.",
+            "Сгруппировал направления по цене и рейтингу кластеризацией K-Means."
+          ],
+          "outcome": [
+            "Один дашборд, чтобы сравнивать направления, следить за трендами и находить похожие места."
+          ],
+          "nums": [
+            "интерактивная панель",
+            "направления сгруппированы по цене и рейтингу",
+            "источник данных о туризме"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Explore Jatim: ein Tourismus-Dashboard für Ostjava",
+          "when": "Mai – Juni 2025",
+          "method": "R-Shiny-Dashboard, K-Means-Clustering",
+          "result": "Interaktive Karte und Cluster von Reisezielen nach Preis und Bewertung",
+          "question": "Die Tourismusdaten Ostjavas von BPS liegen in schwer erschließbaren Tabellen. Könnte ein einziges Dashboard Reiseziele leicht vergleichbar machen?",
+          "part": "Teammitglied im Dashboard-Team.",
+          "linkText": "Live-Dashboard öffnen",
+          "did": [
+            "Ein interaktives R-Shiny-Dashboard mit BPS-Tourismusdaten, Trenddiagrammen und einer interaktiven Karte gebaut.",
+            "Reiseziele per K-Means-Clustering nach Preis und Bewertung gruppiert."
+          ],
+          "outcome": [
+            "Ein Dashboard, um Reiseziele zu vergleichen, Trends zu verfolgen und ähnliche Orte zu finden."
+          ],
+          "nums": [
+            "interaktives Dashboard",
+            "Reiseziele nach Preis und Bewertung gruppiert",
+            "Quelle der Tourismusdaten"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcf",
+      "title": "Pandemic cover for national health insurance (JKN case)",
+      "when": "May 2024",
+      "end": "2024-05",
+      "context": "Actuarial Case Competition, Mathematical Challenge Festival, ITB",
+      "domain": "ins",
+      "role": "member",
+      "tools": "",
+      "method": "Multiple-state model, life expectancy, equivalence-principle premiums",
+      "result": "5th-place finalist, Actuarial Case Competition MCF ITB 2024",
+      "key": "National finalist, 5th place",
+      "question": "COVID-19 showed how costly and hard to model pandemics are. How could a national health insurance program price cover for them?",
+      "did": [
+        "Modeled the health states of the insured with a multiple-state (Markov) model and estimated life expectancy from population data.",
+        "Set premiums with the equivalence principle, balancing the expected present value of benefits and premiums, and simulated the proposed scheme."
+      ],
+      "ordered": false,
+      "outcome": [
+        "Reached the finals of the Actuarial Case Competition at the Mathematical Challenge Festival, ITB, as team NND Forecasters."
+      ],
+      "part": "Team member in a team of three.",
+      "link": "",
+      "linkText": "",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_mcf",
+      "gal": "mcf",
+      "docs": [
+        {
+          "image": "doc_mcf",
+          "label": "Paper",
+          "caption": "Competition paper, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "5th",
+          "label": "place in the finals, Actuarial Case Competition, MCF ITB 2024",
+          "translate": true
+        },
+        {
+          "value": "3",
+          "label": "people in the team",
+          "translate": false
+        },
+        {
+          "value": "Markov",
+          "label": "multiple-state model of health states",
+          "translate": false
+        }
+      ],
+      "glyph": "mcf",
+      "short": "MCF case",
+      "methods": [
+        "price",
+        "sim",
+        "life"
+      ],
+      "tr": {
+        "id": {
+          "title": "Perlindungan pandemi untuk jaminan kesehatan nasional (kasus JKN)",
+          "when": "Mei 2024",
+          "method": "Model multi-state, harapan hidup, premi prinsip ekuivalensi",
+          "result": "Finalis peringkat 5 Actuarial Case Competition MCF ITB 2024",
+          "question": "COVID-19 menunjukkan betapa mahal dan sulitnya memodelkan pandemi. Bagaimana program jaminan kesehatan nasional menetapkan premi perlindungannya?",
+          "part": "Anggota tim beranggotakan tiga orang.",
+          "short": "Kasus MCF",
+          "did": [
+            "Memodelkan kondisi kesehatan peserta dengan model multi-state (Markov) dan mengestimasi harapan hidup dari data penduduk.",
+            "Menetapkan premi dengan prinsip ekuivalensi, menyeimbangkan nilai kini harapan manfaat dan premi, lalu menyimulasikan skema yang diusulkan."
+          ],
+          "outcome": [
+            "Lolos ke final Actuarial Case Competition di Mathematical Challenge Festival, ITB, sebagai tim NND Forecasters."
+          ],
+          "nums": [
+            "peringkat di final, Actuarial Case Competition, MCF ITB 2024",
+            "orang dalam tim",
+            "model multi-state untuk kondisi kesehatan"
+          ],
+          "docs": [
+            {
+              "label": "Makalah",
+              "caption": "Makalah kompetisi, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "国家医疗保险的大流行病保障（JKN 案例）",
+          "when": "2024年5月",
+          "method": "多状态模型、预期寿命、等价原理保费",
+          "result": "MCF ITB 2024 精算案例大赛决赛第五名",
+          "question": "新冠疫情表明，大流行病代价高昂且难以建模。国家医疗保险项目应如何为其定价？",
+          "part": "三人团队成员。",
+          "short": "MCF 案例",
+          "did": [
+            "用多状态（马尔可夫）模型刻画参保人的健康状态，并根据人口数据估计预期寿命。",
+            "按等价原理厘定保费，使给付与保费的期望现值相等，并对所提方案进行模拟。"
+          ],
+          "outcome": [
+            "以 NND Forecasters 队的身份进入 ITB 数学挑战节精算案例大赛决赛。"
+          ],
+          "nums": [
+            "决赛名次，精算案例大赛，MCF ITB 2024",
+            "人团队",
+            "健康状态的多状态模型"
+          ],
+          "docs": [
+            {
+              "label": "论文",
+              "caption": "竞赛论文封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Покрытие пандемических рисков в национальном медицинском страховании (кейс JKN)",
+          "when": "май 2024",
+          "method": "Модель множественных состояний, ожидаемая продолжительность жизни, премии по принципу эквивалентности",
+          "result": "Финалист (5-е место) Actuarial Case Competition MCF ITB 2024",
+          "question": "COVID-19 показал, насколько дорогими и трудными для моделирования бывают пандемии. Как национальной программе медицинского страхования назначить цену покрытия от них?",
+          "part": "Участник команды из трёх человек.",
+          "short": "Кейс MCF",
+          "did": [
+            "Смоделировал состояния здоровья застрахованных моделью множественных состояний (марковской) и оценил ожидаемую продолжительность жизни по данным о населении.",
+            "Рассчитали премии по принципу эквивалентности, уравнивая ожидаемую приведённую стоимость выплат и премий, и смоделировали предложенную схему."
+          ],
+          "outcome": [
+            "Вышли в финал Actuarial Case Competition на Mathematical Challenge Festival в ITB в составе команды NND Forecasters."
+          ],
+          "nums": [
+            "место в финале, Actuarial Case Competition, MCF ITB 2024",
+            "человека в команде",
+            "модель множественных состояний здоровья"
+          ],
+          "docs": [
+            {
+              "label": "Работа",
+              "caption": "Обложка конкурсной работы"
+            }
+          ]
+        },
+        "de": {
+          "title": "Pandemiedeckung für die nationale Krankenversicherung (JKN-Fall)",
+          "when": "Mai 2024",
+          "method": "Mehrzustandsmodell, Lebenserwartung, Prämien nach dem Äquivalenzprinzip",
+          "result": "Finalist (5. Platz), Actuarial Case Competition MCF ITB 2024",
+          "question": "COVID-19 hat gezeigt, wie teuer und schwer zu modellieren Pandemien sind. Wie könnte eine nationale Krankenversicherung eine Deckung dafür kalkulieren?",
+          "part": "Teammitglied in einem Dreierteam.",
+          "short": "MCF-Fall",
+          "did": [
+            "Die Gesundheitszustände der Versicherten mit einem Mehrzustandsmodell (Markov) modelliert und die Lebenserwartung aus Bevölkerungsdaten geschätzt.",
+            "Prämien nach dem Äquivalenzprinzip festgelegt, indem die erwarteten Barwerte von Leistungen und Prämien ausgeglichen wurden, und das vorgeschlagene Modell simuliert."
+          ],
+          "outcome": [
+            "Als Team NND Forecasters das Finale der Actuarial Case Competition beim Mathematical Challenge Festival am ITB erreicht."
+          ],
+          "nums": [
+            "Platz im Finale, Actuarial Case Competition, MCF ITB 2024",
+            "Personen im Team",
+            "Mehrzustandsmodell der Gesundheitszustände"
+          ],
+          "docs": [
+            {
+              "label": "Arbeit",
+              "caption": "Titelseite der Wettbewerbsarbeit"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "quake",
+      "title": "Megathrust earthquake risk and loss in Banten",
+      "when": "Nov – Dec 2024",
+      "end": "2024-12",
+      "context": "Introduction to Disaster Insurance course",
+      "domain": "ins",
+      "role": "member",
+      "tools": "QGIS, Python",
+      "method": "Gaussian-kernel hazard, declustering, GPD fitting",
+      "result": "303 mainshocks extracted to simulate financial losses",
+      "key": "303 mainshocks",
+      "question": "How exposed are Tangerang City and Pandeglang Regency to a Megathrust-7 earthquake, and what could it cost?",
+      "did": [
+        "Modeled the hazard with a Gaussian-kernel approach in QGIS and Python.",
+        "Declustered the earthquake catalog and fitted a generalized Pareto distribution."
+      ],
+      "ordered": false,
+      "outcome": [
+        "Extracted 303 mainshock events to simulate potential financial losses."
+      ],
+      "part": "The QGIS spatial module and the hazard module: declustering and GPD fitting.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/quake",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_quake",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_quake",
+          "label": "Report",
+          "caption": "Report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "303",
+          "label": "mainshocks extracted from the catalog",
+          "translate": false
+        },
+        {
+          "value": "2",
+          "label": "areas studied: Tangerang City and Pandeglang Regency",
+          "translate": false
+        },
+        {
+          "value": "GPD",
+          "label": "tail distribution fitted to magnitudes",
+          "translate": false
+        }
+      ],
+      "glyph": "quake",
+      "short": "Earthquake risk",
+      "methods": [
+        "loss",
+        "fit",
+        "sim",
+        "geo"
+      ],
+      "tr": {
+        "id": {
+          "title": "Risiko dan kerugian gempa megathrust di Banten",
+          "when": "Nov – Des 2024",
+          "method": "Bahaya berbasis kernel Gaussian, declustering, fitting GPD",
+          "result": "303 gempa utama diekstrak untuk menyimulasikan kerugian finansial",
+          "question": "Seberapa besar paparan Kota Tangerang dan Kabupaten Pandeglang terhadap gempa Megathrust-7, dan berapa biayanya?",
+          "part": "Modul spasial QGIS dan modul bahaya: declustering dan fitting GPD.",
+          "did": [
+            "Memodelkan bahaya dengan pendekatan kernel Gaussian di QGIS dan Python.",
+            "Melakukan declustering katalog gempa dan mencocokkan distribusi Pareto tergeneralisasi."
+          ],
+          "outcome": [
+            "Mengekstrak 303 kejadian gempa utama untuk menyimulasikan potensi kerugian finansial."
+          ],
+          "nums": [
+            "gempa utama diekstrak dari katalog",
+            "wilayah kajian: Kota Tangerang dan Kabupaten Pandeglang",
+            "distribusi ekor yang dicocokkan pada magnitudo"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": "Laporan, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "万丹省巨型逆冲断层地震风险与损失",
+          "when": "2024年11月 – 12月",
+          "method": "高斯核灾害建模、去丛集、GPD 拟合",
+          "result": "提取 303 次主震以模拟财务损失",
+          "question": "Tangerang 市和 Pandeglang 县面对 Megathrust-7 地震的暴露程度如何？可能造成多大损失？",
+          "part": "QGIS 空间模块和灾害模块：去丛集和 GPD 拟合。",
+          "did": [
+            "在 QGIS 和 Python 中用高斯核方法对灾害建模。",
+            "对地震目录去丛集，并拟合广义帕累托分布。"
+          ],
+          "outcome": [
+            "提取 303 次主震事件，以模拟潜在的财务损失。"
+          ],
+          "nums": [
+            "次从目录中提取的主震",
+            "个研究区域：Tangerang 市和 Pandeglang 县",
+            "对震级拟合的尾部分布"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": "报告封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Риск и убытки от мегаподвижкового землетрясения в Бантене",
+          "when": "нояб. – дек. 2024",
+          "method": "Модель опасности на гауссовом ядре, декластеризация, подбор GPD",
+          "result": "303 главных толчка выделены для моделирования финансовых убытков",
+          "question": "Насколько город Тангеранг и округ Пандегланг подвержены землетрясению Megathrust-7 и во что оно может обойтись?",
+          "part": "Пространственный модуль в QGIS и модуль опасности: декластеризация и подбор GPD.",
+          "did": [
+            "Смоделировал сейсмическую опасность на основе гауссова ядра в QGIS и Python.",
+            "Провёл декластеризацию каталога землетрясений и подобрал обобщённое распределение Парето."
+          ],
+          "outcome": [
+            "Выделил 303 главных толчка для моделирования возможных финансовых убытков."
+          ],
+          "nums": [
+            "главных толчка выделено из каталога",
+            "района исследования: город Тангеранг и округ Пандегланг",
+            "распределение хвоста, подобранное по магнитудам"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": "Отчёт, обложка"
+            }
+          ]
+        },
+        "de": {
+          "title": "Megathrust-Erdbebenrisiko und Schäden in Banten",
+          "when": "Nov. – Dez. 2024",
+          "method": "Gauß-Kern-Gefährdung, Declustering, GPD-Anpassung",
+          "result": "303 Hauptbeben extrahiert, um finanzielle Schäden zu simulieren",
+          "question": "Wie stark sind die Stadt Tangerang und der Regierungsbezirk Pandeglang einem Megathrust-7-Erdbeben ausgesetzt, und was könnte es kosten?",
+          "part": "Das räumliche Modul in QGIS und das Gefährdungsmodul: Declustering und GPD-Anpassung.",
+          "did": [
+            "Die Gefährdung mit einem Gauß-Kern-Ansatz in QGIS und Python modelliert.",
+            "Den Erdbebenkatalog von Nachbeben bereinigt (Declustering) und eine verallgemeinerte Pareto-Verteilung angepasst."
+          ],
+          "outcome": [
+            "303 Hauptbeben extrahiert, um mögliche finanzielle Schäden zu simulieren."
+          ],
+          "nums": [
+            "Hauptbeben aus dem Katalog extrahiert",
+            "untersuchte Gebiete: Stadt Tangerang und Regierungsbezirk Pandeglang",
+            "an die Magnituden angepasste Tail-Verteilung"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": "Bericht, Titelseite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mayora",
+      "title": "Corporate finance and a pension fund plan for Mayora",
+      "when": "Nov – Dec 2024",
+      "end": "2024-12",
+      "context": "Corporate Finance course",
+      "domain": "fin",
+      "role": "member",
+      "tools": "Python (Prophet)",
+      "method": "Financial ratios, Prophet forecasting, CAPM",
+      "result": "A 10-year pension fund investment portfolio",
+      "key": "10-year portfolio",
+      "question": "What do PT Mayora Indah Tbk’s financials and price trend say about holding it in a 10-year pension fund portfolio?",
+      "did": [
+        "Analyzed the company’s financial ratios.",
+        "Forecast the stock price trend with Prophet in Python and valued the stock with CAPM."
+      ],
+      "ordered": false,
+      "outcome": [
+        "A 10-year pension fund investment portfolio design."
+      ],
+      "part": "The Prophet forecast and the CAPM valuation.",
+      "link": "",
+      "linkText": "",
+      "model": "#models/equity",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_mayora",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_mayora",
+          "label": "Report",
+          "caption": "Report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "10",
+          "label": "years in the pension fund portfolio plan",
+          "translate": false
+        },
+        {
+          "value": "CAPM",
+          "label": "stock valuation",
+          "translate": false
+        },
+        {
+          "value": "Prophet",
+          "label": "price trend forecast",
+          "translate": false
+        }
+      ],
+      "glyph": "mayora",
+      "short": "Mayora",
+      "methods": [
+        "port",
+        "ts"
+      ],
+      "tr": {
+        "id": {
+          "title": "Keuangan perusahaan dan rencana dana pensiun untuk Mayora",
+          "when": "Nov – Des 2024",
+          "method": "Rasio keuangan, peramalan Prophet, CAPM",
+          "result": "Portofolio investasi dana pensiun 10 tahun",
+          "question": "Apa kata laporan keuangan dan tren harga PT Mayora Indah Tbk tentang menyimpannya dalam portofolio dana pensiun 10 tahun?",
+          "part": "Peramalan Prophet dan valuasi CAPM.",
+          "short": "Mayora",
+          "did": [
+            "Menganalisis rasio keuangan perusahaan.",
+            "Meramalkan tren harga saham dengan Prophet di Python dan menilai saham dengan CAPM."
+          ],
+          "outcome": [
+            "Rancangan portofolio investasi dana pensiun 10 tahun."
+          ],
+          "nums": [
+            "tahun dalam rancangan portofolio dana pensiun",
+            "valuasi saham",
+            "peramalan tren harga"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": "Laporan, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "Mayora 的公司财务与养老基金规划",
+          "when": "2024年11月 – 12月",
+          "method": "财务比率、Prophet 预测、CAPM",
+          "result": "10 年期养老基金投资组合",
+          "question": "PT Mayora Indah Tbk 的财务状况和股价走势，对把它纳入 10 年期养老基金组合意味着什么？",
+          "part": "Prophet 预测和 CAPM 估值。",
+          "short": "Mayora",
+          "did": [
+            "分析了公司的财务比率。",
+            "用 Python 中的 Prophet 预测股价走势，并用 CAPM 对股票估值。"
+          ],
+          "outcome": [
+            "一份 10 年期养老基金投资组合方案。"
+          ],
+          "nums": [
+            "年期养老基金投资组合方案",
+            "股票估值",
+            "价格趋势预测"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": "报告封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Корпоративные финансы и план пенсионного фонда для Mayora",
+          "when": "нояб. – дек. 2024",
+          "method": "Финансовые коэффициенты, прогноз Prophet, CAPM",
+          "result": "Инвестиционный портфель пенсионного фонда на 10 лет",
+          "question": "Что говорят финансовые показатели и динамика цены PT Mayora Indah Tbk о том, стоит ли держать её акции в пенсионном портфеле на 10 лет?",
+          "part": "Прогноз Prophet и оценка по CAPM.",
+          "short": "Mayora",
+          "did": [
+            "Проанализировал финансовые коэффициенты компании.",
+            "Спрогнозировал динамику цены акций с помощью Prophet на Python и оценил акции по модели CAPM."
+          ],
+          "outcome": [
+            "Проект инвестиционного портфеля пенсионного фонда на 10 лет."
+          ],
+          "nums": [
+            "лет в плане портфеля пенсионного фонда",
+            "оценка акций",
+            "прогноз ценового тренда"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": "Отчёт, обложка"
+            }
+          ]
+        },
+        "de": {
+          "title": "Unternehmensfinanzierung und ein Pensionsfondsplan für Mayora",
+          "when": "Nov. – Dez. 2024",
+          "method": "Finanzkennzahlen, Prophet-Prognose, CAPM",
+          "result": "Ein Pensionsfonds-Anlageportfolio über 10 Jahre",
+          "question": "Was sagen die Finanzkennzahlen und der Kursverlauf von PT Mayora Indah Tbk darüber aus, die Aktie zehn Jahre lang in einem Pensionsfonds-Portfolio zu halten?",
+          "part": "Die Prophet-Prognose und die CAPM-Bewertung.",
+          "short": "Mayora",
+          "did": [
+            "Die Finanzkennzahlen des Unternehmens analysiert.",
+            "Den Kursverlauf der Aktie mit Prophet in Python prognostiziert und die Aktie mit dem CAPM bewertet."
+          ],
+          "outcome": [
+            "Ein Entwurf für ein Pensionsfonds-Portfolio über 10 Jahre."
+          ],
+          "nums": [
+            "Jahre im Portfolioplan des Pensionsfonds",
+            "Aktienbewertung",
+            "Prognose des Kurstrends"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": "Bericht, Titelseite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "power",
+      "title": "Clustering electricity distribution across 34 provinces",
+      "when": "Nov – Dec 2024",
+      "end": "2024-12",
+      "context": "Financial Data Analysis course",
+      "domain": "ml",
+      "role": "lead",
+      "tools": "",
+      "method": "Agglomerative hierarchical clustering compared with K-Means",
+      "result": "3 clusters, silhouette 0.844, pseudo-F 202.77",
+      "key": "Silhouette 0.844",
+      "question": "Which Indonesian provinces look alike in how electricity is distributed?",
+      "did": [
+        "Clustered BPS data for 34 provinces with agglomerative hierarchical clustering and with K-Means, and compared the two."
+      ],
+      "ordered": false,
+      "outcome": [
+        "Three clusters, with a silhouette score of 0.844 and a pseudo-F of 202.77."
+      ],
+      "part": "Team lead.",
+      "link": "",
+      "linkText": "",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_power",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_power",
+          "label": "Paper",
+          "caption": "Paper, first page"
+        }
+      ],
+      "nums": [
+        {
+          "value": "0.844",
+          "label": "silhouette score",
+          "translate": false
+        },
+        {
+          "value": "202.77",
+          "label": "pseudo-F",
+          "translate": false
+        },
+        {
+          "value": "34",
+          "label": "provinces in 3 clusters",
+          "translate": false
+        }
+      ],
+      "glyph": "power",
+      "short": "Electricity clustering",
+      "methods": [
+        "ml"
+      ],
+      "tr": {
+        "id": {
+          "title": "Klasterisasi distribusi listrik di 34 provinsi",
+          "when": "Nov – Des 2024",
+          "method": "Klaster hierarki aglomeratif dibandingkan dengan K-Means",
+          "result": "3 klaster, silhouette 0.844, pseudo-F 202.77",
+          "question": "Provinsi mana saja di Indonesia yang mirip dalam pola distribusi listriknya?",
+          "part": "Ketua tim.",
+          "did": [
+            "Mengklaster data BPS untuk 34 provinsi dengan klaster hierarki aglomeratif dan dengan K-Means, lalu membandingkan keduanya."
+          ],
+          "outcome": [
+            "Tiga klaster, dengan skor silhouette 0.844 dan pseudo-F 202.77."
+          ],
+          "nums": [
+            "skor silhouette",
+            "pseudo-F",
+            "provinsi dalam 3 klaster"
+          ],
+          "docs": [
+            {
+              "label": "Makalah",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "34 个省份电力分配的聚类分析",
+          "when": "2024年11月 – 12月",
+          "method": "凝聚层次聚类与 K-Means 的比较",
+          "result": "3 个聚类，轮廓系数 0.844，伪 F 值 202.77",
+          "question": "印度尼西亚哪些省份在电力分配方式上彼此相似？",
+          "part": "组长。",
+          "did": [
+            "用凝聚层次聚类和 K-Means 对 34 个省份的 BPS 数据进行聚类，并比较两种方法。"
+          ],
+          "outcome": [
+            "三个聚类，轮廓系数 0.844，伪 F 值 202.77。"
+          ],
+          "nums": [
+            "轮廓系数",
+            "伪 F 值",
+            "个省份分为 3 个聚类"
+          ],
+          "docs": [
+            {
+              "label": "论文",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Кластеризация распределения электроэнергии по 34 провинциям",
+          "when": "нояб. – дек. 2024",
+          "method": "Агломеративная иерархическая кластеризация в сравнении с K-Means",
+          "result": "3 кластера, силуэт 0.844, псевдо-F 202.77",
+          "question": "Какие провинции Индонезии похожи по тому, как в них распределяется электроэнергия?",
+          "part": "Руководитель команды.",
+          "did": [
+            "Кластеризовал данные BPS по 34 провинциям агломеративной иерархической кластеризацией и методом K-Means и сравнил результаты."
+          ],
+          "outcome": [
+            "Три кластера, силуэт 0.844 и псевдо-F 202.77."
+          ],
+          "nums": [
+            "силуэт",
+            "псевдо-F",
+            "провинции в 3 кластерах"
+          ],
+          "docs": [
+            {
+              "label": "Работа",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Clustering der Stromverteilung in 34 Provinzen",
+          "when": "Nov. – Dez. 2024",
+          "method": "Agglomeratives hierarchisches Clustering im Vergleich mit K-Means",
+          "result": "3 Cluster, Silhouette 0.844, Pseudo-F 202.77",
+          "question": "Welche indonesischen Provinzen ähneln sich darin, wie sie Strom verteilen?",
+          "part": "Teamleitung.",
+          "did": [
+            "BPS-Daten für 34 Provinzen mit agglomerativem hierarchischem Clustering und mit K-Means gruppiert und die beiden verglichen."
+          ],
+          "outcome": [
+            "Drei Cluster, mit einem Silhouettenwert von 0.844 und Pseudo-F 202.77."
+          ],
+          "nums": [
+            "Silhouettenwert",
+            "Pseudo-F",
+            "Provinzen in 3 Clustern"
+          ],
+          "docs": [
+            {
+              "label": "Arbeit",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cox",
+      "title": "Survival analysis of divorce cases in Sidoarjo",
+      "when": "Oct – Dec 2024",
+      "end": "2024-12",
+      "context": "Survival Analysis course",
+      "domain": "stat",
+      "role": "member",
+      "tools": "",
+      "method": "Time-dependent and stratified Cox models",
+      "result": "Divorce type and number of children significant (AIC 629.5)",
+      "key": "AIC 629.5",
+      "question": "Which factors affect the hazard of divorce in Sidoarjo?",
+      "did": [
+        "Fitted a Cox proportional hazards model and found the proportional-hazards assumption violated.",
+        "Handled it with time-dependent and stratified Cox models."
+      ],
+      "ordered": false,
+      "outcome": [
+        "Divorce type and number of children significantly affect the hazard ratio (AIC 629.5)."
+      ],
+      "part": "I formulated the stratified Cox model that fixed the non-proportional hazard.",
+      "link": "",
+      "linkText": "",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_cox",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_cox",
+          "label": "Report",
+          "caption": "Report, cover"
+        }
+      ],
+      "nums": [
+        {
+          "value": "629.5",
+          "label": "AIC of the Cox model",
+          "translate": false
+        },
+        {
+          "value": "2",
+          "label": "significant factors: divorce type and number of children",
+          "translate": false
+        }
+      ],
+      "glyph": "cox",
+      "short": "Survival analysis",
+      "methods": [
+        "reg"
+      ],
+      "tr": {
+        "id": {
+          "title": "Analisis survival kasus perceraian di Sidoarjo",
+          "when": "Okt – Des 2024",
+          "method": "Model Cox time-dependent dan terstratifikasi",
+          "result": "Jenis perceraian dan jumlah anak signifikan (AIC 629.5)",
+          "question": "Faktor apa saja yang memengaruhi hazard perceraian di Sidoarjo?",
+          "part": "Saya merumuskan model Cox terstratifikasi yang mengatasi hazard yang tidak proporsional.",
+          "did": [
+            "Mencocokkan model Cox proportional hazards dan menemukan asumsi proportional hazards dilanggar.",
+            "Mengatasinya dengan model Cox time-dependent dan terstratifikasi."
+          ],
+          "outcome": [
+            "Jenis perceraian dan jumlah anak berpengaruh signifikan terhadap hazard ratio (AIC 629.5)."
+          ],
+          "nums": [
+            "AIC model Cox",
+            "faktor signifikan: jenis perceraian dan jumlah anak"
+          ],
+          "docs": [
+            {
+              "label": "Laporan",
+              "caption": "Laporan, sampul"
+            }
+          ]
+        },
+        "zh": {
+          "title": "诗都阿佐离婚案件的生存分析",
+          "when": "2024年10月 – 12月",
+          "method": "时变与分层 Cox 模型",
+          "result": "离婚类型和子女数量显著（AIC 629.5）",
+          "question": "哪些因素影响诗都阿佐的离婚风险？",
+          "part": "我构建了解决非比例风险问题的分层 Cox 模型。",
+          "did": [
+            "拟合 Cox 比例风险模型，发现比例风险假设不成立。",
+            "改用时变 Cox 模型和分层 Cox 模型处理。"
+          ],
+          "outcome": [
+            "离婚类型和子女数量对风险比有显著影响（AIC 629.5）。"
+          ],
+          "nums": [
+            "Cox 模型的 AIC",
+            "个显著因素：离婚类型和子女数量"
+          ],
+          "docs": [
+            {
+              "label": "报告",
+              "caption": "报告封面"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Анализ выживаемости дел о разводе в Сидоарджо",
+          "when": "окт. – дек. 2024",
+          "method": "Модели Кокса с зависящими от времени ковариатами и стратифицированные модели",
+          "result": "Значимы тип развода и число детей (AIC 629.5)",
+          "question": "Какие факторы влияют на риск развода в Сидоарджо?",
+          "part": "Я сформулировал стратифицированную модель Кокса, устранившую непропорциональность рисков.",
+          "did": [
+            "Построил модель пропорциональных рисков Кокса и обнаружил нарушение допущения о пропорциональности рисков.",
+            "Учёл это моделями Кокса с зависящими от времени ковариатами и стратифицированной моделью."
+          ],
+          "outcome": [
+            "Тип развода и число детей значимо влияют на отношение рисков (AIC 629.5)."
+          ],
+          "nums": [
+            "AIC модели Кокса",
+            "значимых фактора: тип развода и число детей"
+          ],
+          "docs": [
+            {
+              "label": "Отчёт",
+              "caption": "Отчёт, обложка"
+            }
+          ]
+        },
+        "de": {
+          "title": "Überlebenszeitanalyse von Scheidungsfällen in Sidoarjo",
+          "when": "Okt. – Dez. 2024",
+          "method": "Zeitabhängige und stratifizierte Cox-Modelle",
+          "result": "Scheidungsart und Kinderzahl signifikant (AIC 629.5)",
+          "question": "Welche Faktoren beeinflussen das Scheidungsrisiko in Sidoarjo?",
+          "part": "Ich habe das stratifizierte Cox-Modell formuliert, das das Problem nicht proportionaler Hazards löste.",
+          "did": [
+            "Ein Cox-Proportional-Hazards-Modell angepasst und festgestellt, dass die Annahme proportionaler Hazards verletzt war.",
+            "Das mit zeitabhängigen und stratifizierten Cox-Modellen behoben."
+          ],
+          "outcome": [
+            "Scheidungsart und Kinderzahl beeinflussen die Hazard Ratio signifikant (AIC 629.5)."
+          ],
+          "nums": [
+            "AIC des Cox-Modells",
+            "signifikante Faktoren: Scheidungsart und Kinderzahl"
+          ],
+          "docs": [
+            {
+              "label": "Bericht",
+              "caption": "Bericht, Titelseite"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "pkm24",
+      "title": "MSME resilience in the bag and suitcase industry, Tanggulangin",
+      "when": "Apr – Oct 2024",
+      "end": "2024-10",
+      "context": "PKM-RSH 2024, research grant from Belmawa, Kemdiktisaintek",
+      "domain": "stat",
+      "role": "lead",
+      "tools": "",
+      "method": "Phenomenological study: in-depth interviews and participant observation",
+      "result": "Survival strategies, a policy brief and a registered copyright",
+      "key": "Registered copyright, DJKI",
+      "question": "The bag and suitcase makers of Tanggulangin (INTAKO) went through the Lapindo mudflow and COVID-19, then had to move online. What problems do they face, how have they survived, and what makes some of them resilient?",
+      "did": [
+        "Used a phenomenological approach over about 120 days, from preparation in April to dissemination in October 2024.",
+        "Interviewed MSME owners and shop heads in depth, chosen with a key informant by affiliation, turnover and years in business, and observed their work directly."
+      ],
+      "ordered": false,
+      "outcome": [
+        "A research article and a policy brief with recommendations for local economic recovery.",
+        "Registered as a copyright (written work) with DJKI, registration number 000668745, held by ITS."
+      ],
+      "part": "Team lead and first author of the article.",
+      "link": "",
+      "linkText": "",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_pkm24_brief",
+      "gal": "pkm24",
+      "docs": [
+        {
+          "image": "doc_pkm24_brief",
+          "label": "Policy brief",
+          "caption": "Policy brief, cover"
+        },
+        {
+          "image": "doc_pkm24_article",
+          "label": "Article",
+          "caption": "Research article, first page"
+        },
+        {
+          "image": "cert_hki",
+          "label": "Copyright",
+          "caption": "Copyright registration certificate (home address blurred)"
+        }
+      ],
+      "nums": [
+        {
+          "value": "DJKI",
+          "label": "registered copyright, no. 000668745",
+          "translate": false
+        },
+        {
+          "value": "≈120",
+          "label": "days, from preparation to dissemination",
+          "translate": false
+        },
+        {
+          "value": "2",
+          "label": "outputs: a research article and a policy brief",
+          "translate": false
+        }
+      ],
+      "glyph": "pkm24",
+      "short": "PKM 2024",
+      "methods": [
+        "survey"
+      ],
+      "tr": {
+        "id": {
+          "title": "Ketahanan UMKM industri tas dan koper Tanggulangin",
+          "when": "Apr – Okt 2024",
+          "method": "Studi fenomenologi: wawancara mendalam dan observasi partisipan",
+          "result": "Strategi bertahan, policy brief, dan hak cipta terdaftar",
+          "question": "Perajin tas dan koper Tanggulangin (INTAKO) melewati semburan lumpur Lapindo dan COVID-19, lalu harus beralih ke penjualan online. Masalah apa yang mereka hadapi, bagaimana mereka bertahan, dan apa yang membuat sebagian dari mereka tangguh?",
+          "part": "Ketua tim dan penulis pertama artikel.",
+          "did": [
+            "Memakai pendekatan fenomenologi selama sekitar 120 hari, dari persiapan pada April hingga diseminasi pada Oktober 2024.",
+            "Mewawancarai pemilik UMKM dan kepala toko secara mendalam, yang dipilih bersama informan kunci berdasarkan afiliasi, omzet, dan lama usaha, serta mengamati langsung pekerjaan mereka."
+          ],
+          "outcome": [
+            "Artikel riset dan policy brief berisi rekomendasi pemulihan ekonomi lokal.",
+            "Terdaftar sebagai hak cipta (karya tulis) di DJKI, nomor pencatatan 000668745, dipegang oleh ITS."
+          ],
+          "nums": [
+            "hak cipta tercatat, no. 000668745",
+            "hari, dari persiapan hingga diseminasi",
+            "luaran: artikel ilmiah dan policy brief"
+          ],
+          "docs": [
+            {
+              "label": "",
+              "caption": ""
+            },
+            {
+              "label": "Artikel",
+              "caption": ""
+            },
+            {
+              "label": "Hak cipta",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "Tanggulangin 箱包产业中小微企业的韧性",
+          "when": "2024年4月 – 10月",
+          "method": "现象学研究：深度访谈与参与式观察",
+          "result": "生存策略、一份政策简报和一项登记版权",
+          "question": "Tanggulangin（INTAKO）的箱包手工业者先后经历了 Lapindo 泥火山喷发和新冠疫情，之后又不得不转向线上销售。他们面临哪些问题？如何生存下来？又是什么让其中一些人具有韧性？",
+          "part": "团队负责人，文章第一作者。",
+          "did": [
+            "采用现象学方法，历时约 120 天，从 4 月的准备到 2024 年 10 月的成果推广。",
+            "与一位关键知情人一起，按所属组织、营业额和经营年限挑选中小微企业主和店长进行深度访谈，并直接观察他们的工作。"
+          ],
+          "outcome": [
+            "一篇研究论文和一份包含地方经济复苏建议的政策简报。",
+            "已在 DJKI 登记为版权作品（文字作品），登记号 000668745，由 ITS 持有。"
+          ],
+          "nums": [
+            "已登记版权，编号 000668745",
+            "天，从筹备到成果发布",
+            "项成果：一篇研究论文和一份政策简报"
+          ],
+          "docs": [
+            {
+              "label": "政策简报",
+              "caption": ""
+            },
+            {
+              "label": "论文",
+              "caption": ""
+            },
+            {
+              "label": "版权",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Устойчивость МСП в производстве сумок и чемоданов, Tanggulangin",
+          "when": "апр. – окт. 2024",
+          "method": "Феноменологическое исследование: глубинные интервью и включённое наблюдение",
+          "result": "Стратегии выживания, аналитическая записка и зарегистрированное авторское право",
+          "question": "Производители сумок и чемоданов Tanggulangin (INTAKO) пережили грязевой поток Лапиндо и COVID-19, а затем были вынуждены уйти в онлайн. С какими проблемами они сталкиваются, как выжили и что делает некоторых из них устойчивыми?",
+          "part": "Руководитель команды и первый автор статьи.",
+          "did": [
+            "Использовал феноменологический подход в течение примерно 120 дней — от подготовки в апреле до распространения результатов в октябре 2024 года.",
+            "Провёл глубинные интервью с владельцами МСП и руководителями магазинов, отобранными вместе с ключевым информантом по принадлежности, обороту и сроку работы, и наблюдал за их работой на месте."
+          ],
+          "outcome": [
+            "Научная статья и аналитическая записка с рекомендациями по восстановлению местной экономики.",
+            "Зарегистрировано как объект авторского права (письменное произведение) в DJKI, регистрационный номер 000668745, правообладатель — ITS."
+          ],
+          "nums": [
+            "зарегистрированное авторское право, № 000668745",
+            "дней, от подготовки до распространения результатов",
+            "результата: научная статья и аналитическая записка"
+          ],
+          "docs": [
+            {
+              "label": "Аналитическая записка",
+              "caption": ""
+            },
+            {
+              "label": "Статья",
+              "caption": ""
+            },
+            {
+              "label": "Авторское право",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Resilienz kleiner Unternehmen in der Taschen- und Kofferindustrie, Tanggulangin",
+          "when": "Apr. – Okt. 2024",
+          "method": "Phänomenologische Studie: Tiefeninterviews und teilnehmende Beobachtung",
+          "result": "Überlebensstrategien, ein Policy Brief und ein eingetragenes Urheberrecht",
+          "question": "Die Taschen- und Kofferhersteller von Tanggulangin (INTAKO) überstanden den Lapindo-Schlammstrom und COVID-19 und mussten dann auf den Online-Handel umsteigen. Mit welchen Problemen sind sie konfrontiert, wie haben sie überlebt, und was macht einige von ihnen widerstandsfähig?",
+          "part": "Teamleiter und Erstautor des Artikels.",
+          "did": [
+            "Ein phänomenologischer Ansatz über etwa 120 Tage, von der Vorbereitung im April bis zur Verbreitung der Ergebnisse im Oktober 2024.",
+            "Tiefeninterviews mit Inhabern kleiner Unternehmen und Ladenleitern, ausgewählt mit einer Schlüsselperson nach Zugehörigkeit, Umsatz und Unternehmensalter, und direkte Beobachtung ihrer Arbeit."
+          ],
+          "outcome": [
+            "Ein Forschungsartikel und ein Policy Brief mit Empfehlungen für die Erholung der lokalen Wirtschaft.",
+            "Bei der DJKI als urheberrechtlich geschütztes Werk (Schriftwerk) eingetragen, Registernummer 000668745, Inhaber ist das ITS."
+          ],
+          "nums": [
+            "eingetragenes Urheberrecht, Nr. 000668745",
+            "Tage, von der Vorbereitung bis zur Verbreitung",
+            "Ergebnisse: ein Forschungsartikel und ein Policy Brief"
+          ],
+          "docs": [
+            {
+              "label": "Policy Brief",
+              "caption": ""
+            },
+            {
+              "label": "Artikel",
+              "caption": ""
+            },
+            {
+              "label": "Urheberrecht",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "diamond",
+      "title": "Predicting diamond prices with linear regression",
+      "when": "Aug – Sep 2024",
+      "end": "2024-09",
+      "context": "Financial Data Analysis course",
+      "domain": "stat",
+      "role": "lead",
+      "tools": "Minitab",
+      "method": "Multiple linear regression on the 4Cs",
+      "result": "R² of 92.72% on about 54,000 diamonds",
+      "key": "R² = 92.72%",
+      "question": "How much of a diamond’s price do cut, color, clarity and carat explain?",
+      "did": [
+        "Modeled about 54,000 diamond prices from the 4Cs with linear regression in Minitab."
+      ],
+      "ordered": false,
+      "outcome": [
+        "The model explains 92.72% of the variation in price."
+      ],
+      "part": "Team lead.",
+      "link": "",
+      "linkText": "",
+      "model": "",
+      "noReq": false,
+      "req": "",
+      "cover": "doc_diamond",
+      "gal": "",
+      "docs": [
+        {
+          "image": "doc_diamond",
+          "label": "Paper",
+          "caption": "Paper, first page"
+        }
+      ],
+      "nums": [
+        {
+          "value": "92.72%",
+          "label": "R² of the regression",
+          "translate": false
+        },
+        {
+          "value": "≈54,000",
+          "label": "diamonds in the data",
+          "translate": false
+        },
+        {
+          "value": "4",
+          "label": "predictors: cut, color, clarity and carat",
+          "translate": false
+        }
+      ],
+      "glyph": "diamond",
+      "short": "Diamond regression",
+      "methods": [
+        "reg"
+      ],
+      "tr": {
+        "id": {
+          "title": "Memprediksi harga berlian dengan regresi linear",
+          "when": "Agu – Sep 2024",
+          "method": "Regresi linear berganda pada 4C",
+          "result": "R² 92.72% pada sekitar 54,000 berlian",
+          "question": "Seberapa besar harga berlian dijelaskan oleh cut, color, clarity, dan carat?",
+          "part": "Ketua tim.",
+          "did": [
+            "Memodelkan sekitar 54,000 harga berlian dari 4C dengan regresi linear di Minitab."
+          ],
+          "outcome": [
+            "Model menjelaskan 92.72% variasi harga."
+          ],
+          "nums": [
+            "R² regresi",
+            "berlian dalam data",
+            "prediktor: cut, color, clarity, dan carat"
+          ],
+          "docs": [
+            {
+              "label": "Makalah",
+              "caption": ""
+            }
+          ]
+        },
+        "zh": {
+          "title": "用线性回归预测钻石价格",
+          "when": "2024年8月 – 9月",
+          "method": "基于 4C 的多元线性回归",
+          "result": "约 54,000 颗钻石，R² 为 92.72%",
+          "question": "切工、颜色、净度和克拉能在多大程度上解释钻石价格？",
+          "part": "组长。",
+          "did": [
+            "在 Minitab 中用线性回归，基于 4C 对约 54,000 颗钻石的价格建模。"
+          ],
+          "outcome": [
+            "模型解释了价格变异的 92.72%。"
+          ],
+          "nums": [
+            "回归的 R²",
+            "颗钻石的数据",
+            "个预测变量：切工、颜色、净度和克拉"
+          ],
+          "docs": [
+            {
+              "label": "论文",
+              "caption": ""
+            }
+          ]
+        },
+        "ru": {
+          "title": "Прогнозирование цен бриллиантов линейной регрессией",
+          "when": "авг. – сент. 2024",
+          "method": "Множественная линейная регрессия по 4C",
+          "result": "R² 92.72% примерно на 54,000 бриллиантах",
+          "question": "Насколько цена бриллианта объясняется огранкой, цветом, чистотой и каратностью?",
+          "part": "Руководитель команды.",
+          "did": [
+            "Смоделировал цены около 54,000 бриллиантов по 4C линейной регрессией в Minitab."
+          ],
+          "outcome": [
+            "Модель объясняет 92.72% вариации цены."
+          ],
+          "nums": [
+            "R² регрессии",
+            "бриллиантов в данных",
+            "предиктора: огранка, цвет, чистота и каратность"
+          ],
+          "docs": [
+            {
+              "label": "Работа",
+              "caption": ""
+            }
+          ]
+        },
+        "de": {
+          "title": "Diamantpreise mit linearer Regression vorhersagen",
+          "when": "Aug. – Sept. 2024",
+          "method": "Multiple lineare Regression auf die 4C",
+          "result": "R² von 92.72% bei rund 54,000 Diamanten",
+          "question": "Wie viel des Diamantpreises erklären Schliff, Farbe, Reinheit und Karat?",
+          "part": "Teamleitung.",
+          "did": [
+            "Rund 54,000 Diamantpreise anhand der 4C mit linearer Regression in Minitab modelliert."
+          ],
+          "outcome": [
+            "Das Modell erklärt 92.72% der Preisvariation."
+          ],
+          "nums": [
+            "R² der Regression",
+            "Diamanten in den Daten",
+            "Prädiktoren: Schliff, Farbe, Reinheit und Karat"
+          ],
+          "docs": [
+            {
+              "label": "Arbeit",
+              "caption": ""
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

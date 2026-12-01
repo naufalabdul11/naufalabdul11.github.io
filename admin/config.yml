@@ -1,0 +1,282 @@
+# Admin page for naufalabdul11.github.io (Sveltia CMS).
+# Every save is a commit to the repository; GitHub Pages publishes it about a minute later.
+# Phase 1: projects. The site reads content/projects.json (see "data: projects" in index.html).
+
+backend:
+  name: github
+  repo: naufalabdul11/naufalabdul11.github.io
+  branch: main
+  commit_messages:
+    update: "Admin: update {{collection}} {{slug}}"
+    uploadMedia: "Admin: upload {{path}}"
+    deleteMedia: "Admin: delete {{path}}"
+
+site_url: https://naufalabdul11.github.io
+display_url: https://naufalabdul11.github.io
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: content
+    label: Website content
+    description: >-
+      Add, edit, reorder or delete projects. Write in English first; the Translations section at the
+      bottom of each project is optional, and anything left empty is shown in English.
+      The project list on the site is sorted by "End month", newest first.
+    editor:
+      preview: false
+    files:
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        format: json
+        fields:
+          - name: projects
+            label: Projects
+            label_singular: Project
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{fields.title}} · {{fields.when}}"
+            fields:
+              - name: id
+                label: Short ID
+                widget: string
+                hint: "Used in the link, e.g. chain-ladder gives #projects/chain-ladder. Lowercase letters, numbers and dashes. Do not change it once the project is published."
+                pattern: ['^[a-z0-9-]+$', 'Use lowercase letters, numbers and dashes only']
+              - { name: title, label: Title, widget: string }
+              - name: when
+                label: Date shown
+                widget: string
+                hint: "As visitors see it, e.g. Nov 2026, or Jan – Jun 2026"
+              - name: end
+                label: End month (for sorting)
+                widget: string
+                hint: "YYYY-MM, e.g. 2026-11. Newest projects come first."
+                pattern: ['^\d{4}-\d{2}$', 'Use YYYY-MM, e.g. 2026-11']
+              - name: context
+                label: Context
+                widget: string
+                hint: "e.g. Data Mining course, or Undergraduate thesis, Institut Teknologi Sepuluh Nopember"
+              - name: domain
+                label: Field
+                widget: select
+                options:
+                  - { label: Insurance and actuarial, value: ins }
+                  - { label: Financial risk, value: fin }
+                  - { label: Machine learning and BI, value: ml }
+                  - { label: Statistics and social research, value: stat }
+              - name: role
+                label: My role
+                widget: select
+                options:
+                  - { label: Solo, value: solo }
+                  - { label: Team lead, value: lead }
+                  - { label: Member, value: member }
+                  - { label: First author, value: author }
+              - { name: tools, label: Tools, widget: string, required: false, hint: "e.g. Python, R, Excel" }
+              - { name: method, label: Methods (one line), widget: string, hint: "Shown under the title in the list view" }
+              - { name: result, label: Result (one line), widget: string, hint: "Shown on the project card" }
+              - name: nums
+                label: Key figures
+                label_singular: Figure
+                widget: list
+                max: 3
+                hint: "The first figure is the big number on the cover; the other two appear on the project page."
+                fields:
+                  - { name: value, label: Figure, widget: string, hint: "e.g. 0.734, Rp13,735, 92.72%" }
+                  - { name: label, label: What it measures, widget: string }
+                  - { name: translate, label: "The figure is a word (e.g. 5th), translate it", widget: boolean, default: false, required: false }
+              - name: glyph
+                label: Cover pictogram
+                widget: select
+                required: false
+                hint: "Borrow the pictogram of the project closest in method (look at its cover on the site). New pictograms need a code change."
+                options:
+                  - { label: "Same as Thesis", value: thesis }
+                  - { label: "Same as PKM 2025", value: pkm }
+                  - { label: "Same as ZenCare", value: zencare }
+                  - { label: "Same as Cashier app", value: kasir }
+                  - { label: "Same as Bitcoin VaR", value: btc }
+                  - { label: "Same as VaR portfolio", value: var }
+                  - { label: "Same as Fraud detection", value: fraud }
+                  - { label: "Same as Explore Jatim", value: jatim }
+                  - { label: "Same as MCF case", value: mcf }
+                  - { label: "Same as Earthquake risk", value: quake }
+                  - { label: "Same as Mayora", value: mayora }
+                  - { label: "Same as Electricity clustering", value: power }
+                  - { label: "Same as Survival analysis", value: cox }
+                  - { label: "Same as PKM 2024", value: pkm24 }
+                  - { label: "Same as Diamond regression", value: diamond }
+                  - { label: "Same as BI currency outflow", value: kartal }
+                  - { label: "Same as ARMA(1,1)", value: arma }
+              - { name: question, label: The question, widget: text }
+              - name: did
+                label: What I did / what we did
+                label_singular: Step
+                widget: list
+                field: { name: step, label: Step, widget: text }
+              - { name: ordered, label: Number the steps, widget: boolean, default: false, required: false }
+              - name: outcome
+                label: Result points
+                label_singular: Point
+                widget: list
+                field: { name: point, label: Point, widget: text }
+              - { name: part, label: My part, widget: text }
+              - name: docs
+                label: Documents
+                label_singular: Document
+                widget: list
+                required: false
+                hint: "Front pages only, as images (JPG, PNG or WebP). Blur personal ID numbers and other people's data first."
+                fields:
+                  - { name: image, label: Image, widget: image }
+                  - { name: label, label: Label, widget: string, hint: "e.g. Report, Paper, Slides, Poster" }
+                  - { name: caption, label: Caption, widget: string, hint: "e.g. Report, cover" }
+              - { name: link, label: Live link (optional), widget: string, required: false, hint: "e.g. a dashboard or demo address" }
+              - { name: linkText, label: Live link button text, widget: string, required: false, hint: "e.g. Open the live dashboard" }
+              - name: model
+                label: Related interactive model
+                widget: select
+                required: false
+                options:
+                  - { label: Aggregate loss model, value: "#models/risk" }
+                  - { label: Boat insurance calculator, value: "#models/premium" }
+                  - { label: ZenCare pricing, value: "#models/zencare" }
+                  - { label: Earthquake catastrophe model, value: "#models/quake" }
+                  - { label: Equity risk lab, value: "#models/equity" }
+                  - { label: Forecasting lab, value: "#models/forecast" }
+                  - { label: Fraud detection lab, value: "#models/fraud" }
+                  - { label: Descriptive statistics lab, value: "#models/desc" }
+              - { name: noReq, label: "Hide the \"Request the full report\" button", widget: boolean, default: false, required: false }
+              - { name: req, label: Request button text (optional), widget: string, required: false, hint: "e.g. Request the thesis" }
+              - name: gal
+                label: Activity photos
+                widget: select
+                required: false
+                hint: "Photo sets are managed in the code for now (phase 2)."
+                options:
+                  - { label: OJK East Java internship, value: ojk }
+                  - { label: PKM 2025, value: pkm25 }
+                  - { label: PKM 2024, value: pkm24 }
+                  - { label: Community service (ABMAS), value: abmas }
+                  - { label: KSN ITS, value: ksn }
+                  - { label: BEM ITS, value: bem }
+                  - { label: HIMASAKTA ITS, value: hima }
+                  - { label: LKKI Aktuaria, value: lkki }
+                  - { label: BIMITS, value: bim }
+                  - { label: MCF ITB, value: mcf }
+              - name: methods
+                label: Methods list
+                widget: select
+                multiple: true
+                required: false
+                hint: "Which groups in the \"Method, and the projects that used it\" list include this project"
+                options:
+                  - { label: "Aggregate loss and claims modeling", value: loss }
+                  - { label: "Distribution fitting and goodness of fit", value: fit }
+                  - { label: "Classification and clustering", value: ml }
+                  - { label: "Pricing, reserving and solvency", value: price }
+                  - { label: "Risk measures: VaR, TVaR, backtesting", value: risk }
+                  - { label: "Risk management: ISO 31000, risk registers, stress testing", value: erm }
+                  - { label: "Monte Carlo and MCMC simulation", value: sim }
+                  - { label: "Portfolio construction and valuation", value: port }
+                  - { label: "Regression and survival models", value: reg }
+                  - { label: "Field research and primary data", value: survey }
+                  - { label: "Spatial analysis and dashboards", value: geo }
+                  - { label: "Time-series forecasting", value: ts }
+                  - { label: "Multiple-state and life-contingency models", value: life }
+              - { name: short, label: Short name in the methods list, widget: string, required: false, hint: "e.g. Chain ladder. Empty uses the title." }
+              - { name: key, widget: hidden }
+              - { name: cover, widget: hidden }
+              - name: tr
+                label: Translations (optional)
+                widget: object
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: id
+                    label: Bahasa Indonesia
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: title, label: Title, widget: string, required: false }
+                      - { name: when, label: Date shown, widget: string, required: false }
+                      - { name: context, label: Context, widget: string, required: false }
+                      - { name: tools, label: Tools, widget: string, required: false }
+                      - { name: method, label: Methods (one line), widget: string, required: false }
+                      - { name: result, label: Result (one line), widget: string, required: false }
+                      - { name: nums, label: Key figure labels, widget: list, required: false, field: { name: label, label: What it measures, widget: string } }
+                      - { name: question, label: The question, widget: text, required: false }
+                      - { name: did, label: Steps, widget: list, required: false, field: { name: step, label: Step, widget: text } }
+                      - { name: outcome, label: Result points, widget: list, required: false, field: { name: point, label: Point, widget: text } }
+                      - { name: part, label: My part, widget: text, required: false }
+                      - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
+                      - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: req, label: Request button text, widget: string, required: false }
+                      - { name: short, label: Short name, widget: string, required: false }
+                  - name: zh
+                    label: "中文 (Chinese)"
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: title, label: Title, widget: string, required: false }
+                      - { name: when, label: Date shown, widget: string, required: false }
+                      - { name: context, label: Context, widget: string, required: false }
+                      - { name: tools, label: Tools, widget: string, required: false }
+                      - { name: method, label: Methods (one line), widget: string, required: false }
+                      - { name: result, label: Result (one line), widget: string, required: false }
+                      - { name: nums, label: Key figure labels, widget: list, required: false, field: { name: label, label: What it measures, widget: string } }
+                      - { name: question, label: The question, widget: text, required: false }
+                      - { name: did, label: Steps, widget: list, required: false, field: { name: step, label: Step, widget: text } }
+                      - { name: outcome, label: Result points, widget: list, required: false, field: { name: point, label: Point, widget: text } }
+                      - { name: part, label: My part, widget: text, required: false }
+                      - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
+                      - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: req, label: Request button text, widget: string, required: false }
+                      - { name: short, label: Short name, widget: string, required: false }
+                  - name: ru
+                    label: "Русский (Russian)"
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: title, label: Title, widget: string, required: false }
+                      - { name: when, label: Date shown, widget: string, required: false }
+                      - { name: context, label: Context, widget: string, required: false }
+                      - { name: tools, label: Tools, widget: string, required: false }
+                      - { name: method, label: Methods (one line), widget: string, required: false }
+                      - { name: result, label: Result (one line), widget: string, required: false }
+                      - { name: nums, label: Key figure labels, widget: list, required: false, field: { name: label, label: What it measures, widget: string } }
+                      - { name: question, label: The question, widget: text, required: false }
+                      - { name: did, label: Steps, widget: list, required: false, field: { name: step, label: Step, widget: text } }
+                      - { name: outcome, label: Result points, widget: list, required: false, field: { name: point, label: Point, widget: text } }
+                      - { name: part, label: My part, widget: text, required: false }
+                      - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
+                      - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: req, label: Request button text, widget: string, required: false }
+                      - { name: short, label: Short name, widget: string, required: false }
+                  - name: de
+                    label: "Deutsch (German)"
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: title, label: Title, widget: string, required: false }
+                      - { name: when, label: Date shown, widget: string, required: false }
+                      - { name: context, label: Context, widget: string, required: false }
+                      - { name: tools, label: Tools, widget: string, required: false }
+                      - { name: method, label: Methods (one line), widget: string, required: false }
+                      - { name: result, label: Result (one line), widget: string, required: false }
+                      - { name: nums, label: Key figure labels, widget: list, required: false, field: { name: label, label: What it measures, widget: string } }
+                      - { name: question, label: The question, widget: text, required: false }
+                      - { name: did, label: Steps, widget: list, required: false, field: { name: step, label: Step, widget: text } }
+                      - { name: outcome, label: Result points, widget: list, required: false, field: { name: point, label: Point, widget: text } }
+                      - { name: part, label: My part, widget: text, required: false }
+                      - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
+                      - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: req, label: Request button text, widget: string, required: false }
+                      - { name: short, label: Short name, widget: string, required: false }
