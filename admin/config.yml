@@ -20,7 +20,7 @@ collections:
   - name: content
     label: Website content
     description: >-
-      Add, edit, reorder or delete projects. Write in English first; the Translations section at the
+      Projects, experience, certificates and photo sets. Add, edit, reorder or delete entries. Write in English first; the Translations section at the
       bottom of each project is optional, and anything left empty is shown in English.
       The project list on the site is sorted by "End month", newest first.
     editor:
@@ -280,3 +280,1771 @@ collections:
                       - { name: linkText, label: Live link button text, widget: string, required: false }
                       - { name: req, label: Request button text, widget: string, required: false }
                       - { name: short, label: Short name, widget: string, required: false }
+      - name: "profile"
+        label: "Experience, certificates and photos"
+        file: "content/profile.json"
+        format: "json"
+        fields:
+          - name: "internships"
+            label: "Internships"
+            widget: "list"
+            label_singular: "Internship"
+            hint: "Shown in this order, newest first."
+            summary: "{{fields.org}} · {{fields.when}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "when"
+                label: "Dates shown"
+                widget: "string"
+                hint: "e.g. Feb – Mar 2025, or May 2024"
+              - name: "org"
+                label: "Organisation or title"
+                widget: "string"
+                hint: "The bold heading of the entry"
+              - name: "logo"
+                label: "Logo"
+                widget: "image"
+                required: false
+                hint: "Square logo, shown 44 px high"
+              - name: "current"
+                label: "Show the \"Current\" badge"
+                widget: "boolean"
+                required: false
+                default: false
+              - name: "role"
+                label: "Role line (optional)"
+                widget: "string"
+                required: false
+                hint: "Grey line under the heading, e.g. Team lead. Internships usually use \"Roles\" instead."
+              - name: "roles"
+                label: "Roles (optional)"
+                widget: "list"
+                label_singular: "Role"
+                required: false
+                hint: "Each role gets a bold line and its own bullet points (used for internships)."
+                fields:
+                  - name: "title"
+                    label: "Role"
+                    widget: "string"
+                  - name: "points"
+                    label: "Bullet points"
+                    widget: "list"
+                    field:
+                      name: "point"
+                      label: "Point"
+                      widget: "text"
+              - name: "points"
+                label: "Bullet points (when there are no roles)"
+                widget: "list"
+                required: false
+                field:
+                  name: "point"
+                  label: "Point"
+                  widget: "text"
+              - name: "gal"
+                label: "Photo set"
+                widget: "string"
+                required: false
+                hint: "Optional. The key of a photo set from the \"Photo sets\" section, e.g. ojk, pkm25, mcf"
+              - name: "galLabel"
+                label: "Photo set description (for screen readers)"
+                widget: "string"
+                required: false
+                hint: "e.g. OJK internship photos and documents"
+              - name: "links"
+                label: "Buttons (optional)"
+                widget: "list"
+                label_singular: "Button"
+                required: false
+                fields:
+                  - name: "label"
+                    label: "Text"
+                    widget: "string"
+                    hint: "e.g. See the project"
+                  - name: "href"
+                    label: "Link"
+                    widget: "string"
+                    hint: "e.g. #projects/pkm, #models/premium, #skills, or a full https:// address"
+                  - name: "icon"
+                    label: "Icon"
+                    widget: "string"
+                    required: false
+                    hint: "Optional. project:ID (e.g. project:pkm), model:ID (e.g. model:premium), award, external, mail"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+          - name: "research"
+            label: "Research and community service"
+            widget: "list"
+            label_singular: "Entry"
+            hint: "Shown in this order, newest first."
+            summary: "{{fields.org}} · {{fields.when}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "when"
+                label: "Dates shown"
+                widget: "string"
+                hint: "e.g. Feb – Mar 2025, or May 2024"
+              - name: "org"
+                label: "Title"
+                widget: "string"
+                hint: "The bold heading of the entry"
+              - name: "logo"
+                label: "Logo"
+                widget: "image"
+                required: false
+                hint: "Square logo, shown 44 px high"
+              - name: "current"
+                label: "Show the \"Current\" badge"
+                widget: "boolean"
+                required: false
+                default: false
+              - name: "role"
+                label: "Role line (optional)"
+                widget: "string"
+                required: false
+                hint: "Grey line under the heading, e.g. Team lead. Internships usually use \"Roles\" instead."
+              - name: "roles"
+                label: "Roles (optional)"
+                widget: "list"
+                label_singular: "Role"
+                required: false
+                hint: "Each role gets a bold line and its own bullet points (used for internships)."
+                fields:
+                  - name: "title"
+                    label: "Role"
+                    widget: "string"
+                  - name: "points"
+                    label: "Bullet points"
+                    widget: "list"
+                    field:
+                      name: "point"
+                      label: "Point"
+                      widget: "text"
+              - name: "points"
+                label: "Bullet points (when there are no roles)"
+                widget: "list"
+                required: false
+                field:
+                  name: "point"
+                  label: "Point"
+                  widget: "text"
+              - name: "gal"
+                label: "Photo set"
+                widget: "string"
+                required: false
+                hint: "Optional. The key of a photo set from the \"Photo sets\" section, e.g. ojk, pkm25, mcf"
+              - name: "galLabel"
+                label: "Photo set description (for screen readers)"
+                widget: "string"
+                required: false
+                hint: "e.g. OJK internship photos and documents"
+              - name: "links"
+                label: "Buttons (optional)"
+                widget: "list"
+                label_singular: "Button"
+                required: false
+                fields:
+                  - name: "label"
+                    label: "Text"
+                    widget: "string"
+                    hint: "e.g. See the project"
+                  - name: "href"
+                    label: "Link"
+                    widget: "string"
+                    hint: "e.g. #projects/pkm, #models/premium, #skills, or a full https:// address"
+                  - name: "icon"
+                    label: "Icon"
+                    widget: "string"
+                    required: false
+                    hint: "Optional. project:ID (e.g. project:pkm), model:ID (e.g. model:premium), award, external, mail"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+          - name: "competitions"
+            label: "Competitions"
+            widget: "list"
+            label_singular: "Competition"
+            hint: "Shown in this order, newest first."
+            summary: "{{fields.org}} · {{fields.when}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "when"
+                label: "Dates shown"
+                widget: "string"
+                hint: "e.g. Feb – Mar 2025, or May 2024"
+              - name: "org"
+                label: "Title"
+                widget: "string"
+                hint: "The bold heading of the entry"
+              - name: "logo"
+                label: "Logo"
+                widget: "image"
+                required: false
+                hint: "Square logo, shown 44 px high"
+              - name: "current"
+                label: "Show the \"Current\" badge"
+                widget: "boolean"
+                required: false
+                default: false
+              - name: "role"
+                label: "Role line (optional)"
+                widget: "string"
+                required: false
+                hint: "Grey line under the heading, e.g. Team lead. Internships usually use \"Roles\" instead."
+              - name: "roles"
+                label: "Roles (optional)"
+                widget: "list"
+                label_singular: "Role"
+                required: false
+                hint: "Each role gets a bold line and its own bullet points (used for internships)."
+                fields:
+                  - name: "title"
+                    label: "Role"
+                    widget: "string"
+                  - name: "points"
+                    label: "Bullet points"
+                    widget: "list"
+                    field:
+                      name: "point"
+                      label: "Point"
+                      widget: "text"
+              - name: "points"
+                label: "Bullet points (when there are no roles)"
+                widget: "list"
+                required: false
+                field:
+                  name: "point"
+                  label: "Point"
+                  widget: "text"
+              - name: "gal"
+                label: "Photo set"
+                widget: "string"
+                required: false
+                hint: "Optional. The key of a photo set from the \"Photo sets\" section, e.g. ojk, pkm25, mcf"
+              - name: "galLabel"
+                label: "Photo set description (for screen readers)"
+                widget: "string"
+                required: false
+                hint: "e.g. OJK internship photos and documents"
+              - name: "links"
+                label: "Buttons (optional)"
+                widget: "list"
+                label_singular: "Button"
+                required: false
+                fields:
+                  - name: "label"
+                    label: "Text"
+                    widget: "string"
+                    hint: "e.g. See the project"
+                  - name: "href"
+                    label: "Link"
+                    widget: "string"
+                    hint: "e.g. #projects/pkm, #models/premium, #skills, or a full https:// address"
+                  - name: "icon"
+                    label: "Icon"
+                    widget: "string"
+                    required: false
+                    hint: "Optional. project:ID (e.g. project:pkm), model:ID (e.g. model:premium), award, external, mail"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "org"
+                        label: "Heading"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role line"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "title"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                      - name: "points"
+                        label: "Bullet points"
+                        widget: "list"
+                        required: false
+                        field:
+                          name: "point"
+                          label: "Point"
+                          widget: "text"
+                      - name: "galLabel"
+                        label: "Photo set description"
+                        widget: "string"
+                        required: false
+                      - name: "links"
+                        label: "Buttons"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Text"
+                            widget: "string"
+                            required: false
+                        required: false
+          - name: "leadership"
+            label: "Leadership"
+            widget: "list"
+            label_singular: "Organisation"
+            hint: "Shown in this order."
+            summary: "{{fields.title}} · {{fields.when}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "title"
+                label: "Organisation"
+                widget: "string"
+              - name: "when"
+                label: "Dates shown"
+                widget: "string"
+                hint: "e.g. Jan 2023 – Dec 2025"
+              - name: "logo"
+                label: "Logo"
+                widget: "image"
+                required: false
+              - name: "gal"
+                label: "Photo set"
+                widget: "string"
+                required: false
+                hint: "Optional. The key of a photo set from the \"Photo sets\" section, e.g. ojk, pkm25, mcf"
+              - name: "roles"
+                label: "Roles"
+                widget: "list"
+                label_singular: "Role"
+                fields:
+                  - name: "cabLogo"
+                    label: "Cabinet logo"
+                    widget: "image"
+                    required: false
+                  - name: "cabName"
+                    label: "Cabinet name"
+                    widget: "string"
+                    required: false
+                    hint: "e.g. Sangkara Vijaya cabinet"
+                  - name: "role"
+                    label: "Role"
+                    widget: "string"
+                    hint: "e.g. Head of the Database Division"
+                  - name: "year"
+                    label: "Year"
+                    widget: "string"
+                    hint: "e.g. 2025, or 2023 – 2024"
+                  - name: "points"
+                    label: "Bullet points"
+                    widget: "list"
+                    field:
+                      name: "point"
+                      label: "Point"
+                      widget: "text"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Organisation"
+                        widget: "string"
+                        required: false
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "cabName"
+                            label: "Cabinet name"
+                            widget: "string"
+                            required: false
+                          - name: "role"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "year"
+                            label: "Year"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Organisation"
+                        widget: "string"
+                        required: false
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "cabName"
+                            label: "Cabinet name"
+                            widget: "string"
+                            required: false
+                          - name: "role"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "year"
+                            label: "Year"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Organisation"
+                        widget: "string"
+                        required: false
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "cabName"
+                            label: "Cabinet name"
+                            widget: "string"
+                            required: false
+                          - name: "role"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "year"
+                            label: "Year"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Organisation"
+                        widget: "string"
+                        required: false
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "roles"
+                        label: "Roles"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "cabName"
+                            label: "Cabinet name"
+                            widget: "string"
+                            required: false
+                          - name: "role"
+                            label: "Role"
+                            widget: "string"
+                            required: false
+                          - name: "year"
+                            label: "Year"
+                            widget: "string"
+                            required: false
+                          - name: "points"
+                            label: "Bullet points"
+                            widget: "list"
+                            required: false
+                            field:
+                              name: "point"
+                              label: "Point"
+                              widget: "text"
+                        required: false
+          - name: "committees"
+            label: "Committees"
+            widget: "list"
+            label_singular: "Committee"
+            hint: "Shown in this order, newest first. Coordinator roles and above are highlighted."
+            summary: "{{fields.event}} · {{fields.when}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "end"
+                label: "End month (YYYY-MM)"
+                widget: "string"
+                pattern:
+                  - "^\\d{4}-\\d{2}$"
+                  - "Use YYYY-MM, e.g. 2024-11"
+              - name: "when"
+                label: "Dates shown"
+                widget: "string"
+                hint: "e.g. Nov – Dec 2024"
+              - name: "event"
+                label: "Event"
+                widget: "string"
+              - name: "desc"
+                label: "What it was"
+                widget: "string"
+              - name: "level"
+                label: "Level"
+                widget: "select"
+                options:
+                  - label: "Chair"
+                    value: "chair"
+                  - label: "Vice chair"
+                    value: "vice"
+                  - label: "Coordinator"
+                    value: "coord"
+                  - label: "Deputy coordinator"
+                    value: "deputy"
+                  - label: "Secretary"
+                    value: "sec"
+                  - label: "Senior staff"
+                    value: "senior"
+                  - label: "Staff"
+                    value: "staff"
+              - name: "role"
+                label: "Role as written"
+                widget: "string"
+                hint: "e.g. Deputy coordinator, secretariat"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "event"
+                        label: "Event"
+                        widget: "string"
+                        required: false
+                      - name: "desc"
+                        label: "What it was"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role as written"
+                        widget: "string"
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "event"
+                        label: "Event"
+                        widget: "string"
+                        required: false
+                      - name: "desc"
+                        label: "What it was"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role as written"
+                        widget: "string"
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "event"
+                        label: "Event"
+                        widget: "string"
+                        required: false
+                      - name: "desc"
+                        label: "What it was"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role as written"
+                        widget: "string"
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "when"
+                        label: "Dates shown"
+                        widget: "string"
+                        required: false
+                      - name: "event"
+                        label: "Event"
+                        widget: "string"
+                        required: false
+                      - name: "desc"
+                        label: "What it was"
+                        widget: "string"
+                        required: false
+                      - name: "role"
+                        label: "Role as written"
+                        widget: "string"
+                        required: false
+          - name: "certificates"
+            label: "Certificates, awards and appointments"
+            widget: "list"
+            label_singular: "Certificate"
+            hint: "Shown in this order on the Skills page."
+            summary: "{{fields.title}}"
+            add_to_top: true
+            collapsed: true
+            fields:
+              - name: "group"
+                label: "Group"
+                widget: "select"
+                options:
+                  - label: "Certification"
+                    value: "cert"
+                  - label: "Award or grant"
+                    value: "award"
+                  - label: "Training"
+                    value: "training"
+                  - label: "Appointment"
+                    value: "org"
+                  - label: "Intellectual property"
+                    value: "ip"
+              - name: "title"
+                label: "Title"
+                widget: "string"
+              - name: "meta"
+                label: "Issuer and date"
+                widget: "string"
+                hint: "e.g. British Council, February 2026"
+              - name: "extra"
+                label: "Small note on the card (optional)"
+                widget: "string"
+                required: false
+                hint: "e.g. 8 modules"
+              - name: "tileNo"
+                label: "Registration number (copyright cards without an image)"
+                widget: "string"
+                required: false
+                hint: "e.g. EC00202202214; leave empty for normal certificates"
+              - name: "tileBy"
+                label: "Registered by (copyright cards)"
+                widget: "string"
+                required: false
+                hint: "e.g. DJKI, 2022"
+              - name: "items"
+                label: "Pages"
+                widget: "list"
+                label_singular: "Page"
+                required: false
+                hint: "Images shown when the card is opened. The first one is the card picture. Cover personal ID numbers first."
+                fields:
+                  - name: "image"
+                    label: "Image"
+                    widget: "image"
+                  - name: "caption"
+                    label: "Caption"
+                    widget: "string"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "meta"
+                        label: "Issuer and date"
+                        widget: "string"
+                        required: false
+                      - name: "extra"
+                        label: "Small note"
+                        widget: "string"
+                        required: false
+                      - name: "tileBy"
+                        label: "Registered by"
+                        widget: "string"
+                        required: false
+                      - name: "items"
+                        label: "Pages"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "meta"
+                        label: "Issuer and date"
+                        widget: "string"
+                        required: false
+                      - name: "extra"
+                        label: "Small note"
+                        widget: "string"
+                        required: false
+                      - name: "tileBy"
+                        label: "Registered by"
+                        widget: "string"
+                        required: false
+                      - name: "items"
+                        label: "Pages"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "meta"
+                        label: "Issuer and date"
+                        widget: "string"
+                        required: false
+                      - name: "extra"
+                        label: "Small note"
+                        widget: "string"
+                        required: false
+                      - name: "tileBy"
+                        label: "Registered by"
+                        widget: "string"
+                        required: false
+                      - name: "items"
+                        label: "Pages"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "title"
+                        label: "Title"
+                        widget: "string"
+                        required: false
+                      - name: "meta"
+                        label: "Issuer and date"
+                        widget: "string"
+                        required: false
+                      - name: "extra"
+                        label: "Small note"
+                        widget: "string"
+                        required: false
+                      - name: "tileBy"
+                        label: "Registered by"
+                        widget: "string"
+                        required: false
+                      - name: "items"
+                        label: "Pages"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+          - name: "photoSets"
+            label: "Photo sets"
+            widget: "list"
+            label_singular: "Photo set"
+            hint: "Each set has a key that experience entries and projects refer to."
+            summary: "{{fields.key}}"
+            collapsed: true
+            fields:
+              - name: "key"
+                label: "Key"
+                widget: "string"
+                hint: "Lowercase letters and numbers, e.g. ojk. Do not change it once it is used."
+                pattern:
+                  - "^[a-z0-9]+$"
+                  - "Lowercase letters and numbers only"
+              - name: "photos"
+                label: "Photos"
+                widget: "list"
+                label_singular: "Photo"
+                required: false
+                fields:
+                  - name: "image"
+                    label: "Photo"
+                    widget: "image"
+                  - name: "caption"
+                    label: "Caption"
+                    widget: "string"
+                    hint: "e.g. With the OJK East Java team, 2025"
+              - name: "docs"
+                label: "Documents"
+                widget: "list"
+                label_singular: "Document"
+                required: false
+                hint: "Front pages only. Blur names and ID numbers of other people."
+                fields:
+                  - name: "image"
+                    label: "Image"
+                    widget: "image"
+                  - name: "label"
+                    label: "Label"
+                    widget: "string"
+                    hint: "e.g. Report, Certificate, Decree"
+                  - name: "caption"
+                    label: "Caption"
+                    widget: "string"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "photos"
+                        label: "Photos"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                      - name: "docs"
+                        label: "Documents"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Label"
+                            widget: "string"
+                            required: false
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "photos"
+                        label: "Photos"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                      - name: "docs"
+                        label: "Documents"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Label"
+                            widget: "string"
+                            required: false
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "photos"
+                        label: "Photos"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                      - name: "docs"
+                        label: "Documents"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Label"
+                            widget: "string"
+                            required: false
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "photos"
+                        label: "Photos"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+                      - name: "docs"
+                        label: "Documents"
+                        widget: "list"
+                        collapsed: true
+                        fields:
+                          - name: "label"
+                            label: "Label"
+                            widget: "string"
+                            required: false
+                          - name: "caption"
+                            label: "Caption"
+                            widget: "string"
+                            required: false
+                        required: false
+          - name: "fieldPhotos"
+            label: "Home page photos (\"From the field\")"
+            widget: "list"
+            label_singular: "Photo"
+            summary: "{{fields.caption}}"
+            collapsed: true
+            fields:
+              - name: "image"
+                label: "Photo"
+                widget: "image"
+              - name: "caption"
+                label: "Caption"
+                widget: "string"
+              - name: "tr"
+                label: "Translations (optional)"
+                widget: "object"
+                collapsed: true
+                required: false
+                hint: "Anything left empty is shown in English. Lists follow the same order as the English ones."
+                fields:
+                  - name: "id"
+                    label: "Bahasa Indonesia"
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "caption"
+                        label: "Caption"
+                        widget: "string"
+                        required: false
+                  - name: "zh"
+                    label: "\"中文 (Chinese)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "caption"
+                        label: "Caption"
+                        widget: "string"
+                        required: false
+                  - name: "ru"
+                    label: "\"Русский (Russian)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "caption"
+                        label: "Caption"
+                        widget: "string"
+                        required: false
+                  - name: "de"
+                    label: "\"Deutsch (German)\""
+                    widget: "object"
+                    collapsed: true
+                    required: false
+                    fields:
+                      - name: "caption"
+                        label: "Caption"
+                        widget: "string"
+                        required: false
