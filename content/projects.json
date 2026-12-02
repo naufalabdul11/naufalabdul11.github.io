@@ -1,45 +1,6 @@
 {
   "projects": [
     {
-      "id": "uji-coba",
-      "title": "Test project",
-      "when": "Dec 2026",
-      "end": "2026-12",
-      "context": "Test",
-      "domain": "ins",
-      "role": "solo",
-      "tools": "Python",
-      "method": "Test method",
-      "result": "Test result",
-      "nums": [
-        {
-          "value": "0,12345",
-          "label": "Test angka",
-          "translate": false
-        }
-      ],
-      "glyph": "thesis",
-      "question": "Test question?",
-      "did": [
-        "Step one"
-      ],
-      "ordered": false,
-      "outcome": [
-        "Point one"
-      ],
-      "part": "All of it.",
-      "docs": [],
-      "link": "",
-      "linkText": "",
-      "model": "",
-      "noReq": false,
-      "req": "",
-      "gal": "",
-      "methods": [],
-      "short": "",
-      "tr": null
-    },
-    {
       "id": "kartal",
       "title": "Forecasting Bank Indonesia’s currency outflow in Surabaya",
       "when": "May 2025",
