@@ -96,6 +96,7 @@ collections:
                   - { label: "Same as Thesis", value: thesis }
                   - { label: "Same as PKM 2025", value: pkm }
                   - { label: "Same as ZenCare", value: zencare }
+                  - { label: "Same as PKM dashboard", value: pkmdash }
                   - { label: "Same as Cashier app", value: kasir }
                   - { label: "Same as Bitcoin VaR", value: btc }
                   - { label: "Same as VaR portfolio", value: var }
@@ -135,6 +136,14 @@ collections:
                   - { name: caption, label: Caption, widget: string, hint: "e.g. Report, cover" }
               - { name: link, label: Live link (optional), widget: string, required: false, hint: "e.g. a dashboard or demo address" }
               - { name: linkText, label: Live link button text, widget: string, required: false, hint: "e.g. Open the live dashboard" }
+              - name: links
+                label: More links (optional)
+                label_singular: Link
+                widget: list
+                required: false
+                fields:
+                  - { name: label, label: Button text, widget: string }
+                  - { name: href, label: Address, widget: string }
               - name: model
                 label: Related interactive model
                 widget: select
@@ -215,6 +224,7 @@ collections:
                       - { name: part, label: My part, widget: text, required: false }
                       - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
                       - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: links, label: More links, widget: list, required: false, field: { name: label, label: Button text, widget: string } }
                       - { name: req, label: Request button text, widget: string, required: false }
                       - { name: short, label: Short name, widget: string, required: false }
                   - name: zh
@@ -236,6 +246,7 @@ collections:
                       - { name: part, label: My part, widget: text, required: false }
                       - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
                       - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: links, label: More links, widget: list, required: false, field: { name: label, label: Button text, widget: string } }
                       - { name: req, label: Request button text, widget: string, required: false }
                       - { name: short, label: Short name, widget: string, required: false }
                   - name: ru
@@ -257,6 +268,7 @@ collections:
                       - { name: part, label: My part, widget: text, required: false }
                       - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
                       - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: links, label: More links, widget: list, required: false, field: { name: label, label: Button text, widget: string } }
                       - { name: req, label: Request button text, widget: string, required: false }
                       - { name: short, label: Short name, widget: string, required: false }
                   - name: de
@@ -278,6 +290,7 @@ collections:
                       - { name: part, label: My part, widget: text, required: false }
                       - { name: docs, label: Documents, widget: list, required: false, fields: [ { name: label, label: Label, widget: string, required: false }, { name: caption, label: Caption, widget: string, required: false } ] }
                       - { name: linkText, label: Live link button text, widget: string, required: false }
+                      - { name: links, label: More links, widget: list, required: false, field: { name: label, label: Button text, widget: string } }
                       - { name: req, label: Request button text, widget: string, required: false }
                       - { name: short, label: Short name, widget: string, required: false }
       - name: "profile"

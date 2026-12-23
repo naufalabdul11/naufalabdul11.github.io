@@ -1,6 +1,323 @@
 {
   "projects": [
     {
+      "id": "pkmdash",
+      "title": "PKM ITS dashboard: from yearly spreadsheets to one tool",
+      "when": "Dec 2026",
+      "end": "2026-12",
+      "context": "Independent project for Kesatria Sepuluh Nopember (KSN) ITS",
+      "domain": "ml",
+      "role": "solo",
+      "tools": "HTML, CSS, JavaScript, SheetJS, pdf.js, Apache ECharts, Python, Git, GitHub Pages, Claude Code",
+      "method": "Browser dashboard with automatic data cleaning and cross-checks",
+      "result": "One browser tool that cleans, summarizes and charts PKM data, from registration to the PIMNAS finals",
+      "nums": [
+        {
+          "value": "30,246",
+          "label": "funded PKM titles compiled, 2018–2026",
+          "translate": false
+        },
+        {
+          "value": "2,244 → 2,169",
+          "label": "registrations before and after cleaning, 2025",
+          "translate": false
+        },
+        {
+          "value": "358",
+          "label": "unit tests passed",
+          "translate": false
+        }
+      ],
+      "glyph": "pkmdash",
+      "question": "In 2025 I headed the Database Division of KSN ITS and recapped the university’s PKM data by hand in Google Sheets. The work was spread over 76 Excel files and had to be redone every year. Could one tool do the recap from the files the committee already receives?",
+      "did": [
+        "Set the requirements, the data sources and the calculation rules from the official Liga PKM guide and my 2025 recap, then built the dashboard with Claude Code.",
+        "Combined three sources: Excel exports from SIM Puspresnas ITS, PDF announcements from the ministry, and text copied from Simbelmawa.",
+        "Automated the cleaning of test entries, duplicates and field names. It found 13 double registrations that my manual recap had missed.",
+        "Designed views for the funnel from registration to PIMNAS, review progress, score gaps between reviewers, rankings, six award categories and comparisons between years.",
+        "Checked the results against the original 2025 data and against the grand totals in the official PDFs."
+      ],
+      "ordered": true,
+      "outcome": [
+        "The 2025 data went from 2,244 raw registrations to 2,169 teams, of which 44 were funded and 12 reached PIMNAS.",
+        "National figures for 2018–2026 cover 30,246 funded titles and 967 universities, from 35 official PDFs.",
+        "A cross-check found 17 universities split in two because their codes had changed. Merging them left the total number of titles unchanged.",
+        "All 358 unit tests and 272 checks against the 2025 data passed.",
+        "Files are processed in the browser and never sent to a server."
+      ],
+      "part": "Requirements, calculation rules, data sources, design direction and checking of results. The code was written with Claude Code. SIM Puspresnas ITS, one of the data sources, was built by DPTSI ITS.",
+      "docs": [
+        {
+          "image": "doc_pkmdash_summary",
+          "label": "Summary",
+          "caption": "Summary page, from registration to PIMNAS (synthetic data)"
+        },
+        {
+          "image": "doc_pkmdash_national",
+          "label": "National figures",
+          "caption": "Top universities by funded titles, from official announcements"
+        },
+        {
+          "image": "doc_pkmdash_awards",
+          "label": "Awards",
+          "caption": "Six award categories, computed from the official guide (synthetic data)"
+        },
+        {
+          "image": "doc_pkmdash_its",
+          "label": "ITS figures",
+          "caption": "Public page with aggregate ITS figures only"
+        }
+      ],
+      "link": "https://naufalabdul11.github.io/dashboard-pkm-its/?contoh=1",
+      "linkText": "Open the demo",
+      "links": [
+        {
+          "label": "National figures",
+          "href": "https://naufalabdul11.github.io/dashboard-pkm-its/nasional.html"
+        },
+        {
+          "label": "ITS figures",
+          "href": "https://naufalabdul11.github.io/dashboard-pkm-its/publik.html"
+        },
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/dashboard-pkm-its"
+        }
+      ],
+      "model": "",
+      "noReq": true,
+      "req": "",
+      "gal": "",
+      "methods": [
+        "geo"
+      ],
+      "short": "PKM dashboard",
+      "key": "Browser dashboard",
+      "cover": "doc_pkmdash_summary",
+      "tr": {
+        "id": {
+          "title": "Dashboard PKM ITS: dari rekap spreadsheet tahunan ke satu alat",
+          "when": "Des 2026",
+          "context": "Proyek mandiri untuk Kesatria Sepuluh Nopember (KSN) ITS",
+          "tools": "HTML, CSS, JavaScript, SheetJS, pdf.js, Apache ECharts, Python, Git, GitHub Pages, Claude Code",
+          "method": "Dashboard di browser dengan pembersihan data otomatis dan pemeriksaan silang",
+          "result": "Satu alat di browser yang membersihkan, merangkum, dan memvisualkan data PKM, dari pendaftaran sampai PIMNAS",
+          "nums": [
+            "judul PKM didanai yang dihimpun, 2018–2026",
+            "pendaftaran sebelum dan sesudah pembersihan, 2025",
+            "tes unit lulus"
+          ],
+          "question": "Pada 2025 saya memimpin Divisi Database KSN ITS dan merekap data PKM ITS secara manual di Google Sheets. Pekerjaannya tersebar di 76 file Excel dan harus diulang setiap tahun. Bisakah satu alat membuat rekap itu dari file yang memang sudah diterima panitia?",
+          "did": [
+            "Menentukan kebutuhan, sumber data, dan aturan perhitungan dari panduan resmi Liga PKM dan rekap 2025 saya, lalu membangun dashboard dengan Claude Code.",
+            "Menggabungkan tiga sumber: ekspor Excel dari SIM Puspresnas ITS, PDF pengumuman kementerian, dan teks yang disalin dari Simbelmawa.",
+            "Mengotomatiskan pembersihan entri uji coba, duplikat, dan nama bidang. Hasilnya menemukan 13 pendaftaran ganda yang terlewat di rekap manual saya.",
+            "Merancang tampilan untuk funnel dari pendaftaran sampai PIMNAS, progres review, selisih nilai antar-reviewer, ranking, enam kategori penghargaan, dan perbandingan antartahun.",
+            "Mencocokkan hasilnya dengan data asli 2025 dan dengan grand total di PDF resmi."
+          ],
+          "outcome": [
+            "Data 2025 dibersihkan dari 2,244 pendaftaran mentah menjadi 2,169 tim; 44 di antaranya didanai dan 12 lolos PIMNAS.",
+            "Angka nasional 2018–2026 mencakup 30,246 judul didanai dan 967 perguruan tinggi, dari 35 PDF resmi.",
+            "Pemeriksaan silang menemukan 17 perguruan tinggi yang terpecah dua karena kodenya berganti. Setelah disatukan, total judul tidak berubah.",
+            "Semua 358 tes unit dan 272 pencocokan dengan data 2025 lulus.",
+            "File diolah di browser dan tidak pernah dikirim ke server."
+          ],
+          "part": "Kebutuhan, aturan perhitungan, sumber data, arahan desain, dan pemeriksaan hasil. Kodenya ditulis dengan Claude Code. SIM Puspresnas ITS, salah satu sumber datanya, dibangun oleh DPTSI ITS.",
+          "docs": [
+            {
+              "label": "Ringkasan",
+              "caption": "Halaman ringkasan, dari pendaftaran sampai PIMNAS (data sintetis)"
+            },
+            {
+              "label": "Angka nasional",
+              "caption": "Perguruan tinggi dengan judul didanai terbanyak, dari pengumuman resmi"
+            },
+            {
+              "label": "Penghargaan",
+              "caption": "Enam kategori penghargaan, dihitung dari panduan resmi (data sintetis)"
+            },
+            {
+              "label": "Angka ITS",
+              "caption": "Halaman publik yang hanya memuat angka agregat ITS"
+            }
+          ],
+          "linkText": "Buka demo",
+          "links": [
+            "Angka nasional",
+            "Angka ITS",
+            "Kode di GitHub"
+          ],
+          "req": "",
+          "short": "Dashboard PKM"
+        },
+        "de": {
+          "title": "PKM-ITS-Dashboard: von jährlichen Tabellen zu einem Werkzeug",
+          "when": "Dez. 2026",
+          "context": "Eigenständiges Projekt für Kesatria Sepuluh Nopember (KSN) ITS",
+          "tools": "HTML, CSS, JavaScript, SheetJS, pdf.js, Apache ECharts, Python, Git, GitHub Pages, Claude Code",
+          "method": "Browser-Dashboard mit automatischer Datenbereinigung und Gegenprüfungen",
+          "result": "Ein Browser-Werkzeug, das PKM-Daten bereinigt, zusammenfasst und grafisch darstellt, von der Anmeldung bis zum PIMNAS-Finale",
+          "nums": [
+            "erfasste geförderte PKM-Projekte, 2018–2026",
+            "Anmeldungen vor und nach der Bereinigung, 2025",
+            "bestandene Unit-Tests"
+          ],
+          "question": "2025 leitete ich die Datenbankabteilung von KSN ITS und fasste die PKM-Daten der Universität von Hand in Google Sheets zusammen. Die Arbeit verteilte sich auf 76 Excel-Dateien und musste jedes Jahr wiederholt werden. Könnte ein einziges Werkzeug die Übersicht aus den Dateien erstellen, die das Komitee ohnehin erhält?",
+          "did": [
+            "Anforderungen, Datenquellen und Rechenregeln anhand des offiziellen Liga-PKM-Leitfadens und meiner Übersicht von 2025 festgelegt und das Dashboard dann mit Claude Code gebaut.",
+            "Drei Quellen zusammengeführt: Excel-Exporte aus SIM Puspresnas ITS, PDF-Bekanntmachungen des Ministeriums und aus Simbelmawa kopierten Text.",
+            "Die Bereinigung von Testeinträgen, Duplikaten und Kategorienamen automatisiert. Dabei wurden 13 Doppelanmeldungen gefunden, die in meiner manuellen Übersicht übersehen worden waren.",
+            "Ansichten entworfen für den Trichter von der Anmeldung bis PIMNAS, den Stand der Begutachtung, Punktabweichungen zwischen Gutachtenden, Ranglisten, sechs Preiskategorien und Jahresvergleiche.",
+            "Die Ergebnisse mit den Originaldaten von 2025 und mit den Gesamtsummen in den offiziellen PDFs abgeglichen."
+          ],
+          "outcome": [
+            "Aus 2,244 rohen Anmeldungen im Jahr 2025 wurden 2,169 Teams; 44 davon wurden gefördert und 12 erreichten PIMNAS.",
+            "Die nationalen Zahlen für 2018–2026 umfassen 30,246 geförderte Projekte und 967 Hochschulen aus 35 offiziellen PDFs.",
+            "Eine Gegenprüfung fand 17 Hochschulen, die wegen geänderter Codes doppelt geführt wurden. Nach dem Zusammenführen blieb die Gesamtzahl der Projekte unverändert.",
+            "Alle 358 Unit-Tests und 272 Abgleiche mit den Daten von 2025 wurden bestanden.",
+            "Dateien werden im Browser verarbeitet und nie an einen Server gesendet."
+          ],
+          "part": "Anforderungen, Rechenregeln, Datenquellen, Gestaltungsvorgaben und Prüfung der Ergebnisse. Der Code wurde mit Claude Code geschrieben. SIM Puspresnas ITS, eine der Datenquellen, wurde von DPTSI ITS entwickelt.",
+          "docs": [
+            {
+              "label": "Übersicht",
+              "caption": "Übersichtsseite, von der Anmeldung bis PIMNAS (synthetische Daten)"
+            },
+            {
+              "label": "Nationale Zahlen",
+              "caption": "Hochschulen mit den meisten geförderten Projekten, aus offiziellen Bekanntmachungen"
+            },
+            {
+              "label": "Preise",
+              "caption": "Sechs Preiskategorien, berechnet nach dem offiziellen Leitfaden (synthetische Daten)"
+            },
+            {
+              "label": "ITS-Zahlen",
+              "caption": "Öffentliche Seite, nur mit aggregierten ITS-Zahlen"
+            }
+          ],
+          "linkText": "Demo öffnen",
+          "links": [
+            "Nationale Zahlen",
+            "ITS-Zahlen",
+            "Code auf GitHub"
+          ],
+          "req": "",
+          "short": "PKM-Dashboard"
+        },
+        "ru": {
+          "title": "Дашборд PKM ITS: от ежегодных таблиц к одному инструменту",
+          "when": "дек. 2026",
+          "context": "Самостоятельный проект для Kesatria Sepuluh Nopember (KSN) ITS",
+          "tools": "HTML, CSS, JavaScript, SheetJS, pdf.js, Apache ECharts, Python, Git, GitHub Pages, Claude Code",
+          "method": "Дашборд в браузере с автоматической очисткой данных и перекрёстной проверкой",
+          "result": "Один инструмент в браузере, который очищает, обобщает и визуализирует данные PKM: от регистрации до финала PIMNAS",
+          "nums": [
+            "профинансированных проектов PKM собрано, 2018–2026",
+            "заявок до и после очистки, 2025",
+            "модульных тестов пройдено"
+          ],
+          "question": "В 2025 году я руководил отделом баз данных KSN ITS и вручную сводил данные университета по PKM в Google Sheets. Работа была разбросана по 76 файлам Excel, и её приходилось повторять каждый год. Может ли один инструмент делать сводку из файлов, которые комитет и так получает?",
+          "did": [
+            "Определил требования, источники данных и правила расчёта по официальному руководству Liga PKM и своей сводке 2025 года, а затем создал дашборд с помощью Claude Code.",
+            "Объединил три источника: выгрузки Excel из SIM Puspresnas ITS, PDF-объявления министерства и текст, скопированный из Simbelmawa.",
+            "Автоматизировал очистку тестовых записей, дубликатов и названий направлений. Так нашлись 13 двойных заявок, пропущенных в моей ручной сводке.",
+            "Спроектировал экраны для воронки от регистрации до PIMNAS, хода рецензирования, расхождений в оценках рецензентов, рейтингов, шести наградных категорий и сравнения по годам.",
+            "Сверил результаты с исходными данными 2025 года и с итоговыми суммами в официальных PDF."
+          ],
+          "outcome": [
+            "Из 2,244 исходных заявок 2025 года после очистки осталось 2,169 команд; 44 из них получили финансирование, 12 вышли на PIMNAS.",
+            "Национальные данные за 2018–2026 годы охватывают 30,246 профинансированных проектов и 967 вузов из 35 официальных PDF.",
+            "Перекрёстная проверка выявила 17 вузов, которые раздвоились из-за смены кода. После объединения общее число проектов не изменилось.",
+            "Пройдены все 358 модульных тестов и 272 сверки с данными 2025 года.",
+            "Файлы обрабатываются в браузере и никогда не отправляются на сервер."
+          ],
+          "part": "Требования, правила расчёта, источники данных, направление дизайна и проверка результатов. Код написан с помощью Claude Code. SIM Puspresnas ITS, один из источников данных, создан DPTSI ITS.",
+          "docs": [
+            {
+              "label": "Сводка",
+              "caption": "Страница сводки, от регистрации до PIMNAS (синтетические данные)"
+            },
+            {
+              "label": "Данные по стране",
+              "caption": "Вузы с наибольшим числом профинансированных проектов, по официальным объявлениям"
+            },
+            {
+              "label": "Награды",
+              "caption": "Шесть наградных категорий, рассчитанных по официальному руководству (синтетические данные)"
+            },
+            {
+              "label": "Данные ITS",
+              "caption": "Открытая страница только с агрегированными данными ITS"
+            }
+          ],
+          "linkText": "Открыть демо",
+          "links": [
+            "Данные по стране",
+            "Данные ITS",
+            "Код на GitHub"
+          ],
+          "req": "",
+          "short": "Дашборд PKM"
+        },
+        "zh": {
+          "title": "PKM ITS 仪表盘：从年度电子表格到一个工具",
+          "when": "2026年12月",
+          "context": "为 Kesatria Sepuluh Nopember（KSN）ITS 开发的独立项目",
+          "tools": "HTML、CSS、JavaScript、SheetJS、pdf.js、Apache ECharts、Python、Git、GitHub Pages、Claude Code",
+          "method": "浏览器仪表盘，带自动数据清洗和交叉核对",
+          "result": "一个在浏览器中清洗、汇总并可视化 PKM 数据的工具，涵盖从报名到 PIMNAS 决赛的全过程",
+          "nums": [
+            "个获资助的 PKM 项目，2018–2026 年",
+            "2025 年清洗前后的报名数",
+            "项单元测试通过"
+          ],
+          "question": "2025 年我担任 KSN ITS 数据库部门负责人，用 Google Sheets 手工汇总全校的 PKM 数据。这项工作分散在 76 个 Excel 文件中，而且每年都要重做。能否用一个工具，直接从委员会已经收到的文件生成汇总？",
+          "did": [
+            "根据 Liga PKM 官方指南和我 2025 年的汇总确定需求、数据来源和计算规则，然后用 Claude Code 构建仪表盘。",
+            "整合三个来源：SIM Puspresnas ITS 导出的 Excel、教育部门发布的 PDF 公告，以及从 Simbelmawa 复制的文本。",
+            "自动清洗测试条目、重复项和类别名称，并找出了我手工汇总时遗漏的 13 个重复报名。",
+            "设计多个视图：从报名到 PIMNAS 的漏斗、评审进度、评审人之间的分差、排名、六个奖项类别以及年度对比。",
+            "将结果与 2025 年原始数据以及官方 PDF 中的总计进行核对。"
+          ],
+          "outcome": [
+            "2025 年数据从 2,244 条原始报名清洗为 2,169 支团队，其中 44 支获得资助，12 支进入 PIMNAS。",
+            "2018–2026 年全国数据涵盖 30,246 个获资助项目和 967 所高校，来自 35 份官方 PDF。",
+            "交叉核对发现有 17 所高校因代码变更而被拆成两条记录。合并后，项目总数保持不变。",
+            "358 项单元测试和 272 项与 2025 年数据的核对全部通过。",
+            "文件在浏览器中处理，从不发送到服务器。"
+          ],
+          "part": "需求、计算规则、数据来源、设计方向和结果检查。代码借助 Claude Code 编写。数据来源之一 SIM Puspresnas ITS 由 DPTSI ITS 开发。",
+          "docs": [
+            {
+              "label": "概览",
+              "caption": "概览页，从报名到 PIMNAS（合成数据）"
+            },
+            {
+              "label": "全国数据",
+              "caption": "获资助项目最多的高校，来自官方公告"
+            },
+            {
+              "label": "奖项",
+              "caption": "按官方指南计算的六个奖项类别（合成数据）"
+            },
+            {
+              "label": "ITS 数据",
+              "caption": "仅含 ITS 汇总数字的公开页面"
+            }
+          ],
+          "linkText": "打开演示",
+          "links": [
+            "全国数据",
+            "ITS 数据",
+            "GitHub 代码"
+          ],
+          "req": "",
+          "short": "PKM 仪表盘"
+        }
+      }
+    },
+    {
       "id": "kartal",
       "title": "Forecasting Bank Indonesia’s currency outflow in Surabaya",
       "when": "May 2025",
