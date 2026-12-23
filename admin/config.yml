@@ -97,6 +97,7 @@ collections:
                   - { label: "Same as PKM 2025", value: pkm }
                   - { label: "Same as ZenCare", value: zencare }
                   - { label: "Same as PKM dashboard", value: pkmdash }
+                  - { label: "Same as Credit scorecard", value: score }
                   - { label: "Same as Cashier app", value: kasir }
                   - { label: "Same as Bitcoin VaR", value: btc }
                   - { label: "Same as VaR portfolio", value: var }

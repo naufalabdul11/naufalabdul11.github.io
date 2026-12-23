@@ -1105,6 +1105,290 @@
       }
     },
     {
+      "id": "score",
+      "title": "Credit scorecard and expected credit loss (IFRS 9 / PSAK 109)",
+      "when": "Oct 2026",
+      "end": "2026-10",
+      "context": "Independent project",
+      "domain": "fin",
+      "role": "solo",
+      "tools": "Python (pandas, scikit-learn, statsmodels)",
+      "method": "WoE binning, logistic regression scorecard, staged ECL",
+      "result": "A points-based scorecard and a staged loss allowance on 1,000 consumer credits",
+      "nums": [
+        {
+          "value": "30% → 11.8%",
+          "label": "default rate among approved applicants, test data",
+          "translate": false
+        },
+        {
+          "value": "0.583",
+          "label": "Gini on the test data",
+          "translate": false
+        },
+        {
+          "value": "1,000",
+          "label": "consumer credits, public German Credit data",
+          "translate": false
+        }
+      ],
+      "glyph": "score",
+      "question": "Which credit applicants should a bank approve, and how much should it set aside for losses on the loans already on its books?",
+      "did": [
+        "Used 1,000 credits from the public German Credit data (UCI), relabeled with the corrected code table (Grömping, 2019) because the published table mixes up several categories.",
+        "Binned each characteristic with weight of evidence and information value, and kept 10 for a logistic regression. Sex and marital status and foreign-worker status were left out for fair-lending reasons.",
+        "Scaled the model into points and checked it on test data with Gini, KS, Hosmer–Lemeshow and PSI.",
+        "Set the cut-off at the lowest misclassification cost, where approving a borrower who defaults costs five times as much as rejecting a good one.",
+        "Computed the expected credit loss with Stages 1 and 2, lifetime default probabilities and three economic scenarios."
+      ],
+      "ordered": true,
+      "outcome": [
+        "At a cut-off of 528, the default rate among approved applicants fell from 30% to 11.8%, with 45.3% of applicants approved (test data).",
+        "The test Gini is 0.583 and the KS 0.500, against a training Gini of 0.644.",
+        "Stage 2 is 23% of the exposure but carries 77% of the allowance.",
+        "The data comes from one German bank in 1973–1975, so this demonstrates the method and is not a model for a current loan book. The LGD, scenario weights and staging rule are assumptions."
+      ],
+      "part": "The whole project, from data preparation and the scorecard to validation and the ECL calculation. The code was written with AI assistance.",
+      "docs": [
+        {
+          "image": "doc_score_roc",
+          "label": "Validation",
+          "caption": "ROC curve and KS on the test data"
+        },
+        {
+          "image": "doc_score_cutoff",
+          "label": "Cut-off",
+          "caption": "Cost and approval rate at each cut-off score"
+        },
+        {
+          "image": "doc_score_ecl",
+          "label": "ECL",
+          "caption": "Exposure and allowance by stage"
+        }
+      ],
+      "link": "",
+      "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/credit-scorecard-ecl"
+        },
+        {
+          "label": "Open in Colab",
+          "href": "https://colab.research.google.com/github/naufalabdul11/credit-scorecard-ecl/blob/main/notebooks/credit_scorecard_ecl.ipynb"
+        }
+      ],
+      "model": "",
+      "noReq": true,
+      "req": "",
+      "gal": "",
+      "methods": [
+        "ml",
+        "reg"
+      ],
+      "short": "Credit scorecard",
+      "key": "Credit scorecard",
+      "cover": "doc_score_roc",
+      "tr": {
+        "id": {
+          "title": "Credit scorecard dan expected credit loss (IFRS 9 / PSAK 109)",
+          "when": "Okt 2026",
+          "context": "Proyek mandiri",
+          "tools": "Python (pandas, scikit-learn, statsmodels)",
+          "method": "Binning WoE, scorecard regresi logistik, ECL per stage",
+          "result": "Scorecard berbasis poin dan cadangan kerugian per stage pada 1,000 kredit konsumen",
+          "nums": [
+            "tingkat gagal bayar di antara pemohon yang disetujui, data uji",
+            "Gini pada data uji",
+            "kredit konsumen, data publik German Credit"
+          ],
+          "question": "Pemohon kredit mana yang sebaiknya disetujui bank, dan berapa cadangan kerugian yang perlu disiapkan untuk kredit yang sudah berjalan?",
+          "did": [
+            "Memakai 1,000 kredit dari data publik German Credit (UCI). Label kategorinya diperbaiki dengan tabel kode yang sudah dikoreksi (Grömping, 2019), karena beberapa kategori di tabel aslinya tertukar.",
+            "Mengelompokkan setiap karakteristik dengan weight of evidence dan information value, lalu memilih 10 karakteristik untuk regresi logistik. Jenis kelamin dan status perkawinan serta status pekerja asing tidak dipakai demi keadilan pemberian kredit.",
+            "Mengubah model menjadi skor poin, lalu memeriksanya pada data uji dengan Gini, KS, Hosmer–Lemeshow, dan PSI.",
+            "Menentukan batas skor dengan biaya kesalahan terendah: menyetujui peminjam yang gagal bayar dihitung lima kali lebih mahal daripada menolak peminjam yang baik.",
+            "Menghitung expected credit loss dengan Stage 1 dan Stage 2, probabilitas gagal bayar sepanjang umur kredit, dan tiga skenario ekonomi."
+          ],
+          "outcome": [
+            "Pada batas skor 528, tingkat gagal bayar di antara pemohon yang disetujui turun dari 30% menjadi 11.8%, dengan 45.3% pemohon disetujui (data uji).",
+            "Gini data uji 0.583 dan KS 0.500, sedangkan Gini data latih 0.644.",
+            "Stage 2 hanya 23% dari eksposur, tetapi menanggung 77% dari cadangan kerugian.",
+            "Datanya berasal dari satu bank Jerman tahun 1973–1975, sehingga proyek ini memperagakan metodenya, bukan model untuk portofolio kredit saat ini. LGD, bobot skenario, dan aturan staging adalah asumsi."
+          ],
+          "part": "Seluruh proyek, dari persiapan data dan scorecard sampai validasi dan perhitungan ECL. Kodenya ditulis dengan bantuan AI.",
+          "docs": [
+            {
+              "label": "Validasi",
+              "caption": "Kurva ROC dan KS pada data uji"
+            },
+            {
+              "label": "Batas skor",
+              "caption": "Biaya dan tingkat persetujuan pada setiap batas skor"
+            },
+            {
+              "label": "ECL",
+              "caption": "Eksposur dan cadangan per stage"
+            }
+          ],
+          "linkText": "",
+          "links": [
+            "Kode di GitHub",
+            "Buka di Colab"
+          ],
+          "req": "",
+          "short": "Credit scorecard"
+        },
+        "de": {
+          "title": "Kredit-Scorecard und erwarteter Kreditverlust (IFRS 9 / PSAK 109)",
+          "when": "Okt. 2026",
+          "context": "Eigenständiges Projekt",
+          "tools": "Python (pandas, scikit-learn, statsmodels)",
+          "method": "WoE-Klassierung, Scorecard mit logistischer Regression, ECL nach Stufen",
+          "result": "Eine punktebasierte Scorecard und eine gestufte Risikovorsorge für 1,000 Konsumentenkredite",
+          "nums": [
+            "Ausfallrate unter genehmigten Anträgen, Testdaten",
+            "Gini auf den Testdaten",
+            "Konsumentenkredite, öffentliche German-Credit-Daten"
+          ],
+          "question": "Welche Kreditanträge sollte eine Bank genehmigen, und wie viel sollte sie für Verluste aus bereits vergebenen Krediten zurücklegen?",
+          "did": [
+            "1,000 Kredite aus den öffentlichen German-Credit-Daten (UCI) verwendet und mit der korrigierten Codetabelle (Grömping, 2019) neu beschriftet, da die veröffentlichte Tabelle mehrere Kategorien vertauscht.",
+            "Jedes Merkmal mit Weight of Evidence und Information Value klassiert und 10 Merkmale für eine logistische Regression behalten. Geschlecht und Familienstand sowie der Gastarbeiterstatus blieben aus Gründen fairer Kreditvergabe außen vor.",
+            "Das Modell in Punkte umgerechnet und auf Testdaten mit Gini, KS, Hosmer–Lemeshow und PSI geprüft.",
+            "Den Schwellenwert bei den niedrigsten Fehlklassifikationskosten gesetzt; die Genehmigung eines später ausfallenden Kredits kostet dabei fünfmal so viel wie die Ablehnung eines guten.",
+            "Den erwarteten Kreditverlust mit den Stufen 1 und 2, Ausfallwahrscheinlichkeiten über die Restlaufzeit und drei Wirtschaftsszenarien berechnet."
+          ],
+          "outcome": [
+            "Beim Schwellenwert 528 sank die Ausfallrate unter den genehmigten Anträgen von 30% auf 11.8%, bei einer Genehmigungsquote von 45.3% (Testdaten).",
+            "Der Gini liegt auf den Testdaten bei 0.583 und der KS-Wert bei 0.500, gegenüber einem Gini von 0.644 auf den Trainingsdaten.",
+            "Stufe 2 macht 23% des Exposures aus, trägt aber 77% der Risikovorsorge.",
+            "Die Daten stammen von einer deutschen Bank aus den Jahren 1973–1975. Das Projekt zeigt daher die Methode und ist kein Modell für ein heutiges Kreditportfolio. LGD, Szenariogewichte und Stufenregel sind Annahmen."
+          ],
+          "part": "Das gesamte Projekt, von der Datenaufbereitung und der Scorecard bis zur Validierung und ECL-Berechnung. Der Code wurde mit KI-Unterstützung geschrieben.",
+          "docs": [
+            {
+              "label": "Validierung",
+              "caption": "ROC-Kurve und KS auf den Testdaten"
+            },
+            {
+              "label": "Schwellenwert",
+              "caption": "Kosten und Genehmigungsquote je Schwellenwert"
+            },
+            {
+              "label": "ECL",
+              "caption": "Exposure und Risikovorsorge nach Stufe"
+            }
+          ],
+          "linkText": "",
+          "links": [
+            "Code auf GitHub",
+            "In Colab öffnen"
+          ],
+          "req": "",
+          "short": "Kredit-Scorecard"
+        },
+        "ru": {
+          "title": "Кредитный скоринг и ожидаемые кредитные убытки (IFRS 9 / PSAK 109)",
+          "when": "окт. 2026",
+          "context": "Самостоятельный проект",
+          "tools": "Python (pandas, scikit-learn, statsmodels)",
+          "method": "WoE-биннинг, скоринговая карта на логистической регрессии, ECL по стадиям",
+          "result": "Балльная скоринговая карта и резерв под убытки по стадиям для 1,000 потребительских кредитов",
+          "nums": [
+            "доля дефолтов среди одобренных заявок, тестовая выборка",
+            "Джини на тестовой выборке",
+            "потребительских кредитов, открытые данные German Credit"
+          ],
+          "question": "Каким заявителям банку стоит одобрять кредит и какой резерв под убытки нужен по уже выданным кредитам?",
+          "did": [
+            "Использовал 1,000 кредитов из открытых данных German Credit (UCI) и заново разметил их по исправленной таблице кодов (Grömping, 2019), поскольку в опубликованной таблице часть категорий перепутана.",
+            "Разбил каждую характеристику на группы с помощью weight of evidence и information value и оставил 10 для логистической регрессии. Пол и семейное положение, а также статус иностранного работника исключены ради справедливого кредитования.",
+            "Перевёл модель в баллы и проверил её на тестовой выборке по Джини, KS, критерию Хосмера–Лемешоу и PSI.",
+            "Установил порог по наименьшей стоимости ошибок: одобрение заёмщика, допустившего дефолт, обходится в пять раз дороже отказа хорошему заёмщику.",
+            "Рассчитал ожидаемые кредитные убытки по стадиям 1 и 2 с вероятностями дефолта на весь срок и тремя экономическими сценариями."
+          ],
+          "outcome": [
+            "При пороге 528 доля дефолтов среди одобренных заявок снизилась с 30% до 11.8%, при этом одобрено 45.3% заявок (тестовая выборка).",
+            "Джини на тестовой выборке равен 0.583, KS — 0.500; на обучающей выборке Джини равен 0.644.",
+            "На стадию 2 приходится 23% кредитных требований, но 77% резерва.",
+            "Данные получены от одного немецкого банка за 1973–1975 годы, поэтому проект демонстрирует метод и не является моделью для современного кредитного портфеля. LGD, веса сценариев и правило распределения по стадиям — допущения."
+          ],
+          "part": "Весь проект: от подготовки данных и скоринговой карты до валидации и расчёта ECL. Код написан с помощью ИИ.",
+          "docs": [
+            {
+              "label": "Валидация",
+              "caption": "ROC-кривая и KS на тестовой выборке"
+            },
+            {
+              "label": "Порог",
+              "caption": "Стоимость ошибок и доля одобрений при каждом пороге"
+            },
+            {
+              "label": "ECL",
+              "caption": "Требования и резерв по стадиям"
+            }
+          ],
+          "linkText": "",
+          "links": [
+            "Код на GitHub",
+            "Открыть в Colab"
+          ],
+          "req": "",
+          "short": "Кредитный скоринг"
+        },
+        "zh": {
+          "title": "信用评分卡与预期信用损失（IFRS 9 / PSAK 109）",
+          "when": "2026年10月",
+          "context": "独立项目",
+          "tools": "Python (pandas, scikit-learn, statsmodels)",
+          "method": "WoE 分箱、逻辑回归评分卡、分阶段 ECL",
+          "result": "基于 1,000 笔消费信贷的积分制评分卡与分阶段损失准备",
+          "nums": [
+            "获批申请人的违约率（测试数据）",
+            "测试数据上的基尼系数",
+            "笔消费信贷，公开的 German Credit 数据"
+          ],
+          "question": "银行应批准哪些信贷申请人？对已发放的贷款，又应计提多少损失准备？",
+          "did": [
+            "使用公开的 German Credit 数据（UCI）中的 1,000 笔信贷，并按更正后的代码表（Grömping，2019）重新标注，因为已发布的代码表混淆了若干类别。",
+            "用证据权重（WoE）和信息值（IV）对每个特征分箱，保留 10 个特征用于逻辑回归。出于公平信贷考虑，未使用性别与婚姻状况以及外籍劳工身份。",
+            "将模型换算为积分，并在测试数据上用基尼系数、KS、Hosmer–Lemeshow 和 PSI 检验。",
+            "按最低误判成本确定分数线：批准一名违约借款人的成本是拒绝一名良好借款人的五倍。",
+            "按第 1 和第 2 阶段、整个存续期的违约概率以及三种经济情景计算预期信用损失。"
+          ],
+          "outcome": [
+            "在分数线 528 处，获批申请人的违约率从 30% 降至 11.8%，批准率为 45.3%（测试数据）。",
+            "测试数据的基尼系数为 0.583，KS 为 0.500；训练数据的基尼系数为 0.644。",
+            "第 2 阶段仅占风险敞口的 23%，却承担了 77% 的损失准备。",
+            "数据来自一家德国银行 1973–1975 年的记录，因此本项目用于演示方法，并非适用于当前信贷组合的模型。LGD、情景权重和分阶段规则均为假设。"
+          ],
+          "part": "整个项目：从数据准备、评分卡到验证和 ECL 计算。代码在 AI 辅助下编写。",
+          "docs": [
+            {
+              "label": "验证",
+              "caption": "测试数据上的 ROC 曲线与 KS"
+            },
+            {
+              "label": "分数线",
+              "caption": "各分数线下的成本与批准率"
+            },
+            {
+              "label": "ECL",
+              "caption": "各阶段的敞口与损失准备"
+            }
+          ],
+          "linkText": "",
+          "links": [
+            "GitHub 代码",
+            "在 Colab 中打开"
+          ],
+          "req": "",
+          "short": "信用评分卡"
+        }
+      }
+    },
+    {
       "id": "thesis",
       "title": "Aggregate claim loss risk, BPJS Ketenagakerjaan Surabaya",
       "when": "Jan – Jun 2026",
