@@ -1160,6 +1160,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/thesis-aggregate-loss"
+        }
+      ],
       "model": "#models/risk",
       "noReq": false,
       "req": "Request the thesis",
@@ -1210,7 +1216,10 @@
           ],
           "linkText": "",
           "req": "Minta naskah tugas akhir",
-          "short": "Tugas akhir"
+          "short": "Tugas akhir",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "累计理赔损失风险，泗水 BPJS Ketenagakerjaan",
@@ -1248,7 +1257,10 @@
           ],
           "linkText": "",
           "req": "索取毕业论文",
-          "short": "毕业论文"
+          "short": "毕业论文",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Риск совокупных убытков по выплатам, BPJS Ketenagakerjaan, Сурабая",
@@ -1286,7 +1298,10 @@
           ],
           "linkText": "",
           "req": "Запросить дипломную работу",
-          "short": "Дипломная работа"
+          "short": "Дипломная работа",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Gesamtschadenrisiko, BPJS Ketenagakerjaan Surabaya",
@@ -1324,7 +1339,10 @@
           ],
           "linkText": "",
           "req": "Abschlussarbeit anfragen",
-          "short": "Abschlussarbeit"
+          "short": "Abschlussarbeit",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -1570,6 +1588,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/boat-microinsurance-pricing"
+        }
+      ],
       "model": "#models/premium",
       "noReq": false,
       "req": "",
@@ -1620,7 +1644,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "Bulak 渔船伊斯兰微型保险",
@@ -1658,7 +1685,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Шариатское микрострахование рыбацких лодок в Булаке",
@@ -1696,7 +1726,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Schariakonforme Mikroversicherung für Fischerboote in Bulak",
@@ -1734,7 +1767,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -1787,6 +1823,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/var-mcmc-portfolio"
+        }
+      ],
       "model": "#models/equity",
       "noReq": false,
       "req": "",
@@ -1831,7 +1873,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "农业企业股票投资组合的风险价值（VaR）",
@@ -1863,7 +1908,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Value at Risk для портфеля акций агробизнеса",
@@ -1895,7 +1943,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Value at Risk für ein Agrar-Aktienportfolio",
@@ -1927,7 +1978,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -1981,6 +2035,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/insurance-fraud-detection"
+        }
+      ],
       "model": "#models/fraud",
       "noReq": false,
       "req": "",
@@ -2023,7 +2083,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "保险欺诈识别与理赔预测",
@@ -2056,7 +2119,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Выявление страхового мошенничества и прогноз выплат",
@@ -2089,7 +2155,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Erkennung von Versicherungsbetrug und Schadenprognose",
@@ -2122,7 +2191,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -2174,6 +2246,12 @@
       ],
       "link": "https://its.id/m/ExploreJatim2025",
       "linkText": "Open the live dashboard",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/explore-jatim-dashboard"
+        }
+      ],
       "model": "",
       "noReq": false,
       "req": "",
@@ -2215,7 +2293,10 @@
           ],
           "linkText": "Buka dashboard live",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "Explore Jatim：东爪哇旅游仪表盘",
@@ -2246,7 +2327,10 @@
           ],
           "linkText": "打开在线仪表盘",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Explore Jatim: туристический дашборд Восточной Явы",
@@ -2277,7 +2361,10 @@
           ],
           "linkText": "Открыть дашборд",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Explore Jatim: ein Tourismus-Dashboard für Ostjava",
@@ -2308,7 +2395,10 @@
           ],
           "linkText": "Live-Dashboard öffnen",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -2547,6 +2637,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/earthquake-cat-risk-banten"
+        }
+      ],
       "model": "#models/quake",
       "noReq": false,
       "req": "",
@@ -2590,7 +2686,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "万丹省巨型逆冲断层地震风险与损失",
@@ -2621,7 +2720,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Риск и убытки от мегаподвижкового землетрясения в Бантене",
@@ -2652,7 +2754,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Megathrust-Erdbebenrisiko und Schäden in Banten",
@@ -2683,7 +2788,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -2920,6 +3028,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/financial-data-analysis/tree/main/04-electricity-clustering"
+        }
+      ],
       "model": "",
       "noReq": false,
       "req": "",
@@ -2959,7 +3073,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "34 个省份电力分配的聚类分析",
@@ -2989,7 +3106,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Кластеризация распределения электроэнергии по 34 провинциям",
@@ -3019,7 +3139,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Clustering der Stromverteilung in 34 Provinzen",
@@ -3049,7 +3172,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     },
@@ -3508,6 +3634,12 @@
       ],
       "link": "",
       "linkText": "",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "href": "https://github.com/naufalabdul11/financial-data-analysis/tree/main/01-diamond-price-regression"
+        }
+      ],
       "model": "",
       "noReq": false,
       "req": "",
@@ -3547,7 +3679,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Kode di GitHub"
+          ]
         },
         "zh": {
           "title": "用线性回归预测钻石价格",
@@ -3577,7 +3712,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "GitHub 代码"
+          ]
         },
         "ru": {
           "title": "Прогнозирование цен бриллиантов линейной регрессией",
@@ -3607,7 +3745,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Код на GitHub"
+          ]
         },
         "de": {
           "title": "Diamantpreise mit linearer Regression vorhersagen",
@@ -3637,7 +3778,10 @@
           ],
           "linkText": "",
           "req": "",
-          "short": ""
+          "short": "",
+          "links": [
+            "Code auf GitHub"
+          ]
         }
       }
     }
