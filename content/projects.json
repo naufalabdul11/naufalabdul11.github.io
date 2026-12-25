@@ -950,7 +950,7 @@
       "methods": [
         "geo"
       ],
-      "short": "",
+      "short": "Cashier app",
       "key": "Apps Script web app",
       "cover": "doc_kasir_app",
       "tr": {
@@ -989,7 +989,7 @@
           ],
           "linkText": "Coba demonya",
           "req": "",
-          "short": ""
+          "short": "Aplikasi kasir"
         },
         "zh": {
           "title": "摩托车洗车店的收银与记账应用",
@@ -1026,7 +1026,7 @@
           ],
           "linkText": "试用演示",
           "req": "",
-          "short": ""
+          "short": "收银应用"
         },
         "ru": {
           "title": "Кассовое и бухгалтерское приложение для мойки мотоциклов",
@@ -1063,7 +1063,7 @@
           ],
           "linkText": "Открыть демо",
           "req": "",
-          "short": ""
+          "short": "Кассовое приложение"
         },
         "de": {
           "title": "Kassen- und Buchhaltungs-App für eine Motorradwäsche",
@@ -1100,7 +1100,7 @@
           ],
           "linkText": "Demo ausprobieren",
           "req": "",
-          "short": ""
+          "short": "Kassen-App"
         }
       }
     },

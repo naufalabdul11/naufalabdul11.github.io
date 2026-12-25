@@ -11,6 +11,7 @@
           "title": "Technical support intern, Operations Division",
           "points": [
             "Register project risks in SIMARIS, the company's risk management system, analysing potential risks and mitigation measures and assigning risk levels.",
+            "Cleaned and coded 8,226 risks from 1,014 past registers into 32 standard risks, merged with the new SIMARIS library.",
             "Review the financial reports of three regional projects, Jabatim, Flotimsumba and Balnusawa, checking that their administrative documents are complete and consistent.",
             "Support budget monitoring by managing the budget plans (RAB) and proforma invoices of all 2026 projects, with Excel formulas that speed up the recaps.",
             "Developing, with AI assistance, a prototype risk-register agent for SIMARIS. From eight years of past project registers, it drafts a new project's risks, causes, mitigations and quarterly targets within the risk appetite, and adds KRI monitoring and a management dashboard. To present in March 2027."
@@ -32,6 +33,7 @@
               "title": "Magang technical support, Divisi Operasi",
               "points": [
                 "Meregistrasi risiko proyek di SIMARIS, sistem manajemen risiko perusahaan, dengan menganalisis potensi risiko dan langkah mitigasinya serta menetapkan tingkat risiko.",
+                "Membersihkan dan mengodekan 8,226 risiko dari 1,014 register lama menjadi 32 risiko standar, lalu menggabungkannya dengan pustaka SIMARIS yang baru.",
                 "Mereviu laporan keuangan tiga proyek regional, Jabatim, Flotimsumba, dan Balnusawa, dengan memeriksa kelengkapan dan konsistensi dokumen administrasinya.",
                 "Mendukung pemantauan anggaran dengan mengelola rencana anggaran biaya (RAB) dan invoice proforma seluruh proyek tahun 2026, dengan formula Excel yang mempercepat rekap.",
                 "Mengembangkan, dengan bantuan AI, prototipe agent register risiko untuk SIMARIS. Berbekal register proyek delapan tahun terakhir, agent ini menyusun draf risiko, penyebab, mitigasi, dan target triwulanan proyek baru dalam batas selera risiko, dilengkapi pemantauan KRI dan dashboard manajemen. Akan dipresentasikan pada Maret 2027."
@@ -51,6 +53,7 @@
               "title": "技术支持实习生，运营部",
               "points": [
                 "在公司的风险管理系统 SIMARIS 中登记项目风险，分析潜在风险和缓解措施，并确定风险等级。",
+                "清洗并编码了 1,014 份历史登记册中的 8,226 条风险，归类为 32 项标准风险，并与新的 SIMARIS 风险库合并。",
                 "审核三个区域项目（Jabatim、Flotimsumba 和 Balnusawa）的财务报告，检查其行政文件是否完整一致。",
                 "通过管理 2026 年所有项目的预算计划（RAB）和形式发票支持预算监控，并用 Excel 公式加快汇总。",
                 "在 AI 辅助下开发 SIMARIS 风险登记智能体原型。它依据过去八年的项目风险登记，为新项目起草风险、成因、缓解措施以及风险偏好范围内的季度目标，并提供 KRI 监控和管理仪表盘。将于 2027 年 3 月汇报。"
@@ -70,6 +73,7 @@
               "title": "Стажёр технической поддержки, операционный отдел",
               "points": [
                 "Регистрирую риски проектов в SIMARIS, системе управления рисками компании: анализирую потенциальные риски и меры по их снижению и присваиваю уровни риска.",
+                "Очистил и закодировал 8,226 рисков из 1,014 прежних реестров, свёл их к 32 стандартным рискам и объединил с новой библиотекой SIMARIS.",
                 "Проверяю финансовые отчёты трёх региональных проектов — Jabatim, Flotimsumba и Balnusawa, — следя за полнотой и согласованностью административных документов.",
                 "Помогаю контролировать бюджет: веду бюджетные планы (RAB) и проформы счетов всех проектов 2026 года, а формулы Excel ускоряют сводки.",
                 "Разрабатываю с помощью ИИ прототип агента реестра рисков для SIMARIS. На основе реестров проектов за восемь лет он готовит для нового проекта черновик рисков, причин, мер по снижению и квартальных целевых уровней в пределах риск-аппетита, а также добавляет мониторинг KRI и панель для руководства. Презентация — в марте 2027 года."
@@ -89,6 +93,7 @@
               "title": "Praktikant im technischen Support, Abteilung Operations",
               "points": [
                 "Erfasse Projektrisiken in SIMARIS, dem Risikomanagementsystem des Unternehmens, analysiere mögliche Risiken und Gegenmaßnahmen und vergebe Risikostufen.",
+                "8,226 Risiken aus 1,014 früheren Registern bereinigt, in 32 Standardrisiken codiert und mit der neuen SIMARIS-Bibliothek zusammengeführt.",
                 "Prüfe die Finanzberichte dreier Regionalprojekte, Jabatim, Flotimsumba und Balnusawa, auf vollständige und stimmige Verwaltungsunterlagen.",
                 "Unterstütze die Budgetüberwachung, indem ich die Budgetpläne (RAB) und Proforma-Rechnungen aller Projekte 2026 verwalte, mit Excel-Formeln, die die Auswertungen beschleunigen.",
                 "Entwicklung eines Prototyps für einen Risikoregister-Agenten für SIMARIS, mit KI-Unterstützung. Aus acht Jahren früherer Projektregister entwirft er für ein neues Projekt Risiken, Ursachen, Gegenmaßnahmen und Quartalsziele innerhalb des Risikoappetits und ergänzt KRI-Überwachung und ein Management-Dashboard. Präsentation im März 2027."
